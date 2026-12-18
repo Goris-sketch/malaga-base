@@ -26,10 +26,10 @@ jobs:
       - name: Ejecutar scraper
         run: python scraper_rfaf.py
 
-      - name: Guardar nuevo datos.json
+      - name: Guardar nuevos datos
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add datos.json
+          git add ligas.json datos/
           git commit -m "Actualización automática de resultados" || exit 0
           git push
