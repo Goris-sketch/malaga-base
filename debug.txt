@@ -1,1 +1,1 @@
-No encontrada con regex simple.
+function BuscarGrupos(clave_acceso){top.Select_Init(top.document.BuscaNFG_CMP.grupo,new Array("0","-- Cargando... --"),null);top.Select_Init(top.document.BuscaNFG_CMP.jornada,new Array("0","-- Seleccione --"),null);if(clave_acceso!=""){top.NFG_ControlExec.location="NFG_CmpJornada_Exec?cod_primaria=1000120&codcompeticion="+document.getElementById("competicion").value+"&Sch_Codigo_Delegacion="+document.BuscaNFG_CMP.Sch_Codigo_Delegacion.value}
