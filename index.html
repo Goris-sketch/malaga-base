@@ -20,11 +20,7 @@
       --black: #000000;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       background-color: var(--bg);
@@ -37,9 +33,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .mono {
-      font-family: 'JetBrains Mono', monospace;
-    }
+    .mono { font-family: 'JetBrains Mono', monospace; }
 
     .navbar {
       position: sticky;
@@ -78,14 +72,9 @@
       place-items: center;
       font-weight: 800;
       font-size: 0.95rem;
-      letter-spacing: -0.5px;
     }
 
-    .brand-title {
-      font-weight: 800;
-      font-size: 0.98rem;
-      letter-spacing: -0.3px;
-    }
+    .brand-title { font-weight: 800; font-size: 0.98rem; letter-spacing: -0.3px; }
 
     .brand-pill {
       font-family: 'JetBrains Mono', monospace;
@@ -111,23 +100,14 @@
       white-space: nowrap;
     }
 
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #e4e4e7;
-    }
+    .status-dot { width: 6px; height: 6px; border-radius: 50%; background: #e4e4e7; }
 
-    .container {
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
+    .container { max-width: 1040px; margin: 0 auto; padding: 36px 20px 64px; }
 
     .hero {
-      margin-bottom: 36px;
+      margin-bottom: 28px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 28px;
+      padding-bottom: 24px;
     }
 
     .eyebrow {
@@ -141,47 +121,35 @@
       border: 1px solid var(--border);
       padding: 5px 12px;
       border-radius: 999px;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
       letter-spacing: 0.05em;
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-size: clamp(1.9rem, 4.8vw, 3rem);
       font-weight: 800;
       letter-spacing: -0.04em;
       line-height: 1.08;
       color: var(--white);
       max-width: 720px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
-    .hero p {
-      color: var(--muted);
-      font-size: 0.98rem;
-      max-width: 580px;
-    }
+    .hero p { color: var(--muted); font-size: 0.96rem; max-width: 580px; }
 
     .controls {
       display: grid;
       grid-template-columns: 1fr 280px;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     @media (max-width: 720px) {
-      .controls {
-        grid-template-columns: 1fr;
-      }
-      .brand-pill {
-        display: none;
-      }
+      .controls { grid-template-columns: 1fr; }
+      .brand-pill { display: none; }
     }
 
-    .input-wrap {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
+    .input-wrap { display: flex; flex-direction: column; gap: 6px; }
 
     .input-label {
       font-family: 'JetBrains Mono', monospace;
@@ -204,8 +172,38 @@
       transition: border-color 0.15s ease;
     }
 
-    select:focus, input[type="text"]:focus {
+    select:focus, input[type="text"]:focus { border-color: var(--white); }
+
+    /* TABS */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 16px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover { color: var(--white); border-color: var(--border-strong); }
+
+    .tab-btn.active {
+      background: var(--white);
+      color: var(--black);
       border-color: var(--white);
+      font-weight: 600;
     }
 
     .section-meta {
@@ -217,24 +215,10 @@
       margin-bottom: 14px;
     }
 
-    .section-title {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--white);
-      letter-spacing: -0.01em;
-    }
+    .section-title { font-size: 0.95rem; font-weight: 700; color: var(--white); }
+    .section-count { font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--muted); }
 
-    .section-count {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      color: var(--muted);
-    }
-
-    .matches-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .matches-list { display: flex; flex-direction: column; gap: 10px; }
 
     .match-card {
       background: var(--surface);
@@ -248,25 +232,11 @@
       transition: border-color 0.15s ease, background 0.15s ease;
     }
 
-    .match-card:hover {
-      border-color: var(--border-strong);
-      background: var(--surface-hover);
-    }
+    .match-card:hover { border-color: var(--border-strong); background: var(--surface-hover); }
 
-    .team {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--text);
-      line-height: 1.3;
-    }
-
-    .team.local {
-      text-align: right;
-    }
-
-    .team.visit {
-      text-align: left;
-    }
+    .team { font-size: 0.92rem; font-weight: 600; color: var(--text); line-height: 1.3; }
+    .team.local { text-align: right; }
+    .team.visit { text-align: left; }
 
     .score-box {
       display: flex;
@@ -280,20 +250,8 @@
       border: 1px solid var(--border);
     }
 
-    .score-box.finished {
-      background: var(--white);
-      color: var(--black);
-      border-color: var(--white);
-    }
-
-    .score-main {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      white-space: nowrap;
-    }
-
+    .score-box.finished { background: var(--white); color: var(--black); border-color: var(--white); }
+    .score-main { font-family: 'JetBrains Mono', monospace; font-size: 0.88rem; font-weight: 600; white-space: nowrap; }
     .score-status {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.6rem;
@@ -302,24 +260,56 @@
       color: var(--muted);
       margin-top: 2px;
     }
+    .score-box.finished .score-status { color: #3f3f46; }
 
-    .score-box.finished .score-status {
-      color: #3f3f46;
+    .extra-info {
+      grid-column: 1 / -1;
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      margin-top: 4px;
     }
 
+    /* TABLA CLASIFICACIÓN */
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+
+    thead th {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    thead th:nth-child(2), tbody td:nth-child(2) { text-align: left; }
+
+    tbody tr { border-bottom: 1px solid var(--border); transition: background 0.12s ease; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:hover { background: var(--surface-hover); }
+
+    tbody td { padding: 11px 14px; text-align: center; color: var(--text); }
+    tbody td.pos { font-family: 'JetBrains Mono', monospace; color: var(--muted); width: 46px; }
+    tbody td.equipo { font-weight: 600; }
+    tbody td.pts { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: var(--white); }
+
     @media (max-width: 560px) {
-      .match-card {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 10px;
-        padding: 14px;
-      }
-      .team.local, .team.visit {
-        text-align: center;
-      }
-      .score-box {
-        margin: 0 auto;
-      }
+      .match-card { grid-template-columns: 1fr; text-align: center; gap: 10px; padding: 14px; }
+      .team.local, .team.visit { text-align: center; }
+      .score-box { margin: 0 auto; }
     }
 
     .empty-state {
@@ -342,10 +332,7 @@
       letter-spacing: 0.04em;
     }
 
-    footer strong {
-      color: var(--white);
-      font-weight: 600;
-    }
+    footer strong { color: var(--white); font-weight: 600; }
   </style>
 </head>
 <body>
@@ -370,8 +357,8 @@
         <span>●</span>
         <span>TEMPORADA 2026–2027 // DELEGACIÓN MÁLAGA</span>
       </div>
-      <h1>Resultados del fútbol base en Málaga, al instante.</h1>
-      <p>Datos sincronizados automáticamente desde la RFAF. Selecciona tu categoría o filtra directamente por equipo.</p>
+      <h1>Resultados y clasificación del fútbol base en Málaga.</h1>
+      <p>Datos sincronizados automáticamente desde la RFAF. Consulta la jornada actual, los resultados de la semana pasada y la tabla de clasificación.</p>
     </section>
 
     <section class="controls">
@@ -383,16 +370,22 @@
       </div>
       <div class="input-wrap">
         <label class="input-label" for="search-input">Filtrar equipo</label>
-        <input type="text" id="search-input" placeholder="Ej: Málaga, Cartama, Manilva..." oninput="filtrarPartidos()" />
+        <input type="text" id="search-input" placeholder="Ej: Málaga, Cartama, Manilva..." oninput="renderizarVista()" />
       </div>
     </section>
 
-    <div class="section-meta">
-      <div class="section-title" id="liga-titulo">Partidos de la jornada</div>
-      <div class="section-count" id="liga-count">0 PARTIDOS</div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="actual" onclick="cambiarTab('actual')">Jornada actual</button>
+      <button class="tab-btn" data-tab="anterior" onclick="cambiarTab('anterior')">Jornada anterior</button>
+      <button class="tab-btn" data-tab="clasificacion" onclick="cambiarTab('clasificacion')">Clasificación</button>
     </div>
 
-    <div class="matches-list" id="content">
+    <div class="section-meta">
+      <div class="section-title" id="liga-titulo">Partidos de la jornada</div>
+      <div class="section-count" id="liga-count">0 REGISTROS</div>
+    </div>
+
+    <div id="content">
       <div class="empty-state">Cargando datos de la RFAF...</div>
     </div>
   </main>
@@ -402,19 +395,16 @@
   </footer>
 
   <script>
-    let partidosActuales = [];
+    let datosLiga = null;
+    let tabActual = 'actual';
 
     function esFilaBasura(p) {
       const txt = `${p.local} ${p.resultado} ${p.visitante}`.toLowerCase();
       if (txt.includes('árbitro') || txt.includes('arbitro') || txt.includes('hierba') || txt.includes('campo municipal')) {
         return true;
       }
-      if (p.local.length > 48 || p.visitante.length > 48) {
-        return true;
-      }
-      if ((p.resultado || '').trim().toLowerCase() === (p.local || '').trim().toLowerCase()) {
-        return true;
-      }
+      if ((p.local || '').length > 48 || (p.visitante || '').length > 48) return true;
+      if ((p.resultado || '').trim().toLowerCase() === (p.local || '').trim().toLowerCase()) return true;
       return false;
     }
 
@@ -423,23 +413,87 @@
       if (/^\d{1,2}\s*[-:]\s*\d{1,2}$/.test(r)) {
         return { texto: 'FINALIZADO', finalizado: true };
       }
-      if (/\d{2}[-/]\d{2}[-/]\d{4}/.test(r) || r === '' || r.toLowerCase() === 'vs') {
-        return { texto: 'PROGRAMADO', finalizado: false };
-      }
-      return { texto: 'PRÓXIMO', finalizado: false };
+      return { texto: 'PROGRAMADO', finalizado: false };
     }
 
-    function renderizarPartidos(lista) {
+    function cambiarTab(tab) {
+      tabActual = tab;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tab);
+      });
+      renderizarVista();
+    }
+
+    function renderizarVista() {
       const cont = document.getElementById('content');
       const countEl = document.getElementById('liga-count');
-      countEl.textContent = `${lista.length} ${lista.length === 1 ? 'PARTIDO' : 'PARTIDOS'}`;
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
 
-      if (!lista.length) {
-        cont.innerHTML = '<div class="empty-state">No se encontraron partidos con ese filtro.</div>';
+      if (!datosLiga) {
+        cont.innerHTML = '<div class="empty-state">No hay datos cargados todavía.</div>';
+        countEl.textContent = '0 REGISTROS';
         return;
       }
 
-      cont.innerHTML = lista.map(p => {
+      if (tabActual === 'clasificacion') {
+        let tabla = datosLiga.clasificacion || [];
+        if (q) tabla = tabla.filter(r => r.equipo.toLowerCase().includes(q));
+        countEl.textContent = `${tabla.length} EQUIPOS`;
+
+        if (!tabla.length) {
+          cont.innerHTML = '<div class="empty-state">La clasificación de este grupo aún no está disponible.</div>';
+          return;
+        }
+
+        cont.innerHTML = `
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Pos</th>
+                  <th>Equipo</th>
+                  <th>Pts</th>
+                  <th>PJ</th>
+                  <th>PG</th>
+                  <th>PE</th>
+                  <th>PP</th>
+                  <th>GF</th>
+                  <th>GC</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${tabla.map(r => `
+                  <tr>
+                    <td class="pos">${r.pos}</td>
+                    <td class="equipo">${r.equipo}</td>
+                    <td class="pts">${r.pts}</td>
+                    <td>${r.pj}</td>
+                    <td>${r.pg}</td>
+                    <td>${r.pe}</td>
+                    <td>${r.pp}</td>
+                    <td>${r.gf}</td>
+                    <td>${r.gc}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+        return;
+      }
+
+      const fuente = tabActual === 'anterior' ? (datosLiga.partidos_anterior || []) : (datosLiga.partidos || []);
+      let lista = fuente.filter(p => !esFilaBasura(p));
+      if (q) lista = lista.filter(p => p.local.toLowerCase().includes(q) || p.visitante.toLowerCase().includes(q));
+
+      countEl.textContent = `${lista.length} ${lista.length === 1 ? 'PARTIDO' : 'PARTIDOS'}`;
+
+      if (!lista.length) {
+        cont.innerHTML = `<div class="empty-state">${tabActual === 'anterior' ? 'No hay resultados de la jornada anterior disponibles aún.' : 'No se encontraron partidos con ese filtro.'}</div>`;
+        return;
+      }
+
+      cont.innerHTML = `<div class="matches-list">` + lista.map(p => {
         const estado = clasificarEstado(p.resultado);
         const infoExtra = [p.fecha_hora, p.campo, p.arbitro ? `Árbitro: ${p.arbitro}` : ''].filter(Boolean).join(' · ');
         return `
@@ -450,22 +504,10 @@
               <div class="score-status">${estado.texto}</div>
             </div>
             <div class="team visit">${p.visitante}</div>
-            ${infoExtra ? `<div class="mono" style="grid-column: 1 / -1; text-align:center; font-size:0.68rem; color:#8b8b93; border-top:1px solid #202024; padding-top:8px; margin-top:4px;">${infoExtra}</div>` : ''}
+            ${infoExtra ? `<div class="extra-info">${infoExtra}</div>` : ''}
           </div>
         `;
-      }).join('');
-    }
-
-    function filtrarPartidos() {
-      const q = document.getElementById('search-input').value.trim().toLowerCase();
-      if (!q) {
-        renderizarPartidos(partidosActuales);
-        return;
-      }
-      const filtrados = partidosActuales.filter(p =>
-        p.local.toLowerCase().includes(q) || p.visitante.toLowerCase().includes(q)
-      );
-      renderizarPartidos(filtrados);
+      }).join('') + `</div>`;
     }
 
     async function iniciar() {
@@ -479,8 +521,6 @@
         if (!ligas.length) {
           select.innerHTML = '<option value="">Sin competiciones cargadas</option>';
           timeBadge.textContent = 'SYNC // SIN DATOS';
-          document.getElementById('content').innerHTML =
-            '<div class="empty-state">No hay ligas en <code>ligas.json</code> todavía.</div>';
           return;
         }
 
@@ -489,8 +529,6 @@
       } catch (e) {
         select.innerHTML = '<option value="">Error al cargar ligas</option>';
         timeBadge.textContent = 'SYNC // ERROR';
-        document.getElementById('content').innerHTML =
-          '<div class="empty-state">No se pudo leer <code>ligas.json</code>.</div>';
       }
     }
 
@@ -499,19 +537,17 @@
       const cont = document.getElementById('content');
       const titulo = document.getElementById('liga-titulo');
       const timeBadge = document.getElementById('update-time');
-      cont.innerHTML = '<div class="empty-state">Cargando partidos...</div>';
+      cont.innerHTML = '<div class="empty-state">Cargando datos...</div>';
 
       try {
         const res = await fetch(`datos/${id}.json?t=` + Date.now());
-        const datos = await res.json();
-        titulo.textContent = datos.nombre || 'Partidos de la jornada';
-        timeBadge.textContent = `SYNC // ${datos.ultima_actualizacion || 'OK'}`;
-
-        partidosActuales = (datos.partidos || []).filter(p => !esFilaBasura(p));
-        filtrarPartidos();
+        datosLiga = await res.json();
+        titulo.textContent = datosLiga.nombre || 'Partidos de la jornada';
+        timeBadge.textContent = `SYNC // ${datosLiga.ultima_actualizacion || 'OK'}`;
+        renderizarVista();
       } catch (e) {
-        partidosActuales = [];
-        document.getElementById('liga-count').textContent = '0 PARTIDOS';
+        datosLiga = null;
+        document.getElementById('liga-count').textContent = '0 REGISTROS';
         cont.innerHTML = '<div class="empty-state">No se pudieron cargar los datos de este grupo.</div>';
       }
     }
