@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Málaga Base - Resultados en Directo</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --accent: #00e676;
+      --text: #e6edf3;
+      --muted: #8b949e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); max-width: 500px; margin: 0 auto; min-height: 100vh; }
+    header {
+      background: #010409;
+      padding: 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+    header h1 { font-size: 1.2rem; color: var(--accent); letter-spacing: 0.5px; }
+    .badge { font-size: 0.72rem; background: #1f2937; padding: 4px 8px; border-radius: 12px; color: var(--muted); }
+    .tabs { display: flex; background: var(--card); border-bottom: 1px solid var(--border); }
+    .tab {
+      flex: 1; padding: 12px; text-align: center; cursor: pointer;
+      font-size: 0.9rem; color: var(--muted); border-bottom: 2px solid transparent;
+    }
+    .tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+    main { padding: 14px; }
+    .match-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .team { flex: 1; font-size: 0.95rem; font-weight: 500; }
+    .team.local { text-align: right; padding-right: 12px; }
+    .team.visit { text-align: left; padding-left: 12px; }
+    .score-box {
+      background: #0d1117;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      min-width: 68px;
+      text-align: center;
+    }
+    .score { font-size: 1.05rem; font-weight: 700; color: var(--accent); }
+    .status { font-size: 0.65rem; color: var(--muted); margin-top: 2px; }
+    .footer-info { text-align: center; font-size: 0.75rem; color: var(--muted); margin-top: 16px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MálagaBase ⚽</h1>
+    <span class="badge" id="update-time">Cargando...</span>
+  </header>
+
+  <div class="tabs">
+    <div class="tab active" onclick="cambiarTab('partidos', this)">Partidos</div>
+    <div class="tab" onclick="cambiarTab('clasificacion', this)">Clasificación</div>
+  </div>
+
+  <main id="content">
+    <p style="text-align:center; color:#8b949e;">Cargando resultados...</p>
+  </main>
+
+  <div class="footer-info">
+    Actualización automática desde datos.json
+  </div>
+
+  <script>
+    let datosGlobales = null;
+
+    async function cargarDatos() {
+      try {
+        const res = await fetch('datos.json?t=' + Date.now());
+        if (!res.ok) throw new Error('Sin datos.json todavía');
+        datosGlobales = await res.json();
+      } catch (e) {
+        // Datos de ejemplo si aún no has generado datos.json
+        datosGlobales = {
+          ultima_actualizacion: "Modo ejemplo",
+          categoria: "Alevín Málaga",
+          partidos: [
+            { local: "Romeral-Rojos", resultado: "3 - 1", visitante: "CD Teatinos", estado: "Finalizado" },
+            { local: "Puerto Malagueño", resultado: "2 - 2", visitante: "Málaga CF B", estado: "Finalizado" },
+            { local: "Tiro Pichón", resultado: "11:30", visitante: "Mortadelo UD", estado: "Sábado" },
+            { local: "CD Conejito", resultado: "10:00", visitante: "Alhaurín de la Torre", estado: "Domingo" }
+          ]
+        };
+      }
+      document.getElementById('update-time').textContent = datosGlobales.ultima_actualizacion;
+      renderPartidos();
+    }
+
+    function renderPartidos() {
+      const cont = document.getElementById('content');
+      cont.innerHTML = datosGlobales.partidos.map(p => `
+        <div class="match-card">
+          <div class="team local">${p.local}</div>
+          <div class="score-box">
+            <div class="score">${p.resultado}</div>
+            <div class="status">${p.estado}</div>
+          </div>
+          <div class="team visit">${p.visitante}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderClasificacion() {
+      document.getElementById('content').innerHTML = `
+        <div class="match-card" style="justify-content:center; color:#8b949e; text-align:center;">
+          En cuanto pongas la URL de la tabla de clasificación de la RFAF en el script Python, aquí aparecerán los puntos y puestos automáticamente.
+        </div>`;
+    }
+
+    function cambiarTab(tab, el) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      if (tab === 'partidos') renderPartidos();
+      else renderClasificacion();
+    }
+
+    cargarDatos();
+  </script>
+</body>
+</html>
