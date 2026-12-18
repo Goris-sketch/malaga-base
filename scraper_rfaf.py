@@ -8,6 +8,8 @@ from bs4 import BeautifulSoup
 
 BASE_URL = "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada"
 EXEC_URL = "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada_Exec"
+CLASIF_URL = "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion"
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
     "Accept-Language": "es-ES,es;q=0.9",
@@ -50,7 +52,7 @@ def obtener_competiciones_malaga():
 
 def obtener_grupos(cod_competicion):
     ref = f"{BASE_URL}?cod_primaria=1000120&temporada={TEMPORADA_ACTUAL}&Sch_Codigo_Delegacion={DELEGACION_MALAGA}"
-    esperas = [15, 25]  # Si la RFAF corta el grifo, esperamos y renovamos sesión
+    esperas = [15, 25]
     for intento in range(3):
         try:
             _, html = pedir_texto(EXEC_URL, {
@@ -75,14 +77,7 @@ def obtener_grupos(cod_competicion):
             time.sleep(esperas[intento])
     return []
 
-def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
-    _, html = pedir_texto(BASE_URL, {
-        "cod_primaria": "1000120",
-        "CodCompeticion": cod_competicion,
-        "CodGrupo": cod_grupo,
-        "CodTemporada": TEMPORADA_ACTUAL,
-        "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
-    })
+def parsear_partidos_html(html):
     soup = BeautifulSoup(html, "html.parser")
     partidos = []
     ultimo_partido = None
@@ -125,10 +120,90 @@ def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
         partidos.append(partido)
         ultimo_partido = partido
 
+    return partidos, soup
+
+def detectar_jornada_anterior(soup):
+    sel = soup.find("select", {"name": "jornada"})
+    if not sel:
+        return None
+    opciones = []
+    idx_actual = -1
+    for opt in sel.find_all("option"):
+        val = opt.get("value", "").strip()
+        if not val or val == "0":
+            continue
+        opciones.append(val)
+        if opt.has_attr("selected"):
+            idx_actual = len(opciones) - 1
+    if idx_actual > 0:
+        return opciones[idx_actual - 1]
+    return None
+
+def descargar_clasificacion(cod_competicion, cod_grupo):
+    try:
+        _, html = pedir_texto(CLASIF_URL, {
+            "cod_primaria": "1000120",
+            "CodCompeticion": cod_competicion,
+            "CodGrupo": cod_grupo,
+            "CodTemporada": TEMPORADA_ACTUAL,
+            "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
+        })
+        soup = BeautifulSoup(html, "html.parser")
+        tabla = []
+        for fila in soup.select("table tr"):
+            cols = [" ".join(td.get_text().split()) for td in fila.find_all("td")]
+            if len(cols) >= 7 and cols[0].isdigit():
+                tabla.append({
+                    "pos": cols[0],
+                    "equipo": cols[1],
+                    "pts": cols[2],
+                    "pj": cols[3],
+                    "pg": cols[4],
+                    "pe": cols[5],
+                    "pp": cols[6],
+                    "gf": cols[7] if len(cols) > 7 else "-",
+                    "gc": cols[8] if len(cols) > 8 else "-",
+                })
+        return tabla
+    except Exception:
+        return []
+
+def descargar_datos_grupo(cod_competicion, cod_grupo, nombre_completo):
+    # 1. Jornada actual
+    _, html_actual = pedir_texto(BASE_URL, {
+        "cod_primaria": "1000120",
+        "CodCompeticion": cod_competicion,
+        "CodGrupo": cod_grupo,
+        "CodTemporada": TEMPORADA_ACTUAL,
+        "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
+    })
+    partidos_actual, soup_actual = parsear_partidos_html(html_actual)
+
+    # 2. Jornada anterior (resultados de la semana pasada)
+    partidos_anterior = []
+    cod_jornada_ant = detectar_jornada_anterior(soup_actual)
+    if cod_jornada_ant:
+        time.sleep(0.5)
+        _, html_ant = pedir_texto(BASE_URL, {
+            "cod_primaria": "1000120",
+            "CodCompeticion": cod_competicion,
+            "CodGrupo": cod_grupo,
+            "CodTemporada": TEMPORADA_ACTUAL,
+            "CodJornada": cod_jornada_ant,
+            "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
+        })
+        partidos_anterior, _ = parsear_partidos_html(html_ant)
+
+    # 3. Clasificación
+    time.sleep(0.5)
+    clasificacion = descargar_clasificacion(cod_competicion, cod_grupo)
+
     return {
         "nombre": nombre_completo,
         "ultima_actualizacion": datetime.now().strftime("%d/%m/%Y %H:%M"),
-        "partidos": partidos
+        "partidos": partidos_actual,
+        "partidos_anterior": partidos_anterior,
+        "clasificacion": clasificacion
     }
 
 def cargar_ligas_previas():
@@ -154,7 +229,7 @@ def main():
             f.write("\n".join(debug_lineas))
         return
 
-    # Priorizamos Alevín para que se descargue siempre entre las primeras
+    # Priorizamos Alevín
     competiciones.sort(key=lambda c: 0 if "alev" in c[1].lower() else 1)
 
     ligas_map = cargar_ligas_previas()
@@ -164,21 +239,22 @@ def main():
         try:
             grupos = obtener_grupos(cod_comp)
             debug_lineas.append(f"  [{cod_comp}] {nombre_comp}: {len(grupos)} grupos")
-            time.sleep(1.0)
+            time.sleep(0.8)
 
             for cod_grupo, nombre_grupo in grupos:
                 liga_id = f"{cod_comp}_{cod_grupo}"
                 nombre_completo = f"{nombre_comp} - {nombre_grupo}"
-                datos = descargar_partidos(cod_comp, cod_grupo, nombre_completo)
+                datos = descargar_datos_grupo(cod_comp, cod_grupo, nombre_completo)
                 with open(f"datos/{liga_id}.json", "w", encoding="utf-8") as f:
                     json.dump(datos, f, ensure_ascii=False, indent=2)
                 ligas_map[liga_id] = {
                     "id": liga_id,
                     "nombre": nombre_completo,
-                    "partidos_count": len(datos["partidos"])
+                    "partidos_count": len(datos["partidos"]),
+                    "clasif_count": len(datos["clasificacion"])
                 }
                 nuevos += 1
-                time.sleep(1.0)
+                time.sleep(0.8)
         except Exception as e:
             debug_lineas.append(f"  ERROR [{cod_comp}] {nombre_comp}: {e}")
 
