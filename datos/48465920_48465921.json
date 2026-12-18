@@ -1,6 +1,6 @@
 {
   "nombre": "1ª Andaluza Sénior (Málaga) - GRUPO UNICO",
-  "ultima_actualizacion": "18/12/2026 17:42",
+  "ultima_actualizacion": "18/12/2026 19:25",
   "partidos": [
     {
       "local": "C.D. UNION MANILVA C.F.",
@@ -83,5 +83,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

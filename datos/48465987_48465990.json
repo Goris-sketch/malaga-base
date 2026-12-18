@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 3",
-  "ultima_actualizacion": "18/12/2026 18:06",
+  "ultima_actualizacion": "18/12/2026 19:20",
   "partidos": [
     {
       "local": "C.D. TIRO PICHON \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "ANTEQUERA C.F. S.A.D. \"A\"",
       "estado": "Programado",
-      "campo": "JUVAL ATLETICO \"C\" - Última actualización 18:39 h (min 35) 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Ca",
-      "arbitro": "CHAVET LUQUE, AROA JUVAL ATLETICO \"C\" - Última actualización 18:39 h (min 35) 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
+      "campo": "JUVAL ATLETICO \"C\" 2 - 1 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Arti",
+      "arbitro": "CHAVET LUQUE, AROA JUVAL ATLETICO \"C\" 2 - 1 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
     },
     {
       "local": "JUVAL ATLETICO \"C\"",
@@ -74,5 +74,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Alevín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 18:05",
+  "ultima_actualizacion": "18/12/2026 19:20",
   "partidos": [
     {
       "local": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "GUADALMAR C.D.",
       "estado": "Programado",
-      "campo": "C.D. ATHLETIC PUERTA BLANCA 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Art",
-      "arbitro": "CABELLO VAZQUEZ, SERGIO C.D. ATHLETIC PUERTA BLANCA 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: CABELLO VAZQUEZ, SERGIO"
+      "campo": "C.D. ATHLETIC PUERTA BLANCA 6 - 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba",
+      "arbitro": "CABELLO VAZQUEZ, SERGIO C.D. ATHLETIC PUERTA BLANCA 6 - 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: CABELLO VAZQUEZ, SERGIO"
     },
     {
       "local": "C.D. ATHLETIC PUERTA BLANCA",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:45",
       "visitante": "C.D. NERJA",
       "estado": "Programado",
-      "campo": "C.D. CORTIJILLO BAZAN 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Art",
-      "arbitro": "SAGREDO CASTELLANO , LUCAS C.D. CORTIJILLO BAZAN 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: SAGREDO CASTELLANO , LUCAS"
+      "campo": "C.D. CORTIJILLO BAZAN 5 - 1 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hier",
+      "arbitro": "SAGREDO CASTELLANO , LUCAS C.D. CORTIJILLO BAZAN 5 - 1 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: SAGREDO CASTELLANO , LUCAS"
     },
     {
       "local": "C.D. CORTIJILLO BAZAN",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 19:00",
       "visitante": "C.D. FUTBOL ROMERAL",
       "estado": "Programado",
-      "campo": "C.D. EL PALO FÚTBOL CLUB 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F7) H",
-      "arbitro": "LOPEZ GALLARDO, ANGEL C.D. EL PALO FÚTBOL CLUB 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artificial Árbitro: LOPEZ GALLARDO, ANGEL"
+      "campo": "C.D. EL PALO FÚTBOL CLUB 04 - Última actualización 19:44 h (min 35) 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga",
+      "arbitro": "LOPEZ GALLARDO, ANGEL C.D. EL PALO FÚTBOL CLUB 04 - Última actualización 19:44 h (min 35) 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artificial Árbitro: LOPEZ GALLARDO, ANGEL"
     },
     {
       "local": "C.D. EL PALO FÚTBOL CLUB",
@@ -74,5 +74,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

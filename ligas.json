@@ -2,12 +2,14 @@
   {
     "id": "48465920_48465921",
     "nombre": "1ª Andaluza Sénior (Málaga) - GRUPO UNICO",
-    "partidos_count": 9
+    "partidos_count": 9,
+    "clasif_count": 0
   },
   {
     "id": "48465982_48465983",
     "nombre": "2ª Andaluza Alevín (Málaga) - Grupo Único",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "50416422_50416533",
@@ -107,22 +109,26 @@
   {
     "id": "48465922_48901198",
     "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465922_48901352",
     "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 2",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465984_48465985",
     "nombre": "3ª Andaluza Alevín (Málaga) - Grupo 1",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465984_48465986",
     "nombre": "3ª Andaluza Alevín (Málaga) - Grupo 2",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465944_48465945",
@@ -160,79 +166,112 @@
     "partidos_count": 8
   },
   {
+    "id": "48466023_48466024",
+    "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 1",
+    "partidos_count": 6,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466023_48466025",
+    "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 2",
+    "partidos_count": 7,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466023_48466026",
+    "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 3",
+    "partidos_count": 6,
+    "clasif_count": 0
+  },
+  {
     "id": "48465924_48465925",
     "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 1",
-    "partidos_count": 6
+    "partidos_count": 6,
+    "clasif_count": 0
   },
   {
     "id": "48465924_48465926",
     "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 2",
-    "partidos_count": 6
+    "partidos_count": 6,
+    "clasif_count": 0
   },
   {
     "id": "48465924_48465927",
     "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 3",
-    "partidos_count": 7
+    "partidos_count": 7,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465988",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 1",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465997",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 10",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465998",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 11",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465999",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 12",
-    "partidos_count": 7
+    "partidos_count": 7,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465989",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 2",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465990",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 3",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465991",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 4",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465992",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 5",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465993",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 6",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465994",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 7",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465995",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 8",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465987_48465996",
     "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 9",
-    "partidos_count": 8
+    "partidos_count": 0,
+    "clasif_count": 0
   },
   {
     "id": "48465934_48465935",
@@ -270,6 +309,42 @@
     "partidos_count": 8
   },
   {
+    "id": "48466028_48466029",
+    "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 1",
+    "partidos_count": 8,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466028_48466030",
+    "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 2",
+    "partidos_count": 7,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466028_48466031",
+    "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 3",
+    "partidos_count": 7,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466028_48466032",
+    "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 4",
+    "partidos_count": 7,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466028_50415468",
+    "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 5",
+    "partidos_count": 6,
+    "clasif_count": 0
+  },
+  {
+    "id": "48466028_50415562",
+    "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 6",
+    "partidos_count": 6,
+    "clasif_count": 0
+  },
+  {
     "id": "50357524_50357526",
     "nombre": "5ª Andaluza Alevín (Málaga) - Grupo 1",
     "partidos_count": 8
@@ -302,32 +377,44 @@
   {
     "id": "50415770_50416309",
     "nombre": "5ª Andaluza Prebenjamín (Málaga) - Grupo único",
-    "partidos_count": 7
+    "partidos_count": 7,
+    "clasif_count": 0
+  },
+  {
+    "id": "48325461_48325526",
+    "nombre": "Copa Alevín Fútbol Playa (Málaga) - Grupo Único",
+    "partidos_count": 1,
+    "clasif_count": 0
   },
   {
     "id": "48768306_48768353",
     "nombre": "Copa Andalucía - Fase Provincial - 1ª Andaluza Sénior (Málaga) - Grupo único",
-    "partidos_count": 1
+    "partidos_count": 1,
+    "clasif_count": 0
   },
   {
     "id": "51201850_51201853",
     "nombre": "FUTBOL ANDANDO - Grupo único",
-    "partidos_count": 3
+    "partidos_count": 3,
+    "clasif_count": 0
   },
   {
     "id": "51163478_51349154",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 1",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "51163478_51350445",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 2",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "51163478_51350473",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 3",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "51300731_51303553",
@@ -342,12 +429,14 @@
   {
     "id": "51300754_51300927",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 1",
-    "partidos_count": 4
+    "partidos_count": 0,
+    "clasif_count": 0
   },
   {
     "id": "51300754_51300934",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 2",
-    "partidos_count": 4
+    "partidos_count": 0,
+    "clasif_count": 0
   },
   {
     "id": "51300559_51309798",
@@ -363,6 +452,24 @@
     "id": "50865936_50868994",
     "nombre": "Liga Local Marbella - ALEVÍN - Fomento Alevín Completo (1 temporada) (Málaga) - Grupo 2",
     "partidos_count": 0
+  },
+  {
+    "id": "50866038_50869535",
+    "nombre": "Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga) - Grupo 1",
+    "partidos_count": 0,
+    "clasif_count": 0
+  },
+  {
+    "id": "50866038_50869868",
+    "nombre": "Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga) - Grupo 2",
+    "partidos_count": 1,
+    "clasif_count": 0
+  },
+  {
+    "id": "50866038_50870029",
+    "nombre": "Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga) - Grupo 3",
+    "partidos_count": 2,
+    "clasif_count": 0
   },
   {
     "id": "50866733_50870820",

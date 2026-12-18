@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 18:06",
+  "ultima_actualizacion": "18/12/2026 19:20",
   "partidos": [
     {
       "local": "C.D. TORREMOYA \"A\"",
@@ -74,5 +74,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

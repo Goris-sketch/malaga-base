@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 18:12",
+  "ultima_actualizacion": "18/12/2026 19:26",
   "partidos": [
     {
       "local": "COMPETA CF",
@@ -56,5 +56,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

@@ -1,0 +1,17 @@
+{
+  "nombre": "Copa Alevín Fútbol Playa (Málaga) - Grupo Único",
+  "ultima_actualizacion": "18/12/2026 19:25",
+  "partidos": [
+    {
+      "local": "C.D. LAS FAVELAS BEACH SOCCER",
+      "resultado": "VS",
+      "fecha_hora": "2 - 11 26-05-2026 16:45",
+      "visitante": "C.D. FUTBOL PLAYA MARBELLA (Ganador)",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
+}

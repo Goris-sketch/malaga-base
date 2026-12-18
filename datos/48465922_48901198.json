@@ -1,6 +1,6 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 18:11",
+  "ultima_actualizacion": "18/12/2026 19:26",
   "partidos": [
     {
       "local": "C.D. FOOTFAY UNITED",
@@ -74,5 +74,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }
