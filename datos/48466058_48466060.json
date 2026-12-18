@@ -1,0 +1,78 @@
+{
+  "nombre": "2ª Andaluza Juvenil F.S. (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 18:28",
+  "partidos": [
+    {
+      "local": "COINEÑA UD FS",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:45",
+      "visitante": "A.D.J. SAN PEDRO ALCANTARA",
+      "estado": "Programado",
+      "campo": "CD CULTURAL ESTADIO 19-12-2026 19:45 C.D. TORROLES F.S. Estepona - La Lobilla Pabellón Municipal (Pabellón) Pabellón - S",
+      "arbitro": "CEBOLLADA YANEZ, JOSE JESUS CD CULTURAL ESTADIO 19-12-2026 19:45 C.D. TORROLES F.S. Estepona - La Lobilla Pabellón Municipal (Pabellón) Pabellón - Sintético Árbitro: CEBOLLADA YANEZ, JOSE JESUS"
+    },
+    {
+      "local": "CD CULTURAL ESTADIO",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:45",
+      "visitante": "C.D. TORROLES F.S.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:00",
+      "visitante": "CUEVAS DEL BECERRO FUTBOL CD TURISMO LA CUEVA",
+      "estado": "Programado",
+      "campo": "C.D. SAMPEDREÑO FUTSAL 20-12-2026 13:00 CLUB DEPORTIVO GAMARRA Marbella - Elena Benítez Pabellón Municipal (Pabellón) Pa",
+      "arbitro": "CASTILLO CORTES, JAVIER C.D. SAMPEDREÑO FUTSAL 20-12-2026 13:00 CLUB DEPORTIVO GAMARRA Marbella - Elena Benítez Pabellón Municipal (Pabellón) Pabellón - Parquet Árbitro: CASTILLO CORTES, JAVIER"
+    },
+    {
+      "local": "C.D. SAMPEDREÑO FUTSAL",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:00",
+      "visitante": "CLUB DEPORTIVO GAMARRA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALHAURIN EL GRANDE F.S. 29-12-2026 20:00 CLUB TORREMOLINOS F.S. \"A\" Alhaurín El Grande - Alhaurín El Grande Pabellón Municipal (Pabellón) Pabellón - Sintético",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "29-12-2026 20:00",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALHAURIN EL GRANDE F.S.",
+      "resultado": "VS",
+      "fecha_hora": "29-12-2026 20:00",
+      "visitante": "CLUB TORREMOLINOS F.S. \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "CLUB DEPORTIVO GAUCÍN FUTSAL 30-12-2026 19:00 C.D. FUTSAL SAN PEDRO COSTA Marbella - Elena Benítez Pabellón Municipal (Pabellón) Pabellón - Parquet",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "30-12-2026 19:00",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "CLUB DEPORTIVO GAUCÍN FUTSAL",
+      "resultado": "VS",
+      "fecha_hora": "30-12-2026 19:00",
+      "visitante": "C.D. FUTSAL SAN PEDRO COSTA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

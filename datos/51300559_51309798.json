@@ -1,0 +1,42 @@
+{
+  "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento juvenil Basico (1 jornada) (Málaga) - Grupo único",
+  "ultima_actualizacion": "18/12/2026 18:12",
+  "partidos": [
+    {
+      "local": "C.D. PLAYAS RINCÓN DE LA VICTORIA 730 F.S. 19-12-2026 19:30 OLIMPIC DE MÁLAGA Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 19:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. PLAYAS RINCÓN DE LA VICTORIA 730 F.S.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:30",
+      "visitante": "OLIMPIC DE MÁLAGA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. AV EL TORCAL 19-12-2026 19:30 C.D. INTER MALAGA FUTBOL SALA Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 19:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. AV EL TORCAL",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:30",
+      "visitante": "C.D. INTER MALAGA FUTBOL SALA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

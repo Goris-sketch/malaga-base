@@ -1,0 +1,87 @@
+{
+  "nombre": "5ª Andaluza Alevín (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 18:06",
+  "partidos": [
+    {
+      "local": "SAN ESTANISLAO C.D. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "U.D. LOS PRADOS \"A\"",
+      "estado": "Programado",
+      "campo": "MORTADELO U.D. \"B\" 19-12-2026 10:00 C.D. CHURRIANA Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba",
+      "arbitro": "GARCÍA BENÍTEZ, ANTONIO MORTADELO U.D. \"B\" 19-12-2026 10:00 C.D. CHURRIANA Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCÍA BENÍTEZ, ANTONIO"
+    },
+    {
+      "local": "MORTADELO U.D. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "C.D. CHURRIANA",
+      "estado": "Programado",
+      "campo": "C.D. FARO DE TORROX 1994 \"B\" 19-12-2026 10:00 C.D. LA UNIDAD NUEVA MALAGA \"B\" Torrox - San Roque Campo Municipal (F11-F7",
+      "arbitro": "ORTIGOSA BALBOTEO, FRANCISCO SALVADOR C.D. FARO DE TORROX 1994 \"B\" 19-12-2026 10:00 C.D. LA UNIDAD NUEVA MALAGA \"B\" Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: ORTIGOSA BALBOTEO, FRANCISCO SALVADOR"
+    },
+    {
+      "local": "C.D. FARO DE TORROX 1994 \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:30",
+      "visitante": "C.D. LA UNIDAD NUEVA MALAGA \"B\"",
+      "estado": "Programado",
+      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"B\" 19-12-2026 12:30 ATLETICO JUVAL Vélez Málaga - Juan Manuel Azuaga Campo Municipal (ane",
+      "arbitro": "FERNANDEZ RODRIGUEZ, SAUL FUTBOL BASE TORREÑO C.D. A.D. \"B\" 19-12-2026 12:30 ATLETICO JUVAL Vélez Málaga - Juan Manuel Azuaga Campo Municipal (anexo F7) Hierba Artificial Árbitro: FERNANDEZ RODRIGUEZ, SAUL"
+    },
+    {
+      "local": "FUTBOL BASE TORREÑO C.D. A.D. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:30",
+      "visitante": "ATLETICO JUVAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ \"B\" 1 - 0 GUADALMAR C.D. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "1 - 0",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ \"B\"",
+      "resultado": "1 - 0",
+      "fecha_hora": "",
+      "visitante": "GUADALMAR C.D. \"A\"",
+      "estado": "Finalizado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ \"C\" 1 - 0 OLIMPICA VICTORIANA C.F.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "1 - 0",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ \"C\"",
+      "resultado": "1 - 0",
+      "fecha_hora": "",
+      "visitante": "OLIMPICA VICTORIANA C.F.",
+      "estado": "Finalizado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "U.D. ALGARROBO \"B\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

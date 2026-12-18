@@ -1,0 +1,33 @@
+{
+  "nombre": "2ª Andaluza Femenina Benjamín (Málaga) - Grupo único",
+  "ultima_actualizacion": "18/12/2026 18:28",
+  "partidos": [
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:30",
+      "visitante": "CD. ESTEPONA FEMENINO",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PEÑA COMPADRES",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:00",
+      "visitante": "JUVENTUD FUENGIROLA C.F.",
+      "estado": "Programado",
+      "campo": "C.D. ALHAURÍN \"A\" 20-12-2026 10:00 ROMA LUZ C.F. Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artific",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALHAURÍN \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:00",
+      "visitante": "ROMA LUZ C.F.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nombre": "2ª Andaluza Cadete (Málaga) - Grupo Único",
+  "ultima_actualizacion": "18/12/2026 18:12",
+  "partidos": [
+    {
+      "local": "CD JUVENTUD DE TORREMOLINOS CF",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:00",
+      "visitante": "U.D. LA MOSCA",
+      "estado": "Programado",
+      "campo": "MALAGA C.F. S.A.D. 19-12-2026 16:00 U.D. FUENGIROLA LOS BOLICHES Málaga - Ciudad Deportiva Málaga CF - Campo 4 Hierba Ar",
+      "arbitro": "RODRIGUEZ MARIN, MARCOS MALAGA C.F. S.A.D. 19-12-2026 16:00 U.D. FUENGIROLA LOS BOLICHES Málaga - Ciudad Deportiva Málaga CF - Campo 4 Hierba Artificial Árbitro: RODRIGUEZ MARIN, MARCOS"
+    },
+    {
+      "local": "MALAGA C.F. S.A.D.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 09:45",
+      "visitante": "U.D. FUENGIROLA LOS BOLICHES",
+      "estado": "Programado",
+      "campo": "C.D. SAN FELIX 20-12-2026 09:45 C.D. ATHLETIC PUERTA BLANCA Málaga - Los Prados Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": "MORALES MUÑOZ , ADRIAN C.D. SAN FELIX 20-12-2026 09:45 C.D. ATHLETIC PUERTA BLANCA Málaga - Los Prados Campo Municipal (F11-F7) Hierba Artificial Árbitro: MORALES MUÑOZ , ADRIAN"
+    },
+    {
+      "local": "C.D. SAN FELIX",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:00",
+      "visitante": "C.D. ATHLETIC PUERTA BLANCA",
+      "estado": "Programado",
+      "campo": "ALHAURIN DE LA TORRE C.F. \"2C\" 20-12-2026 10:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" Alhaurín de la Torre - Los Manantiale",
+      "arbitro": "JIMENEZ MONTOSA, SERGIO ALHAURIN DE LA TORRE C.F. \"2C\" 20-12-2026 10:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" Alhaurín de la Torre - Los Manantiales Estadio Municipal (F11-F7) Hierba Artificial Árbitro: JIMENEZ MONTOSA, SERGIO"
+    },
+    {
+      "local": "ALHAURIN DE LA TORRE C.F. \"2C\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:15",
+      "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ALHAURINO 20-12-2026 13:15 C.D. VAZQUEZ CULTURAL Alhaurín El Grande - Miguel Fijones Campo Municipal (F11-F7) Hierb",
+      "arbitro": "CARDENAS MARTIN, GUILLERMO C.D. ALHAURINO 20-12-2026 13:15 C.D. VAZQUEZ CULTURAL Alhaurín El Grande - Miguel Fijones Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARDENAS MARTIN, GUILLERMO"
+    },
+    {
+      "local": "C.D. ALHAURINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:30",
+      "visitante": "C.D. VAZQUEZ CULTURAL",
+      "estado": "Programado",
+      "campo": "C.D. E.F. JOSE SANTACRUZ 20-12-2026 13:30 C.D. LA UNIDAD NUEVA MALAGA Vélez Málaga - Fernando Hierro Campo Municipal (F1",
+      "arbitro": "REY GODINEZ, DANIEL C.D. E.F. JOSE SANTACRUZ 20-12-2026 13:30 C.D. LA UNIDAD NUEVA MALAGA Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: REY GODINEZ, DANIEL"
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ",
+      "resultado": "VS",
+      "fecha_hora": "23-12-2026 20:00",
+      "visitante": "C.D. LA UNIDAD NUEVA MALAGA",
+      "estado": "Programado",
+      "campo": "C.D. FUTBOL ROMERAL \"A\" 23-12-2026 20:00 C.D. ESTEPONA FUTBOL BASE Málaga - El Romeral Campo Municipal (F11-F7) Hierba A",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. FUTBOL ROMERAL \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "03-01-2027 18:30",
+      "visitante": "C.D. ESTEPONA FUTBOL BASE",
+      "estado": "Programado",
+      "campo": "26 DE FEBRERO C.D. 03-01-2027 18:30 CP MIJAS LAS LAGUNAS \"A\" Málaga - La Virreina Campo Municipal (F11-F7) Hierba Artifi",
+      "arbitro": ""
+    },
+    {
+      "local": "26 DE FEBRERO C.D.",
+      "resultado": "VS",
+      "fecha_hora": "03-01-2027 18:30",
+      "visitante": "CP MIJAS LAS LAGUNAS \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

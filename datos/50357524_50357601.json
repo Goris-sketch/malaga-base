@@ -1,0 +1,78 @@
+{
+  "nombre": "5ª Andaluza Alevín (Málaga) - Grupo 4",
+  "ultima_actualizacion": "18/12/2026 18:06",
+  "partidos": [
+    {
+      "local": "C.D. CONEJITO DE MALAGA",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 20:00",
+      "visitante": "C.D. 26 DE FEBRERO",
+      "estado": "Programado",
+      "campo": "ATLETICO SAN JULIAN \"E\" 18-12-2026 20:00 C.D. CARLINDA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "AZUAGA GARCIA, ADRIAN ATLETICO SAN JULIAN \"E\" 18-12-2026 20:00 C.D. CARLINDA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
+    },
+    {
+      "local": "ATLETICO SAN JULIAN \"E\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 11:30",
+      "visitante": "C.D. CARLINDA",
+      "estado": "Programado",
+      "campo": "C.D. BENALMADENA ATLETICO \"B\" 19-12-2026 11:30 ALHAURIN DE LA TORRE C.F. \"C\" Benalmádena - Arroyo Miel Polideportivo Mun",
+      "arbitro": "CAÑETE WILDEY, MARCO C.D. BENALMADENA ATLETICO \"B\" 19-12-2026 11:30 ALHAURIN DE LA TORRE C.F. \"C\" Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: CAÑETE WILDEY, MARCO"
+    },
+    {
+      "local": "C.D. BENALMADENA ATLETICO \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 14:00",
+      "visitante": "ALHAURIN DE LA TORRE C.F. \"C\"",
+      "estado": "Programado",
+      "campo": "A.D. MALAKA C.F. \"A\" 19-12-2026 14:00 C.D. FUTBOL ROMERAL Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "LEIVA ANGELES, LUIS MIGUEL A.D. MALAKA C.F. \"A\" 19-12-2026 14:00 C.D. FUTBOL ROMERAL Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
+    },
+    {
+      "local": "A.D. MALAKA C.F. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 14:00",
+      "visitante": "C.D. FUTBOL ROMERAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "U.D. LOS PRADOS \"B\" 0 - 0 PORTADA ALTA ATCO. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "0 - 0",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "U.D. LOS PRADOS \"B\"",
+      "resultado": "0 - 0",
+      "fecha_hora": "20-12-2026 11:30",
+      "visitante": "PORTADA ALTA ATCO. \"A\"",
+      "estado": "Finalizado",
+      "campo": "C.D. ALBION FC ELITE AC \"B\" 20-12-2026 11:30 C.D. ALGAIDAS MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial",
+      "arbitro": "IZNATA GONZÁLEZ , ADRIÁN C.D. ALBION FC ELITE AC \"B\" 20-12-2026 11:30 C.D. ALGAIDAS MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: IZNATA GONZÁLEZ , ADRIÁN"
+    },
+    {
+      "local": "C.D. ALBION FC ELITE AC \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
+      "visitante": "C.D. ALGAIDAS",
+      "estado": "Programado",
+      "campo": "C.F. UNION DEPORTIVA ALAMEDA \"A\" 20-12-2026 12:30 ROMA LUZ C.F. \"B\" Alameda - Antonio Soriano Melero Campo Municipal (F1",
+      "arbitro": "CANDELARIO MACÍAS, ISABEL C.F. UNION DEPORTIVA ALAMEDA \"A\" 20-12-2026 12:30 ROMA LUZ C.F. \"B\" Alameda - Antonio Soriano Melero Campo Municipal (F11,F7) Hierba Artificial Árbitro: CANDELARIO MACÍAS, ISABEL"
+    },
+    {
+      "local": "C.F. UNION DEPORTIVA ALAMEDA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
+      "visitante": "ROMA LUZ C.F. \"B\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

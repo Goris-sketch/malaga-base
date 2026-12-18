@@ -1,0 +1,87 @@
+{
+  "nombre": "5ª Andaluza Alevín (Málaga) - Grupo 6",
+  "ultima_actualizacion": "18/12/2026 18:06",
+  "partidos": [
+    {
+      "local": "C.D. VAZQUEZ CULTURAL",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "NUEVA ANDALUCIA C.E.S. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. UNIÓN BENAHAVÍS C.F. 19-12-2026 10:00 C.D. LAS CHAPAS FUTBOL \"B\" Benahavís - Polideportivo Municipal (F11-F7) Hierb",
+      "arbitro": "RIVAS DOMINGUEZ, JOSE FRANCISCO C.D. UNIÓN BENAHAVÍS C.F. 19-12-2026 10:00 C.D. LAS CHAPAS FUTBOL \"B\" Benahavís - Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: RIVAS DOMINGUEZ, JOSE FRANCISCO"
+    },
+    {
+      "local": "C.D. UNIÓN BENAHAVÍS C.F.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:30",
+      "visitante": "C.D. LAS CHAPAS FUTBOL \"B\"",
+      "estado": "Programado",
+      "campo": "C. D. COLEGIO SAN JOSÉ 19-12-2026 10:30 C.D. MIJAS \"A\" Campo de Fútbol Colegio San José Guadalmina Hierba Artificial",
+      "arbitro": "GALVAN MACIAS, CHRISTIAN C. D. COLEGIO SAN JOSÉ 19-12-2026 10:30 C.D. MIJAS \"A\" Campo de Fútbol Colegio San José Guadalmina Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN"
+    },
+    {
+      "local": "C. D. COLEGIO SAN JOSÉ",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:30",
+      "visitante": "C.D. MIJAS \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. SPORTCAB 19-12-2026 12:30 ASS. DVA. GUARO ATLETIC Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Artificial",
+      "arbitro": "GUILLEN NIEREZ, THIAGO C.D. SPORTCAB 19-12-2026 12:30 ASS. DVA. GUARO ATLETIC Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GUILLEN NIEREZ, THIAGO"
+    },
+    {
+      "local": "C.D. SPORTCAB",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 13:00",
+      "visitante": "ASS. DVA. GUARO ATLETIC",
+      "estado": "Programado",
+      "campo": "C.D. BENALMADENA ATLETICO \"A\" 19-12-2026 13:00 CANDOR C.F. Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hi",
+      "arbitro": "PALOMO JIMENEZ, JUAN DAVID C.D. BENALMADENA ATLETICO \"A\" 19-12-2026 13:00 CANDOR C.F. Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: PALOMO JIMENEZ, JUAN DAVID"
+    },
+    {
+      "local": "C.D. BENALMADENA ATLETICO \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:30",
+      "visitante": "CANDOR C.F.",
+      "estado": "Programado",
+      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. 19-12-2026 16:30 U.D. SAN PEDRO Benalmádena Pueblo Ramón Rico - Campo Municip",
+      "arbitro": "ELHEMYANI GHANNAY, SAAD C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. 19-12-2026 16:30 U.D. SAN PEDRO Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: ELHEMYANI GHANNAY, SAAD"
+    },
+    {
+      "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:30",
+      "visitante": "U.D. SAN PEDRO",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:00",
+      "visitante": "C.D. CALA MIJAS",
+      "estado": "Programado",
+      "campo": "PEÑA COMPADRES \"A\" 20-12-2026 10:00 C.D. FÚTBOL CLUB MARBELLI Marbella - Antonio Serrano Lima Complejo Deportivo Municip",
+      "arbitro": "CANCA RUBIO, MIGUEL PEÑA COMPADRES \"A\" 20-12-2026 10:00 C.D. FÚTBOL CLUB MARBELLI Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: CANCA RUBIO, MIGUEL"
+    },
+    {
+      "local": "PEÑA COMPADRES \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "22-12-2026 16:30",
+      "visitante": "C.D. FÚTBOL CLUB MARBELLI",
+      "estado": "Programado",
+      "campo": "PEÑA COMPADRES \"B\" 22-12-2026 16:30 PABLO PICASSO CD AS.DVA. CF Marbella - Antonio Serrano Lima Complejo Deportivo Munic",
+      "arbitro": ""
+    },
+    {
+      "local": "PEÑA COMPADRES \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "22-12-2026 16:30",
+      "visitante": "PABLO PICASSO CD AS.DVA. CF",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Alevín Basico (1 jornada) (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 18:06",
+  "partidos": [
+    {
+      "local": "C.D. PLAYAS RINCÓN DE LA VICTORIA 730 F.S.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. TORRES DE LA SAGRADA FAMILIA 19-12-2026 10:30 BLAS INFANTE AEDYD \"A\" Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 10:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. TORRES DE LA SAGRADA FAMILIA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:30",
+      "visitante": "BLAS INFANTE AEDYD \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "LICEO FRANCES INTERNACIONAL DE MALAGA 19-12-2026 10:30 PICASSO AEDYD Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 10:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "LICEO FRANCES INTERNACIONAL DE MALAGA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:30",
+      "visitante": "PICASSO AEDYD",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PEDRINHO FUTBOL SALA \"A\" 19-12-2026 10:30 MALAGA OESTE GUINDOS \"A\" Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 10:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PEDRINHO FUTBOL SALA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:30",
+      "visitante": "MALAGA OESTE GUINDOS \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "UNION DEPORTIVA CHURRIANA \"A\" 19-12-2026 11:30 C.D.AV EL TORCAL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 11:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "UNION DEPORTIVA CHURRIANA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 11:30",
+      "visitante": "C.D.AV EL TORCAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D CHURRIANA FUTSAL \"A\" 19-12-2026 11:30 C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL \"A\" Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "19-12-2026 11:30",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D CHURRIANA FUTSAL \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 11:30",
+      "visitante": "C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

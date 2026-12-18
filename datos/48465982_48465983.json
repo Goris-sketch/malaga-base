@@ -1,0 +1,78 @@
+{
+  "nombre": "2ª Andaluza Alevín (Málaga) - Grupo Único",
+  "ultima_actualizacion": "18/12/2026 18:05",
+  "partidos": [
+    {
+      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 18:15",
+      "visitante": "C.D. TIRO PICHON",
+      "estado": "Programado",
+      "campo": "C.D. RINCON 3 - 3 Última actualización 19:00 h 18-12-2026 18:15 C.D. E.F. JOSE SANTACRUZ Rincón de la Victoria - Francis",
+      "arbitro": "RODRIGUEZ GUERRERO, SANTIAGO C.D. RINCON 3 - 3 Última actualización 19:00 h 18-12-2026 18:15 C.D. E.F. JOSE SANTACRUZ Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO"
+    },
+    {
+      "local": "C.D. RINCON",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 18:30",
+      "visitante": "C.D. E.F. JOSE SANTACRUZ",
+      "estado": "Programado",
+      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 18-12-2026 18:30 MALAKA C.F. A.D. Benalmádena Pueblo Ramón Rico - Campo M",
+      "arbitro": "GONZALEZ ROMERO, ALVARO C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 18-12-2026 18:30 MALAKA C.F. A.D. Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ ROMERO, ALVARO"
+    },
+    {
+      "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 18:45",
+      "visitante": "MALAKA C.F. A.D.",
+      "estado": "Programado",
+      "campo": "C.D. FUTBOL ROMERAL 18-12-2026 18:45 C.D. ESTEPONA FUTBOL BASE Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artif",
+      "arbitro": "GONZALEZ FERNANDEZ, ESTHER C.D. FUTBOL ROMERAL 18-12-2026 18:45 C.D. ESTEPONA FUTBOL BASE Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
+    },
+    {
+      "local": "C.D. FUTBOL ROMERAL",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:30",
+      "visitante": "C.D. ESTEPONA FUTBOL BASE",
+      "estado": "Programado",
+      "campo": "ANTEQUERA C.F. S.A.D. 19-12-2026 10:30 CP MIJAS LAS LAGUNAS \"A\" Antequera - Ciudad de Antequera Campo Municipal (F11-F7)",
+      "arbitro": "PEREZ GONZALEZ, DANIEL ANTEQUERA C.F. S.A.D. 19-12-2026 10:30 CP MIJAS LAS LAGUNAS \"A\" Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Artificial Árbitro: PEREZ GONZALEZ, DANIEL"
+    },
+    {
+      "local": "ANTEQUERA C.F. S.A.D.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 11:00",
+      "visitante": "CP MIJAS LAS LAGUNAS \"A\"",
+      "estado": "Programado",
+      "campo": "MALAGA C.F. S.A.D. 19-12-2026 11:00 MARBELLA F.C. Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artificial",
+      "arbitro": "PINILLA MOLINA, VALENTIN MALAGA C.F. S.A.D. 19-12-2026 11:00 MARBELLA F.C. Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artificial Árbitro: PINILLA MOLINA, VALENTIN"
+    },
+    {
+      "local": "MALAGA C.F. S.A.D.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:10",
+      "visitante": "MARBELLA F.C.",
+      "estado": "Programado",
+      "campo": "CD UD DOS HERMANAS SAN ANDRES \"A\" 19-12-2026 12:10 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - El Duende Campo Municipal (F1",
+      "arbitro": "IZNATA GONZÁLEZ , ADRIÁN CD UD DOS HERMANAS SAN ANDRES \"A\" 19-12-2026 12:10 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: IZNATA GONZÁLEZ , ADRIÁN"
+    },
+    {
+      "local": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 13:00",
+      "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "estado": "Programado",
+      "campo": "C.D. EL PALO FÚTBOL CLUB 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. Málaga - Nuevo San Ignacio Campo Municipal ",
+      "arbitro": "LOPEZ GALLARDO, ANGEL C.D. EL PALO FÚTBOL CLUB 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artificial Árbitro: LOPEZ GALLARDO, ANGEL"
+    },
+    {
+      "local": "C.D. EL PALO FÚTBOL CLUB",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 13:00",
+      "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

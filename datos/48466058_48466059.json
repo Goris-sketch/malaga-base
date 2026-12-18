@@ -1,0 +1,69 @@
+{
+  "nombre": "2ª Andaluza Juvenil F.S. (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 18:28",
+  "partidos": [
+    {
+      "local": "C.D. ATLETICO ANTEQUERA DOLMEN FUTSAL \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:00",
+      "visitante": "A.D.C. ATLETICO TEBA \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL 19-12-2026 19:00 RIOGORDO C.F. Málaga - Ciudad Mobyle Polideportivo Municipal ",
+      "arbitro": "PACHECO GOMEZ, PABLO C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL 19-12-2026 19:00 RIOGORDO C.F. Málaga - Ciudad Mobyle Polideportivo Municipal (Pist.Exterior) Pista Exterior - Cemento Árbitro: PACHECO GOMEZ, PABLO"
+    },
+    {
+      "local": "C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:00",
+      "visitante": "RIOGORDO C.F.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "ANTEQUERA FUTSAL CLUB \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:00",
+      "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "C.D. ALMARGEN FÚTBOL SALA FEMENINO 20-12-2026 13:00 C.D. AV EL TORCAL \"A\" Almargen - Almargen Pabellón Municipal (Pabell",
+      "arbitro": "ESCALANTE GONZALEZ, DANIELA C.D. ALMARGEN FÚTBOL SALA FEMENINO 20-12-2026 13:00 C.D. AV EL TORCAL \"A\" Almargen - Almargen Pabellón Municipal (Pabellón) Pabellón - Parquet Árbitro: ESCALANTE GONZALEZ, DANIELA"
+    },
+    {
+      "local": "C.D. ALMARGEN FÚTBOL SALA FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "C.D. AV EL TORCAL \"A\"",
+      "estado": "Programado",
+      "campo": "ANTEQUERA FUTSAL CLUB \"A\" 20-12-2026 18:00 C.D. SAN MARCOS Antequera - El Maulí Complejo Deporitvo Municipal (Pabellón) ",
+      "arbitro": "SANCHEZ MEDINILLA, CEFERINO ANTEQUERA FUTSAL CLUB \"A\" 20-12-2026 18:00 C.D. SAN MARCOS Antequera - El Maulí Complejo Deporitvo Municipal (Pabellón) Pabellón - Sintético Árbitro: SANCHEZ MEDINILLA, CEFERINO"
+    },
+    {
+      "local": "ANTEQUERA FUTSAL CLUB \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "C.D. SAN MARCOS",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. U.D. PLAYAS DE MÁLAGA F.S. Suspendido 20-12-2026 20:00 C.D. ATLETICO ANTEQUERA DOLMEN FUTSAL \"A\" Málaga - La Princesa Polideportivo Municipal (Pista Ext.) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "Suspendido 20-12-2026 20:00",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. U.D. PLAYAS DE MÁLAGA F.S.",
+      "resultado": "VS",
+      "fecha_hora": "Suspendido 20-12-2026 20:00",
+      "visitante": "C.D. ATLETICO ANTEQUERA DOLMEN FUTSAL \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

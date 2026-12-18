@@ -1,0 +1,60 @@
+{
+  "nombre": "2ª Andaluza Senior F.S. (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 18:28",
+  "partidos": [
+    {
+      "local": "C.D. VICTORIA KENT",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "CLUB TORREMOLINOS F.S.",
+      "estado": "Programado",
+      "campo": "CLUB DEPORTIVO HEREDIA 21 FS 19-12-2026 18:00 C.D. FUTSAL SAN PEDRO COSTA Málaga - Guadaljaire Pabellón Municipal (Pabel",
+      "arbitro": "GALLEGO BRAVO, JONATHAN CLUB DEPORTIVO HEREDIA 21 FS 19-12-2026 18:00 C.D. FUTSAL SAN PEDRO COSTA Málaga - Guadaljaire Pabellón Municipal (Pabellón) Pabellón - Sintético Árbitro: GALLEGO BRAVO, JONATHAN"
+    },
+    {
+      "local": "CLUB DEPORTIVO HEREDIA 21 FS",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:00",
+      "visitante": "C.D. FUTSAL SAN PEDRO COSTA",
+      "estado": "Programado",
+      "campo": "CUEVAS DEL BECERRO FUTBOL CD TURISMO LA CUEVA 19-12-2026 19:00 A.D.J. SAN PEDRO ALCANTARA Cuevas del Becerro - Pabellón ",
+      "arbitro": "FRIAS LOPEZ, GUILLERMO CUEVAS DEL BECERRO FUTBOL CD TURISMO LA CUEVA 19-12-2026 19:00 A.D.J. SAN PEDRO ALCANTARA Cuevas del Becerro - Pabellón Municipal José Benítez (Pabellón) Pabellón - Sintético Árbitro: FRIAS LOPEZ, GUILLERMO"
+    },
+    {
+      "local": "CUEVAS DEL BECERRO FUTBOL CD TURISMO LA CUEVA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:30",
+      "visitante": "A.D.J. SAN PEDRO ALCANTARA",
+      "estado": "Programado",
+      "campo": "C.D. ALHAURIN EL GRANDE F.S. 19-12-2026 19:30 C.D. MANILVA F.S. Alhaurín El Grande - Alhaurín El Grande Pabellón Municip",
+      "arbitro": "VILLALBA RIVERO, ANTONIO JESÚS C.D. ALHAURIN EL GRANDE F.S. 19-12-2026 19:30 C.D. MANILVA F.S. Alhaurín El Grande - Alhaurín El Grande Pabellón Municipal (Pabellón) Pabellón - Sintético Árbitro: VILLALBA RIVERO, ANTONIO JESÚS"
+    },
+    {
+      "local": "C.D. ALHAURIN EL GRANDE F.S.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:30",
+      "visitante": "C.D. MANILVA F.S.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:00",
+      "visitante": "INTER COSTASUR RADIKAL",
+      "estado": "Programado",
+      "campo": "C.D. INTER GAUCIN 20-12-2026 11:00 CLUB DEPORTIVO ATLETICO RONDA F.S. Pabellón PABELLON DE GAUCIN Pabellón - Sintético",
+      "arbitro": "ZARZUELA SÁNCHEZ, JOSE ANTONIO C.D. INTER GAUCIN 20-12-2026 11:00 CLUB DEPORTIVO ATLETICO RONDA F.S. Pabellón PABELLON DE GAUCIN Pabellón - Sintético Árbitro: ZARZUELA SÁNCHEZ, JOSE ANTONIO"
+    },
+    {
+      "local": "C.D. INTER GAUCIN",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:00",
+      "visitante": "CLUB DEPORTIVO ATLETICO RONDA F.S.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

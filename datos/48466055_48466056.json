@@ -1,0 +1,60 @@
+{
+  "nombre": "2ª Andaluza Senior F.S. (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 18:28",
+  "partidos": [
+    {
+      "local": "C.D. AXARQUIA F.S. AYUNTAMIENTO ALGARROBO",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "C.D. TRABUCO",
+      "estado": "Programado",
+      "campo": "CLUB DEPORTIVO RIVER ALAMEDA FÚTBOL SALA 19-12-2026 18:00 ANTEQUERA FUTSAL CLUB Alameda - José Francisco Torres Narbona ",
+      "arbitro": "MUÑOZ GARCÍA , CARLOS CLUB DEPORTIVO RIVER ALAMEDA FÚTBOL SALA 19-12-2026 18:00 ANTEQUERA FUTSAL CLUB Alameda - José Francisco Torres Narbona Pabellón Municipal (Pabellón) Pabellón - Sintético Árbitro: MUÑOZ GARCÍA , CARLOS"
+    },
+    {
+      "local": "CLUB DEPORTIVO RIVER ALAMEDA FÚTBOL SALA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "ANTEQUERA FUTSAL CLUB",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:00",
+      "visitante": "RIOGORDO C.F.",
+      "estado": "Programado",
+      "campo": "C.D. U.D. PLAYAS DE MÁLAGA F.S. 20-12-2026 11:00 C.D. AV EL TORCAL Málaga - Guadaljaire Pabellón Municipal (Pabellón) Pa",
+      "arbitro": "FERNANDEZ DOMINGUEZ, JOSE ANTONIO C.D. U.D. PLAYAS DE MÁLAGA F.S. 20-12-2026 11:00 C.D. AV EL TORCAL Málaga - Guadaljaire Pabellón Municipal (Pabellón) Pabellón - Sintético Árbitro: FERNANDEZ DOMINGUEZ, JOSE ANTONIO"
+    },
+    {
+      "local": "C.D. U.D. PLAYAS DE MÁLAGA F.S.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
+      "visitante": "C.D. AV EL TORCAL",
+      "estado": "Programado",
+      "campo": "C. D. TORROLES F. S. 20-12-2026 12:30 CLUB DEPORTIVO BENAMOCARRA FUTBOL CLUB Torremolinos - San Miguel Pabellón Municipa",
+      "arbitro": "GONZALEZ ARCAS, DAVID C. D. TORROLES F. S. 20-12-2026 12:30 CLUB DEPORTIVO BENAMOCARRA FUTBOL CLUB Torremolinos - San Miguel Pabellón Municipal (Pabellón) Pabellón - Parquet Árbitro: GONZALEZ ARCAS, DAVID"
+    },
+    {
+      "local": "C. D. TORROLES F. S.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:30",
+      "visitante": "CLUB DEPORTIVO BENAMOCARRA FUTBOL CLUB",
+      "estado": "Programado",
+      "campo": "C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL 20-12-2026 13:30 C.D. MALACITANO FUTSAL Málaga - Trinidad Forus Pabellón Munic",
+      "arbitro": "FERNANDEZ ORTIZ, ALBERTO C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL 20-12-2026 13:30 C.D. MALACITANO FUTSAL Málaga - Trinidad Forus Pabellón Municipal (Pabellón) Pabellón - Parquet Árbitro: FERNANDEZ ORTIZ, ALBERTO"
+    },
+    {
+      "local": "C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:30",
+      "visitante": "C.D. MALACITANO FUTSAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}
