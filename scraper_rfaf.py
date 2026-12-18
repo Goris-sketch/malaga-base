@@ -45,20 +45,27 @@ def obtener_competiciones_malaga():
 
 def obtener_grupos(cod_competicion):
     ref = f"{BASE_URL}?cod_primaria=1000120&temporada={TEMPORADA_ACTUAL}&Sch_Codigo_Delegacion={DELEGACION_MALAGA}"
-    _, html = pedir_texto(EXEC_URL, {
-        "cod_primaria": "1000120",
-        "codcompeticion": cod_competicion,
-        "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
-    }, referer=ref)
-    grupos = []
-    m = re.search(r'var\s+grupos\s*=\s*new\s+Array\s*\((.*?)\)', html, re.S | re.I)
-    if m:
-        pares = re.findall(r'"([^"]*)"', m.group(1))
-        for i in range(0, len(pares) - 1, 2):
-            val, txt = pares[i].strip(), " ".join(pares[i + 1].split())
-            if val and val != "0" and "seleccione" not in txt.lower() and "cargando" not in txt.lower():
-                grupos.append((val, txt))
-    return grupos
+    for intento in range(3):
+        try:
+            _, html = pedir_texto(EXEC_URL, {
+                "cod_primaria": "1000120",
+                "codcompeticion": cod_competicion,
+                "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
+            }, referer=ref)
+            grupos = []
+            m = re.search(r'var\s+grupos\s*=\s*new\s+Array\s*\((.*?)\)', html, re.S | re.I)
+            if m:
+                pares = re.findall(r'"([^"]*)"', m.group(1))
+                for i in range(0, len(pares) - 1, 2):
+                    val, txt = pares[i].strip(), " ".join(pares[i + 1].split())
+                    if val and val != "0" and "seleccione" not in txt.lower() and "cargando" not in txt.lower():
+                        grupos.append((val, txt))
+            if grupos:
+                return grupos
+        except Exception:
+            pass
+        time.sleep(2 + intento)
+    return []
 
 def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
     _, html = pedir_texto(BASE_URL, {
@@ -135,7 +142,7 @@ def main():
         try:
             grupos = obtener_grupos(cod_comp)
             debug_lineas.append(f"  [{cod_comp}] {nombre_comp}: {len(grupos)} grupos")
-            time.sleep(0.15)
+            time.sleep(0.6)
 
             for cod_grupo, nombre_grupo in grupos:
                 liga_id = f"{cod_comp}_{cod_grupo}"
@@ -148,7 +155,7 @@ def main():
                     "nombre": nombre_completo,
                     "partidos_count": len(datos["partidos"])
                 })
-                time.sleep(0.15)
+                time.sleep(0.6)
         except Exception as e:
             debug_lineas.append(f"  ERROR [{cod_comp}] {nombre_comp}: {e}")
 
