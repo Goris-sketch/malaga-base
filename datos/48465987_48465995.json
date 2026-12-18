@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 8",
-  "ultima_actualizacion": "18/12/2026 19:20",
+  "ultima_actualizacion": "18/12/2026 21:41",
   "partidos": [
     {
       "local": "U.D. SANTA ROSALIA MAQUEDA \"B\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:30",
       "visitante": "LAURO C.D. \"B\"",
       "estado": "Programado",
-      "campo": "ATLETICO ESTACION \"C\" - 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal - (",
-      "arbitro": "AGUILAR PEREZ, SERGIO ATLETICO ESTACION \"C\" - 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AGUILAR PEREZ, SERGIO"
+      "campo": "ATLETICO ESTACION \"C\" 5 - 4 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal",
+      "arbitro": "AGUILAR PEREZ, SERGIO ATLETICO ESTACION \"C\" 5 - 4 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AGUILAR PEREZ, SERGIO"
     },
     {
       "local": "ATLETICO ESTACION \"C\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. PIZARRA ATLÉTICO C.F. \"B\"",
       "estado": "Programado",
-      "campo": "MORTADELO U.D. \"B\" 4 - 0 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F",
-      "arbitro": "REYES LASTRA, CARLOS MORTADELO U.D. \"B\" 4 - 0 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
+      "campo": "MORTADELO U.D. \"B\" 4 - 5 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F",
+      "arbitro": "REYES LASTRA, CARLOS MORTADELO U.D. \"B\" 4 - 5 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
     },
     {
       "local": "MORTADELO U.D. \"B\"",

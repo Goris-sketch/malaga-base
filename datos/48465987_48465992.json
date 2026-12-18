@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 5",
-  "ultima_actualizacion": "18/12/2026 19:20",
+  "ultima_actualizacion": "18/12/2026 21:41",
   "partidos": [
     {
       "local": "C.D. RINCON \"C\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:15",
       "visitante": "C.D. CARLINDA \"A\"",
       "estado": "Programado",
-      "campo": "C.D. FUTBOL ROMERAL \"B\" 09 - 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7) ",
-      "arbitro": "GONZALEZ FERNANDEZ, ESTHER C.D. FUTBOL ROMERAL \"B\" 09 - 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
+      "campo": "C.D. FUTBOL ROMERAL \"B\" 0 - 0 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7)",
+      "arbitro": "GONZALEZ FERNANDEZ, ESTHER C.D. FUTBOL ROMERAL \"B\" 0 - 0 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
     },
     {
       "local": "C.D. FUTBOL ROMERAL \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:30",
       "visitante": "C.D. EL PALO FÚTBOL CLUB \"B\"",
       "estado": "Programado",
-      "campo": "C.D. BENAGALBON \"B\" 5 - 9 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) H",
-      "arbitro": "BURGOS CARMONA, ESMERALDA C.D. BENAGALBON \"B\" 5 - 9 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BURGOS CARMONA, ESMERALDA"
+      "campo": "C.D. BENAGALBON \"B\" 2 - 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hie",
+      "arbitro": "BURGOS CARMONA, ESMERALDA C.D. BENAGALBON \"B\" 2 - 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BURGOS CARMONA, ESMERALDA"
     },
     {
       "local": "C.D. BENAGALBON \"B\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 18:30",
       "visitante": "C.D. RONDA \"A\"",
       "estado": "Programado",
-      "campo": "CONEJITO DE MALAGA C.D. \"A\" 1 - 1 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F",
-      "arbitro": "CAMPOS LOPEZ, ANGEL CONEJITO DE MALAGA C.D. \"A\" 1 - 1 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: CAMPOS LOPEZ, ANGEL"
+      "campo": "CONEJITO DE MALAGA C.D. \"A\" - 0 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F7)",
+      "arbitro": "CAMPOS LOPEZ, ANGEL CONEJITO DE MALAGA C.D. \"A\" - 0 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: CAMPOS LOPEZ, ANGEL"
     },
     {
       "local": "CONEJITO DE MALAGA C.D. \"A\"",

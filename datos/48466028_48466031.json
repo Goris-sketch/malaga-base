@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 3",
-  "ultima_actualizacion": "18/12/2026 19:41",
+  "ultima_actualizacion": "18/12/2026 22:02",
   "partidos": [
     {
       "local": "SAN ESTANISLAO C.D.",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:00",
       "visitante": "CD UD DOS HERMANAS SAN ANDRES",
       "estado": "Programado",
-      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" 4 - 18-12-2026 17:00 C.D. CORTIJILLO BAZAN Málaga - Ciudad Jardín J. Torralba Campo M",
-      "arbitro": "SIBARI HAMMAD, TARIK PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" 4 - 18-12-2026 17:00 C.D. CORTIJILLO BAZAN Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIBARI HAMMAD, TARIK"
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" 0 - 4 18-12-2026 17:00 C.D. CORTIJILLO BAZAN Málaga - Ciudad Jardín J. Torralba Campo",
+      "arbitro": "SIBARI HAMMAD, TARIK PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" 0 - 4 18-12-2026 17:00 C.D. CORTIJILLO BAZAN Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIBARI HAMMAD, TARIK"
     },
     {
       "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. CORTIJILLO BAZAN",
       "estado": "Programado",
-      "campo": "C.D. CAMPANILLAS 6 - 0 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artifici",
-      "arbitro": "GONZALEZ ARRABAL, ANDRES C.D. CAMPANILLAS 6 - 0 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ ARRABAL, ANDRES"
+      "campo": "C.D. CAMPANILLAS 2 - 7 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": "GONZALEZ ARRABAL, ANDRES C.D. CAMPANILLAS 2 - 7 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ ARRABAL, ANDRES"
     },
     {
       "local": "C.D. CAMPANILLAS",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 19:00",
       "visitante": "C.D. CASABERMEJA",
       "estado": "Programado",
-      "campo": "C.D. RONDA \"A\" 08 - 0 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
-      "arbitro": "ROBLES GUERRERO, JULIA C.D. RONDA \"A\" 08 - 0 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: ROBLES GUERRERO, JULIA"
+      "campo": "C.D. RONDA \"A\" 0 - 1 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
+      "arbitro": "ROBLES GUERRERO, JULIA C.D. RONDA \"A\" 0 - 1 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: ROBLES GUERRERO, JULIA"
     },
     {
       "local": "C.D. RONDA \"A\"",

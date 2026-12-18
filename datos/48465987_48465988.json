@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 19:20",
+  "ultima_actualizacion": "18/12/2026 21:41",
   "partidos": [
     {
       "local": "C.D. TORREMOYA \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 19:00",
       "visitante": "A.D. ALMAYATE",
       "estado": "Programado",
-      "campo": "LA CALA C.D. \"A\" 18-12-2026 19:00 CF JUVENTUD VELEÑO LA CANTERA \"A\" Rincón de la Victoria - José Ruíz Estadio Municipal ",
-      "arbitro": "MATEOS BRIALES, GUILLERMO LA CALA C.D. \"A\" 18-12-2026 19:00 CF JUVENTUD VELEÑO LA CANTERA \"A\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: MATEOS BRIALES, GUILLERMO"
+      "campo": "LA CALA C.D. \"A\" 5 - 1 18-12-2026 19:00 CF JUVENTUD VELEÑO LA CANTERA \"A\" Rincón de la Victoria - José Ruíz Estadio Muni",
+      "arbitro": "MATEOS BRIALES, GUILLERMO LA CALA C.D. \"A\" 5 - 1 18-12-2026 19:00 CF JUVENTUD VELEÑO LA CANTERA \"A\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: MATEOS BRIALES, GUILLERMO"
     },
     {
       "local": "LA CALA C.D. \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 19:30",
       "visitante": "CF JUVENTUD VELEÑO LA CANTERA \"A\"",
       "estado": "Programado",
-      "campo": "EL MORCHE RVO. \"A\" 18-12-2026 19:30 U.D. ALGARROBO \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa H",
-      "arbitro": "PELAEZ SANCHEZ, FRANCISCO JAVIER EL MORCHE RVO. \"A\" 18-12-2026 19:30 U.D. ALGARROBO \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa Hierba Artificial Árbitro: PELAEZ SANCHEZ, FRANCISCO JAVIER"
+      "campo": "EL MORCHE RVO. \"A\" 23 - 4 18-12-2026 19:30 U.D. ALGARROBO \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa",
+      "arbitro": "PELAEZ SANCHEZ, FRANCISCO JAVIER EL MORCHE RVO. \"A\" 23 - 4 18-12-2026 19:30 U.D. ALGARROBO \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa Hierba Artificial Árbitro: PELAEZ SANCHEZ, FRANCISCO JAVIER"
     },
     {
       "local": "EL MORCHE RVO. \"A\"",
