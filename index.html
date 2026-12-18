@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Málaga Base - Resultados en Directo</title>
+  <title>Málaga Base - Resultados RFAF</title>
   <style>
     :root {
       --bg: #0d1117;
@@ -14,7 +14,7 @@
       --muted: #8b949e;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); max-width: 500px; margin: 0 auto; min-height: 100vh; }
+    body { background: var(--bg); color: var(--text); max-width: 520px; margin: 0 auto; min-height: 100vh; }
     header {
       background: #010409;
       padding: 16px;
@@ -24,15 +24,26 @@
       align-items: center;
       position: sticky;
       top: 0;
+      z-index: 10;
     }
     header h1 { font-size: 1.2rem; color: var(--accent); letter-spacing: 0.5px; }
     .badge { font-size: 0.72rem; background: #1f2937; padding: 4px 8px; border-radius: 12px; color: var(--muted); }
-    .tabs { display: flex; background: var(--card); border-bottom: 1px solid var(--border); }
-    .tab {
-      flex: 1; padding: 12px; text-align: center; cursor: pointer;
-      font-size: 0.9rem; color: var(--muted); border-bottom: 2px solid transparent;
+    .selector-box {
+      padding: 12px 14px;
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
     }
-    .tab.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      outline: none;
+    }
+    select:focus { border-color: var(--accent); }
     main { padding: 14px; }
     .match-card {
       background: var(--card);
@@ -44,20 +55,20 @@
       align-items: center;
       justify-content: space-between;
     }
-    .team { flex: 1; font-size: 0.95rem; font-weight: 500; }
+    .team { flex: 1; font-size: 0.92rem; font-weight: 500; }
     .team.local { text-align: right; padding-right: 12px; }
     .team.visit { text-align: left; padding-left: 12px; }
     .score-box {
       background: #0d1117;
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 6px 12px;
-      min-width: 68px;
+      padding: 6px 10px;
+      min-width: 72px;
       text-align: center;
     }
-    .score { font-size: 1.05rem; font-weight: 700; color: var(--accent); }
+    .score { font-size: 1rem; font-weight: 700; color: var(--accent); }
     .status { font-size: 0.65rem; color: var(--muted); margin-top: 2px; }
-    .footer-info { text-align: center; font-size: 0.75rem; color: var(--muted); margin-top: 16px; }
+    .empty { text-align: center; color: var(--muted); padding: 28px 16px; font-size: 0.9rem; line-height: 1.5; }
   </style>
 </head>
 <body>
@@ -67,73 +78,72 @@
     <span class="badge" id="update-time">Cargando...</span>
   </header>
 
-  <div class="tabs">
-    <div class="tab active" onclick="cambiarTab('partidos', this)">Partidos</div>
-    <div class="tab" onclick="cambiarTab('clasificacion', this)">Clasificación</div>
+  <div class="selector-box">
+    <select id="liga-select" onchange="cargarLiga(this.value)">
+      <option value="">Cargando categorías de Málaga...</option>
+    </select>
   </div>
 
   <main id="content">
-    <p style="text-align:center; color:#8b949e;">Cargando resultados...</p>
+    <p class="empty">Cargando resultados...</p>
   </main>
 
-  <div class="footer-info">
-    Actualización automática desde datos.json
-  </div>
-
   <script>
-    let datosGlobales = null;
-
-    async function cargarDatos() {
+    async function iniciar() {
+      const select = document.getElementById('liga-select');
       try {
-        const res = await fetch('datos.json?t=' + Date.now());
-        if (!res.ok) throw new Error('Sin datos.json todavía');
-        datosGlobales = await res.json();
+        const res = await fetch('ligas.json?t=' + Date.now());
+        if (!res.ok) throw new Error('Sin ligas.json todavía');
+        const ligas = await res.json();
+
+        if (!ligas.length) {
+          select.innerHTML = '<option value="">No se encontraron ligas en RFAF</option>';
+          document.getElementById('update-time').textContent = 'Sin datos';
+          document.getElementById('content').innerHTML =
+            '<p class="empty">El robot se ejecutó pero <code>ligas.json</code> está vacío. Seguramente hace falta ajustar la URL de la RFAF en <code>scraper_rfaf.py</code>.</p>';
+          return;
+        }
+
+        select.innerHTML = ligas.map(l => `<option value="${l.id}">${l.nombre}</option>`).join('');
+        cargarLiga(ligas[0].id);
       } catch (e) {
-        // Datos de ejemplo si aún no has generado datos.json
-        datosGlobales = {
-          ultima_actualizacion: "Modo ejemplo",
-          categoria: "Alevín Málaga",
-          partidos: [
-            { local: "Romeral-Rojos", resultado: "3 - 1", visitante: "CD Teatinos", estado: "Finalizado" },
-            { local: "Puerto Malagueño", resultado: "2 - 2", visitante: "Málaga CF B", estado: "Finalizado" },
-            { local: "Tiro Pichón", resultado: "11:30", visitante: "Mortadelo UD", estado: "Sábado" },
-            { local: "CD Conejito", resultado: "10:00", visitante: "Alhaurín de la Torre", estado: "Domingo" }
-          ]
-        };
+        select.innerHTML = '<option value="">Esperando primera ejecución del robot...</option>';
+        document.getElementById('update-time').textContent = 'Pendiente';
+        document.getElementById('content').innerHTML =
+          '<p class="empty">Aún no se ha generado <code>ligas.json</code>. Ve a la pestaña <b>Actions (Comportamiento)</b> en GitHub y lanza el robot manualmente la primera vez.</p>';
       }
-      document.getElementById('update-time').textContent = datosGlobales.ultima_actualizacion;
-      renderPartidos();
     }
 
-    function renderPartidos() {
+    async function cargarLiga(id) {
+      if (!id) return;
       const cont = document.getElementById('content');
-      cont.innerHTML = datosGlobales.partidos.map(p => `
-        <div class="match-card">
-          <div class="team local">${p.local}</div>
-          <div class="score-box">
-            <div class="score">${p.resultado}</div>
-            <div class="status">${p.estado}</div>
+      cont.innerHTML = '<p class="empty">Cargando partidos...</p>';
+      try {
+        const res = await fetch(`datos/${id}.json?t=` + Date.now());
+        const datos = await res.json();
+        document.getElementById('update-time').textContent = datos.ultima_actualizacion || 'Actualizado';
+
+        if (!datos.partidos || !datos.partidos.length) {
+          cont.innerHTML = '<p class="empty">No hay partidos registrados para este grupo todavía.</p>';
+          return;
+        }
+
+        cont.innerHTML = datos.partidos.map(p => `
+          <div class="match-card">
+            <div class="team local">${p.local}</div>
+            <div class="score-box">
+              <div class="score">${p.resultado}</div>
+              <div class="status">${p.estado}</div>
+            </div>
+            <div class="team visit">${p.visitante}</div>
           </div>
-          <div class="team visit">${p.visitante}</div>
-        </div>
-      `).join('');
+        `).join('');
+      } catch (e) {
+        cont.innerHTML = '<p class="empty">No se pudieron cargar los datos de esta liga.</p>';
+      }
     }
 
-    function renderClasificacion() {
-      document.getElementById('content').innerHTML = `
-        <div class="match-card" style="justify-content:center; color:#8b949e; text-align:center;">
-          En cuanto pongas la URL de la tabla de clasificación de la RFAF en el script Python, aquí aparecerán los puntos y puestos automáticamente.
-        </div>`;
-    }
-
-    function cambiarTab(tab, el) {
-      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-      el.classList.add('active');
-      if (tab === 'partidos') renderPartidos();
-      else renderClasificacion();
-    }
-
-    cargarDatos();
+    iniciar();
   </script>
 </body>
 </html>
