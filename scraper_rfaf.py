@@ -9,8 +9,8 @@ from bs4 import BeautifulSoup
 BASE_URL = "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada"
 EXEC_URL = "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada_Exec"
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-    "Referer": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&temporada=22&Sch_Codigo_Delegacion=8",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Accept-Language": "es-ES,es;q=0.9",
 }
 
 TEMPORADA_ACTUAL = "22"   # 2026-2027
@@ -20,13 +20,14 @@ os.makedirs("datos", exist_ok=True)
 session = requests.Session()
 session.headers.update(HEADERS)
 
-def pedir_texto(url, params):
-    r = session.get(url, params=params, timeout=20)
+def pedir_texto(url, params, referer=None):
+    headers = {"Referer": referer} if referer else {}
+    r = session.get(url, params=params, headers=headers, timeout=25)
     r.encoding = "iso-8859-1"
-    return r.text
+    return r.status_code, r.text
 
 def obtener_competiciones_malaga():
-    html = pedir_texto(BASE_URL, {
+    status, html = pedir_texto(BASE_URL, {
         "cod_primaria": "1000120",
         "temporada": TEMPORADA_ACTUAL,
         "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
@@ -40,14 +41,15 @@ def obtener_competiciones_malaga():
             txt = " ".join(opt.get_text().split())
             if val and val != "0":
                 competiciones.append((val, txt))
-    return competiciones
+    return competiciones, status, len(html)
 
 def obtener_grupos(cod_competicion):
-    html = pedir_texto(EXEC_URL, {
+    ref = f"{BASE_URL}?cod_primaria=1000120&temporada={TEMPORADA_ACTUAL}&Sch_Codigo_Delegacion={DELEGACION_MALAGA}"
+    _, html = pedir_texto(EXEC_URL, {
         "cod_primaria": "1000120",
         "codcompeticion": cod_competicion,
         "Sch_Codigo_Delegacion": DELEGACION_MALAGA,
-    })
+    }, referer=ref)
     grupos = []
     m = re.search(r'var\s+grupos\s*=\s*new\s+Array\s*\((.*?)\)', html, re.S | re.I)
     if m:
@@ -59,7 +61,7 @@ def obtener_grupos(cod_competicion):
     return grupos
 
 def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
-    html = pedir_texto(BASE_URL, {
+    _, html = pedir_texto(BASE_URL, {
         "cod_primaria": "1000120",
         "CodCompeticion": cod_competicion,
         "CodGrupo": cod_grupo,
@@ -79,7 +81,6 @@ def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
         if any(h in cols[0].lower() for h in ["local", "equipo", "fecha"]):
             continue
 
-        # Fila con detalle de campo / árbitro / fecha
         if "árbitro" in texto_fila.lower() or "arbitro" in texto_fila.lower() or "hierba" in texto_fila.lower():
             m_fecha = re.search(r'(\d{2}[-/]\d{2}[-/]\d{4}\s+\d{2}:\d{2})', texto_fila)
             m_arb = re.search(r'[ÁA]rbitro:\s*(.+)$', texto_fila, re.I)
@@ -93,7 +94,6 @@ def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
                 ultimo_partido.update(detalle)
             continue
 
-        # Fila limpia: local | resultado o fecha | visitante
         centro = cols[1]
         es_marcador = bool(re.match(r'^\d{1,2}\s*[-:]\s*\d{1,2}$', centro))
         es_fecha = bool(re.search(r'\d{2}[-/]\d{2}[-/]\d{4}', centro))
@@ -117,10 +117,20 @@ def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
     }
 
 def main():
-    competiciones = obtener_competiciones_malaga()
-    ligas = []
-    debug_lineas = [f"Competiciones encontradas (Málaga/2026-2027): {len(competiciones)}"]
+    competiciones, status, html_len = obtener_competiciones_malaga()
+    debug_lineas = [
+        f"Status HTTP inicial: {status}",
+        f"Longitud HTML inicial: {html_len}",
+        f"Competiciones encontradas (Málaga/2026-2027): {len(competiciones)}",
+    ]
 
+    if not competiciones:
+        debug_lineas.append("AVISO: 0 competiciones. NO se sobrescribe ligas.json para proteger los datos.")
+        with open("debug.txt", "w", encoding="utf-8") as f:
+            f.write("\n".join(debug_lineas))
+        return
+
+    ligas = []
     for cod_comp, nombre_comp in competiciones:
         try:
             grupos = obtener_grupos(cod_comp)
@@ -142,8 +152,9 @@ def main():
         except Exception as e:
             debug_lineas.append(f"  ERROR [{cod_comp}] {nombre_comp}: {e}")
 
-    with open("ligas.json", "w", encoding="utf-8") as f:
-        json.dump(ligas, f, ensure_ascii=False, indent=2)
+    if ligas:
+        with open("ligas.json", "w", encoding="utf-8") as f:
+            json.dump(ligas, f, ensure_ascii=False, indent=2)
 
     debug_lineas.append(f"Total ligas/grupos descargados: {len(ligas)}")
     with open("debug.txt", "w", encoding="utf-8") as f:
