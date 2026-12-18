@@ -1,4 +1,84 @@
 Status HTTP: 200
 Longitud HTML: 82245
-Total enlaces <a> en portada: 153
-Ligas detectadas: 1
+--- DESPLEGABLES (<select>) ENCONTRADOS ---
+
+Select: temporada (14 opciones)
+  - [22] 2026-2027
+  - [21] 2025-2026
+  - [20] 2024-2025
+  - [19] 2023-2024
+  - [18] 2022-2023
+  - [17] 2021-2022
+  - [16] 2020-2021
+  - [15] 2019-2020
+  - [14] 2018-2019
+  - [13] 2017-2018
+  - [12] 2016-2017
+  - [11] 2015-2016
+  - [10] 2014-2015
+  - [9] 2013-2014
+
+Select: Sch_Codigo_Delegacion (10 opciones)
+  - [] -- Todas --
+  - [9] ANDALUZA
+  - [2] Almer�a
+  - [3] C�diz
+  - [4] C�rdoba
+  - [5] Granada
+  - [6] Huelva
+  - [7] Ja�n
+  - [8] M�laga
+  - [1] Sevilla
+
+Select: Sch_Tipo_Juego (5 opciones)
+  - [] -- Todos --
+  - [1] Futbol-Campo
+  - [2] Futbol-7
+  - [3] Futbol-Sala
+  - [5] Futbol-Playa
+
+Select: Sch_Cod_Agrupacion (5 opciones)
+  - [] -- Todas --
+  - [1] Ligas
+  - [12934598] Otras competiciones oficiales
+  - [2] Selecciones
+  - [22640761] Competiciones no oficiales
+
+Select: competicion (508 opciones)
+  - [0] -- Seleccione --
+  - [48466530] Divisi�n Honor S�nior
+  - [48773606] Copa Andaluc�a Senior
+  - [48772387] Copa RFAF
+  - [48680130] 1� ANDALUZA SENIOR (CADIZ)
+  - [48466157] 1� Andaluza S�nior (Granada)
+  - [48466521] 1� Andaluza Senior (Huelva)
+  - [48769610] Copa Andaluc�a - Fase Provincial - 1� Andaluza S�nior (Ja�n)
+  - [48678442] Copa Andaluc�a 1� Andaluza S�nior (Granada)
+  - [48466528] Copa Andaluc�a Fase Provincial 1� ANDALUZA SENIOR (Huelva)
+  - [48786377] 1� Andaluza S�nior (Almer�a)
+  - [48786998] Copa de Andaluc�a - Fase Provincial - 1� Andaluza Senior (Almer�a)
+  - [48466090] 1� Andaluza Senior (Cordoba)
+  - [48789706] Copa Provincial 1� Andaluza S�nior ( Cordoba)
+  - [48466094] 1� Andaluza S�nior (Ja�n)
+  - [48465920] 1� Andaluza S�nior (M�laga)
+  - [48768306] Copa Andaluc�a - Fase Provincial - 1� Andaluza S�nior (M�laga)
+  - [48466124] 1� Andaluza S�nior (Sevilla)
+  - [48674715] Copa 1� Andaluza S�nior (Sevilla)
+  - [48680489] 2� ANDALUZA SENIOR (CADIZ)
+
+Select: grupo (1 opciones)
+  - [0] -- Seleccione --
+
+Select: jornada (1 opciones)
+  - [0] -- Seleccione --
+
+--- ENLACES CON 'Cmp' O 'grupo' ---
+  - Consulta de competiciones: /pnfg/NPcd/NFG_LstCompeticiones_Vis?cod_primaria=1000123
+  - Calendarios y resultados: /pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120
+  - F�tbol-7: /pnfg/NPcd/NFG_Sel_WebSeleccion?cod_primaria=5002065&tipo_juego=2&cod_delegacion=9&cod_seleccion=9005
+  - Futbol-11: /pnfg/NPcd/NFG_Sel_WebSeleccion?cod_primaria=5002065&tipo_juego=1&cod_delegacion=9&cod_seleccion=9002&carga_filtro=1
+  - F�tbol-Sala: /pnfg/NPcd/NFG_Sel_WebSeleccion?cod_primaria=5002065&tipo_juego=3&cod_delegacion=9&cod_seleccion=9019&carga_filtro=1
+  - F�tbol-Playa: /pnfg/NPcd/NFG_Sel_WebSeleccion?cod_primaria=5002065&tipo_juego=5&cod_delegacion=9&cod_seleccion=9016&carga_filtro=1
+  - Consulta de campeonatos: /pnfg/NPcd/NFG_LstCompeticiones_Vis?cod_primaria=1000123&proxima_vez=1&codtemporada=15&Sch_Codigo_Delegacion=9&Sch_Codigo_Tipo_Juego=&Sch_Codigo_Categoria=2554904&Sch_Cod_Agrupacion=&Sch_Cod_Competicion=&Sch_Grupo=&codclub=&Club=&Sch_Nombre_Club=&Sch_Equip
+  - Protocolos de actuaci�n: https://mutualidaddefutbolistas.com/delegacion-territorial-andalucia/
+  - B�squeda por competici�n: /pnfg/NPcd/NFG_Mov_LstCompeticiones?cod_primaria=&competicion=1&rt=1
