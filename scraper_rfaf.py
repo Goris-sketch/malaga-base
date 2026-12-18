@@ -20,6 +20,11 @@ os.makedirs("datos", exist_ok=True)
 session = requests.Session()
 session.headers.update(HEADERS)
 
+def renovar_sesion():
+    global session
+    session = requests.Session()
+    session.headers.update(HEADERS)
+
 def pedir_texto(url, params, referer=None):
     headers = {"Referer": referer} if referer else {}
     r = session.get(url, params=params, headers=headers, timeout=25)
@@ -45,6 +50,7 @@ def obtener_competiciones_malaga():
 
 def obtener_grupos(cod_competicion):
     ref = f"{BASE_URL}?cod_primaria=1000120&temporada={TEMPORADA_ACTUAL}&Sch_Codigo_Delegacion={DELEGACION_MALAGA}"
+    esperas = [15, 25]  # Si la RFAF corta el grifo, esperamos y renovamos sesión
     for intento in range(3):
         try:
             _, html = pedir_texto(EXEC_URL, {
@@ -64,7 +70,9 @@ def obtener_grupos(cod_competicion):
                 return grupos
         except Exception:
             pass
-        time.sleep(2 + intento)
+        if intento < len(esperas):
+            renovar_sesion()
+            time.sleep(esperas[intento])
     return []
 
 def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
@@ -123,6 +131,15 @@ def descargar_partidos(cod_competicion, cod_grupo, nombre_completo):
         "partidos": partidos
     }
 
+def cargar_ligas_previas():
+    if os.path.exists("ligas.json"):
+        try:
+            with open("ligas.json", "r", encoding="utf-8") as f:
+                return {l["id"]: l for l in json.load(f) if "id" in l}
+        except Exception:
+            return {}
+    return {}
+
 def main():
     competiciones, status, html_len = obtener_competiciones_malaga()
     debug_lineas = [
@@ -132,17 +149,22 @@ def main():
     ]
 
     if not competiciones:
-        debug_lineas.append("AVISO: 0 competiciones. NO se sobrescribe ligas.json para proteger los datos.")
+        debug_lineas.append("AVISO: 0 competiciones. NO se sobrescribe ligas.json.")
         with open("debug.txt", "w", encoding="utf-8") as f:
             f.write("\n".join(debug_lineas))
         return
 
-    ligas = []
+    # Priorizamos Alevín para que se descargue siempre entre las primeras
+    competiciones.sort(key=lambda c: 0 if "alev" in c[1].lower() else 1)
+
+    ligas_map = cargar_ligas_previas()
+    nuevos = 0
+
     for cod_comp, nombre_comp in competiciones:
         try:
             grupos = obtener_grupos(cod_comp)
             debug_lineas.append(f"  [{cod_comp}] {nombre_comp}: {len(grupos)} grupos")
-            time.sleep(0.6)
+            time.sleep(1.0)
 
             for cod_grupo, nombre_grupo in grupos:
                 liga_id = f"{cod_comp}_{cod_grupo}"
@@ -150,20 +172,23 @@ def main():
                 datos = descargar_partidos(cod_comp, cod_grupo, nombre_completo)
                 with open(f"datos/{liga_id}.json", "w", encoding="utf-8") as f:
                     json.dump(datos, f, ensure_ascii=False, indent=2)
-                ligas.append({
+                ligas_map[liga_id] = {
                     "id": liga_id,
                     "nombre": nombre_completo,
                     "partidos_count": len(datos["partidos"])
-                })
-                time.sleep(0.6)
+                }
+                nuevos += 1
+                time.sleep(1.0)
         except Exception as e:
             debug_lineas.append(f"  ERROR [{cod_comp}] {nombre_comp}: {e}")
 
-    if ligas:
+    ligas_final = sorted(ligas_map.values(), key=lambda x: x["nombre"])
+    if ligas_final:
         with open("ligas.json", "w", encoding="utf-8") as f:
-            json.dump(ligas, f, ensure_ascii=False, indent=2)
+            json.dump(ligas_final, f, ensure_ascii=False, indent=2)
 
-    debug_lineas.append(f"Total ligas/grupos descargados: {len(ligas)}")
+    debug_lineas.append(f"Grupos actualizados en esta pasada: {nuevos}")
+    debug_lineas.append(f"Total acumulado en ligas.json: {len(ligas_final)}")
     with open("debug.txt", "w", encoding="utf-8") as f:
         f.write("\n".join(debug_lineas))
 
