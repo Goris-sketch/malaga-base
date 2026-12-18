@@ -6,46 +6,52 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://www.rfaf.es"
-# Portada de competiciones de la Delegación de Málaga en la RFAF
-URL_COMPETICIONES_MALAGA = "https://www.rfaf.es/pnfg/NPcd/NFG_CmpCompeticiones?cod_primaria=1000120&cod_delegacion=5"
+URL_PORTADA = "https://www.rfaf.es/pnfg/"
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
 os.makedirs("datos", exist_ok=True)
 
-def obtener_ligas_malaga():
-    """Descubre automáticamente las competiciones y grupos de Málaga."""
+def obtener_ligas():
     ligas = []
+    urls_vistas = set()
     try:
-        r = requests.get(URL_COMPETICIONES_MALAGA, headers=HEADERS, timeout=15)
+        r = requests.get(URL_PORTADA, headers=HEADERS, timeout=20)
         r.encoding = "utf-8"
         soup = BeautifulSoup(r.text, "html.parser")
 
         for a in soup.find_all("a", href=True):
             href = a["href"]
-            texto = a.get_text(strip=True)
-            if "NFG_CmpJornada" in href or "NFG_CmpClasificacion" in href:
-                url_completa = href if href.startswith("http") else f"{BASE_URL}{href}"
-                liga_id = f"liga_{len(ligas) + 1}"
-                ligas.append({
-                    "id": liga_id,
-                    "nombre": texto or liga_id,
-                    "url": url_completa
-                })
+            texto = " ".join(a.get_text().split())
+            if any(k in href for k in ["NFG_CmpJornada", "NFG_CmpClasificacion", "NFG_CmpCompeticiones", "cod_grupo", "cod_competicion"]):
+                url_completa = href if href.startswith("http") else f"{BASE_URL}{href if href.startswith('/') else '/pnfg/' + href}"
+                if url_completa not in urls_vistas:
+                    urls_vistas.add(url_completa)
+                    ligas.append({
+                        "id": f"liga_{len(ligas) + 1}",
+                        "nombre": texto or f"Competición {len(ligas) + 1}",
+                        "url": url_completa
+                    })
+
+        # Guardamos un resumen por si necesitamos depurar
+        with open("debug.txt", "w", encoding="utf-8") as f:
+            f.write(f"Status HTTP: {r.status_code}\n")
+            f.write(f"Longitud HTML: {len(r.text)}\n")
+            f.write(f"Total enlaces <a> en portada: {len(soup.find_all('a', href=True))}\n")
+            f.write(f"Ligas detectadas: {len(ligas)}\n")
     except Exception as e:
-        print(f"Error descubriendo ligas: {e}")
+        with open("debug.txt", "w", encoding="utf-8") as f:
+            f.write(f"Error: {e}\n")
     return ligas
 
 def descargar_liga(liga):
-    """Descarga los partidos/tabla de un grupo concreto."""
     partidos = []
     try:
         r = requests.get(liga["url"], headers=HEADERS, timeout=15)
         r.encoding = "utf-8"
         soup = BeautifulSoup(r.text, "html.parser")
-
         for fila in soup.select("table tr"):
             cols = [td.get_text(strip=True) for td in fila.find_all("td")]
             if len(cols) >= 3 and cols[0] and cols[2]:
@@ -55,8 +61,8 @@ def descargar_liga(liga):
                     "visitante": cols[2],
                     "estado": "Finalizado" if "-" in cols[1] else "Programado"
                 })
-    except Exception as e:
-        print(f"Error en {liga['nombre']}: {e}")
+    except Exception:
+        pass
 
     datos = {
         "nombre": liga["nombre"],
@@ -67,17 +73,13 @@ def descargar_liga(liga):
         json.dump(datos, f, ensure_ascii=False, indent=2)
 
 def main():
-    ligas = obtener_ligas_malaga()
+    ligas = obtener_ligas()
     with open("ligas.json", "w", encoding="utf-8") as f:
         json.dump(ligas, f, ensure_ascii=False, indent=2)
 
-    print(f"Encontradas {len(ligas)} ligas. Descargando...")
-    # Pausa de 1.5s entre cada liga para evitar bloqueos de la RFAF
-    for liga in ligas:
+    for liga in ligas[:30]:  # Límite inicial para no saturar en la primera prueba
         descargar_liga(liga)
-        time.sleep(1.5)
-
-    print("¡Actualización completa!")
+        time.sleep(1)
 
 if __name__ == "__main__":
     main()
