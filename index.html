@@ -41,7 +41,6 @@
       font-family: 'JetBrains Mono', monospace;
     }
 
-    /* TOP BAR ESTILO GORIS */
     .navbar {
       position: sticky;
       top: 0;
@@ -119,14 +118,12 @@
       background: #e4e4e7;
     }
 
-    /* CONTENEDOR PRINCIPAL */
     .container {
       max-width: 1040px;
       margin: 0 auto;
       padding: 40px 20px 64px;
     }
 
-    /* HERO */
     .hero {
       margin-bottom: 36px;
       border-bottom: 1px solid var(--border);
@@ -164,7 +161,6 @@
       max-width: 580px;
     }
 
-    /* CONTROLES: SELECTOR DE LIGA Y BUSCADOR */
     .controls {
       display: grid;
       grid-template-columns: 1fr 280px;
@@ -212,7 +208,6 @@
       border-color: var(--white);
     }
 
-    /* CABECERA DE LIGA */
     .section-meta {
       display: flex;
       align-items: center;
@@ -235,7 +230,6 @@
       color: var(--muted);
     }
 
-    /* TARJETAS DE PARTIDOS */
     .matches-list {
       display: flex;
       flex-direction: column;
@@ -338,7 +332,6 @@
       font-size: 0.9rem;
     }
 
-    /* FOOTER */
     footer {
       border-top: 1px solid var(--border);
       padding: 24px 20px;
@@ -412,7 +405,6 @@
     let partidosActuales = [];
 
     function esFilaBasura(p) {
-      // Filtra las filas duplicadas de la RFAF que traen campo, hierba artificial y árbitro pegados
       const txt = `${p.local} ${p.resultado} ${p.visitante}`.toLowerCase();
       if (txt.includes('árbitro') || txt.includes('arbitro') || txt.includes('hierba') || txt.includes('campo municipal')) {
         return true;
@@ -420,8 +412,7 @@
       if (p.local.length > 48 || p.visitante.length > 48) {
         return true;
       }
-      // Evita filas donde el "resultado" es el nombre del equipo local repetido
-      if (p.resultado.trim().toLowerCase() === p.local.trim().toLowerCase()) {
+      if ((p.resultado || '').trim().toLowerCase() === (p.local || '').trim().toLowerCase()) {
         return true;
       }
       return false;
@@ -429,11 +420,9 @@
 
     function clasificarEstado(resultado) {
       const r = (resultado || '').trim();
-      // Marcador real tipo "2 - 1" o "0-3"
       if (/^\d{1,2}\s*[-:]\s*\d{1,2}$/.test(r)) {
         return { texto: 'FINALIZADO', finalizado: true };
       }
-      // Fecha/hora tipo "19-12-2026 17:00"
       if (/\d{2}[-/]\d{2}[-/]\d{4}/.test(r) || r === '' || r.toLowerCase() === 'vs') {
         return { texto: 'PROGRAMADO', finalizado: false };
       }
@@ -452,6 +441,7 @@
 
       cont.innerHTML = lista.map(p => {
         const estado = clasificarEstado(p.resultado);
+        const infoExtra = [p.fecha_hora, p.campo, p.arbitro ? `Árbitro: ${p.arbitro}` : ''].filter(Boolean).join(' · ');
         return `
           <div class="match-card">
             <div class="team local">${p.local}</div>
@@ -460,6 +450,7 @@
               <div class="score-status">${estado.texto}</div>
             </div>
             <div class="team visit">${p.visitante}</div>
+            ${infoExtra ? `<div class="mono" style="grid-column: 1 / -1; text-align:center; font-size:0.68rem; color:#8b8b93; border-top:1px solid #202024; padding-top:8px; margin-top:4px;">${infoExtra}</div>` : ''}
           </div>
         `;
       }).join('');
