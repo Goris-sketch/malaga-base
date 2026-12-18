@@ -1,0 +1,35 @@
+name: Actualizar Resultados RFAF
+
+on:
+  schedule:
+    - cron: '0 */2 * * *' # Se ejecuta solo cada 2 horas
+  workflow_dispatch: # Botón manual para actualizar cuando quieras
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar librerías
+        run: pip install requests beautifulsoup4
+
+      - name: Ejecutar scraper
+        run: python scraper_rfaf.py
+
+      - name: Guardar nuevo datos.json
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add datos.json
+          git commit -m "Actualización automática de resultados" || exit 0
+          git push
