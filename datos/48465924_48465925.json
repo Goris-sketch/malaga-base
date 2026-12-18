@@ -1,78 +1,60 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 17:33",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "COMPETA CF 4 - 3 17-12-2026 20:30 C.D. CRUZ HUMILLADERO F.S. Cómpeta - Campo Municipal (F11-F7) Hierba Artificial Árbitro: TORO MUÑOZ, IVAN",
-      "resultado": "COMPETA CF",
-      "visitante": "4 - 3 17-12-2026 20:30",
-      "estado": "Programado"
-    },
-    {
       "local": "COMPETA CF",
-      "resultado": "4 - 3 17-12-2026 20:30",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:30",
       "visitante": "C.D. CRUZ HUMILLADERO F.S.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. CIUDAD DE MÁLAGA 2026 19-12-2026 16:30 BENAMOCARRA U.D. Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ ORTIZ, JOSE MIGUEL",
-      "resultado": "C.D. CIUDAD DE MÁLAGA 2026",
-      "visitante": "19-12-2026 16:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. CIUDAD DE MÁLAGA 2026 19-12-2026 16:30 BENAMOCARRA U.D. Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artifi",
+      "arbitro": "RODRIGUEZ ORTIZ, JOSE MIGUEL C.D. CIUDAD DE MÁLAGA 2026 19-12-2026 16:30 BENAMOCARRA U.D. Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ ORTIZ, JOSE MIGUEL"
     },
     {
       "local": "C.D. CIUDAD DE MÁLAGA 2026",
-      "resultado": "19-12-2026 16:30",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
       "visitante": "BENAMOCARRA U.D.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. E.F. JOSE SANTACRUZ 19-12-2026 18:00 CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: HASERFATY DE BUYSER, ELIAS",
-      "resultado": "C.D. E.F. JOSE SANTACRUZ",
-      "visitante": "19-12-2026 18:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. E.F. JOSE SANTACRUZ 19-12-2026 18:00 CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO Vélez Málaga - Fernando Hierro Camp",
+      "arbitro": "HASERFATY DE BUYSER, ELIAS C.D. E.F. JOSE SANTACRUZ 19-12-2026 18:00 CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: HASERFATY DE BUYSER, ELIAS"
     },
     {
       "local": "C.D. E.F. JOSE SANTACRUZ",
-      "resultado": "19-12-2026 18:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 20:00",
       "visitante": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "BEZMILIANA C.ATL 19-12-2026 20:00 LA CALA C.D. Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BENITEZ MORALES, DAVID",
-      "resultado": "BEZMILIANA C.ATL",
-      "visitante": "19-12-2026 20:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "BEZMILIANA C.ATL 19-12-2026 20:00 LA CALA C.D. Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artif",
+      "arbitro": "BENITEZ MORALES, DAVID BEZMILIANA C.ATL 19-12-2026 20:00 LA CALA C.D. Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BENITEZ MORALES, DAVID"
     },
     {
       "local": "BEZMILIANA C.ATL",
-      "resultado": "19-12-2026 20:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 20:00",
       "visitante": "LA CALA C.D.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "CLUB DEPORTIVO TORROX 19-12-2026 20:00 C.D. MÁLAGA JUNIORS F.C. Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALMA NAVARRO, MARIA DEL CARMEN",
-      "resultado": "CLUB DEPORTIVO TORROX",
-      "visitante": "19-12-2026 20:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "CLUB DEPORTIVO TORROX 19-12-2026 20:00 C.D. MÁLAGA JUNIORS F.C. Torrox - San Roque Campo Municipal (F11-F7) Hierba Artif",
+      "arbitro": "PALMA NAVARRO, MARIA DEL CARMEN CLUB DEPORTIVO TORROX 19-12-2026 20:00 C.D. MÁLAGA JUNIORS F.C. Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALMA NAVARRO, MARIA DEL CARMEN"
     },
     {
       "local": "CLUB DEPORTIVO TORROX",
-      "resultado": "19-12-2026 20:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:00",
       "visitante": "C.D. MÁLAGA JUNIORS F.C.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "RECREATIVO ALMACHAR 20-12-2026 17:00 SAN ESTANISLAO C.D. Salvador Fernández Marín - Campo Municipal (F11-F7) Hierba Artificial Árbitro: FERNANDEZ LARA, ALEJANDRO",
-      "resultado": "RECREATIVO ALMACHAR",
-      "visitante": "20-12-2026 17:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "RECREATIVO ALMACHAR 20-12-2026 17:00 SAN ESTANISLAO C.D. Salvador Fernández Marín - Campo Municipal (F11-F7) Hierba Arti",
+      "arbitro": "FERNANDEZ LARA, ALEJANDRO RECREATIVO ALMACHAR 20-12-2026 17:00 SAN ESTANISLAO C.D. Salvador Fernández Marín - Campo Municipal (F11-F7) Hierba Artificial Árbitro: FERNANDEZ LARA, ALEJANDRO"
     },
     {
       "local": "RECREATIVO ALMACHAR",
-      "resultado": "20-12-2026 17:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:00",
       "visitante": "SAN ESTANISLAO C.D.",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

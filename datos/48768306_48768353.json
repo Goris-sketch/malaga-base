@@ -1,18 +1,15 @@
 {
   "nombre": "Copa Andalucía - Fase Provincial - 1ª Andaluza Sénior (Málaga) - Grupo único",
-  "ultima_actualizacion": "18/12/2026 17:33",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "(Clasificado) CARTAMA C.D. 4 - 2 06-09-2026 20:30 C.D. MIJAS Cártama - Joaquín Martín Díaz Campo Municipal (F11,F7) Hierba Artificial Árbitro: COMINO MENDEZ, JULIO",
-      "resultado": "(Clasificado) CARTAMA C.D.",
-      "visitante": "4 - 2 06-09-2026 20:30",
-      "estado": "Programado"
-    },
-    {
       "local": "(Clasificado) CARTAMA C.D.",
-      "resultado": "4 - 2 06-09-2026 20:30",
+      "resultado": "VS",
+      "fecha_hora": "4 - 2 06-09-2026 20:30",
       "visitante": "C.D. MIJAS",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

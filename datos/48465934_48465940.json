@@ -1,96 +1,78 @@
 {
   "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 6",
-  "ultima_actualizacion": "18/12/2026 17:34",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "MARBELLA F.C. 19-12-2026 16:00 C.E.S. NUEVA ANDALUCIA \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: NAVARRO RAMÍREZ, VÍCTOR",
-      "resultado": "MARBELLA F.C.",
-      "visitante": "19-12-2026 16:00",
-      "estado": "Programado"
-    },
-    {
       "local": "MARBELLA F.C.",
-      "resultado": "19-12-2026 16:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:45",
       "visitante": "C.E.S. NUEVA ANDALUCIA \"B\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "CD JUVENTUD DE TORREMOLINOS CF 19-12-2026 19:45 FUENGIROLA ATHLETIC CLUB C.D. Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F11-F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN",
-      "resultado": "CD JUVENTUD DE TORREMOLINOS CF",
-      "visitante": "19-12-2026 19:45",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "CD JUVENTUD DE TORREMOLINOS CF 19-12-2026 19:45 FUENGIROLA ATHLETIC CLUB C.D. Torremolinos - Ciudad de Torremolinos Comp",
+      "arbitro": "ROMAN NAVAS, ADRIAN CD JUVENTUD DE TORREMOLINOS CF 19-12-2026 19:45 FUENGIROLA ATHLETIC CLUB C.D. Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F11-F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
     },
     {
       "local": "CD JUVENTUD DE TORREMOLINOS CF",
-      "resultado": "19-12-2026 19:45",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:45",
       "visitante": "FUENGIROLA ATHLETIC CLUB C.D.",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "ESTEPONENSE C.D.F. \"B\"",
-      "resultado": "vs",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:00",
       "visitante": "Descansa",
-      "estado": "Programado"
-    },
-    {
-      "local": "C.D. OSO C.F. 20-12-2026 13:00 C.D. AS.DVA. PABLO PICASO C.F. \"B\" Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: ZEA VILLALBA, JESUS JAVIER",
-      "resultado": "C.D. OSO C.F.",
-      "visitante": "20-12-2026 13:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. OSO C.F. 20-12-2026 13:00 C.D. AS.DVA. PABLO PICASO C.F. \"B\" Marbella - Santa María Chapas Polideportivo (F11-F7) H",
+      "arbitro": "ZEA VILLALBA, JESUS JAVIER C.D. OSO C.F. 20-12-2026 13:00 C.D. AS.DVA. PABLO PICASO C.F. \"B\" Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: ZEA VILLALBA, JESUS JAVIER"
     },
     {
       "local": "C.D. OSO C.F.",
-      "resultado": "20-12-2026 13:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:30",
       "visitante": "C.D. AS.DVA. PABLO PICASO C.F. \"B\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. MIJAS \"A\" 20-12-2026 17:30 C.D. ATLETICO BENAMIEL C.F. \"A\" Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: RUEDA MALDONADO, ALEJANDRO",
-      "resultado": "C.D. MIJAS \"A\"",
-      "visitante": "20-12-2026 17:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. MIJAS \"A\" 20-12-2026 17:30 C.D. ATLETICO BENAMIEL C.F. \"A\" Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba ",
+      "arbitro": "RUEDA MALDONADO, ALEJANDRO C.D. MIJAS \"A\" 20-12-2026 17:30 C.D. ATLETICO BENAMIEL C.F. \"A\" Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: RUEDA MALDONADO, ALEJANDRO"
     },
     {
       "local": "C.D. MIJAS \"A\"",
-      "resultado": "20-12-2026 17:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:45",
       "visitante": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. 20-12-2026 17:45 C.D. VAZQUEZ CULTURAL Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: CASTILLO CORTES, JAVIER",
-      "resultado": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
-      "visitante": "20-12-2026 17:45",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. 20-12-2026 17:45 C.D. VAZQUEZ CULTURAL Benalmádena Pueblo Ramón Rico - Campo ",
+      "arbitro": "CASTILLO CORTES, JAVIER C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. 20-12-2026 17:45 C.D. VAZQUEZ CULTURAL Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: CASTILLO CORTES, JAVIER"
     },
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
-      "resultado": "20-12-2026 17:45",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
       "visitante": "C.D. VAZQUEZ CULTURAL",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. ESTEPONA FÚTBOL BASE \"A\" 20-12-2026 18:00 C.D. CALA MIJAS \"A\" Estepona - Francisco Muñoz Pérez Estadio Municipal (F11,F7) Hierba Artificial Árbitro: JIMENEZ AVILA, RUBEN",
-      "resultado": "C.D. ESTEPONA FÚTBOL BASE \"A\"",
-      "visitante": "20-12-2026 18:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. ESTEPONA FÚTBOL BASE \"A\" 20-12-2026 18:00 C.D. CALA MIJAS \"A\" Estepona - Francisco Muñoz Pérez Estadio Municipal (F",
+      "arbitro": "JIMENEZ AVILA, RUBEN C.D. ESTEPONA FÚTBOL BASE \"A\" 20-12-2026 18:00 C.D. CALA MIJAS \"A\" Estepona - Francisco Muñoz Pérez Estadio Municipal (F11,F7) Hierba Artificial Árbitro: JIMENEZ AVILA, RUBEN"
     },
     {
       "local": "C.D. ESTEPONA FÚTBOL BASE \"A\"",
-      "resultado": "20-12-2026 18:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
       "visitante": "C.D. CALA MIJAS \"A\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO 20-12-2026 20:00 C.D. FUTBOL BANUS \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: MESSOUAB , ILIAS",
-      "resultado": "C.D. ATLÉTICO DE MARBELLA PARAISO",
-      "visitante": "20-12-2026 20:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. ATLÉTICO DE MARBELLA PARAISO 20-12-2026 20:00 C.D. FUTBOL BANUS \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7)",
+      "arbitro": "MESSOUAB , ILIAS C.D. ATLÉTICO DE MARBELLA PARAISO 20-12-2026 20:00 C.D. FUTBOL BANUS \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: MESSOUAB , ILIAS"
     },
     {
       "local": "C.D. ATLÉTICO DE MARBELLA PARAISO",
-      "resultado": "20-12-2026 20:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
       "visitante": "C.D. FUTBOL BANUS \"A\"",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

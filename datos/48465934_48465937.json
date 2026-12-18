@@ -1,90 +1,78 @@
 {
   "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 3",
-  "ultima_actualizacion": "18/12/2026 17:34",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "C.D. SAN ESTANISLAO \"A\" 2 - 17-12-2026 18:45 ALHAURIN DE LA TORRE C.F. \"B\" Málaga - San Estanislao Colegio (F11-F7) Hierba Artificial Árbitro: GARRIDO BUSTAMANTE, ALBERTO",
-      "resultado": "C.D. SAN ESTANISLAO \"A\"",
-      "visitante": "2 - 17-12-2026 18:45",
-      "estado": "Programado"
-    },
-    {
       "local": "C.D. SAN ESTANISLAO \"A\"",
-      "resultado": "2 - 17-12-2026 18:45",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 17:00",
       "visitante": "ALHAURIN DE LA TORRE C.F. \"B\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. CORTIJILLO BAZAN \"A\" 19-12-2026 17:00 C. D. TEATINOS C. F. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ CABRERA, IGNACIO",
-      "resultado": "C.D. CORTIJILLO BAZAN \"A\"",
-      "visitante": "19-12-2026 17:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. CORTIJILLO BAZAN \"A\" 19-12-2026 17:00 C. D. TEATINOS C. F. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierb",
+      "arbitro": "GONZALEZ CABRERA, IGNACIO C.D. CORTIJILLO BAZAN \"A\" 19-12-2026 17:00 C. D. TEATINOS C. F. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ CABRERA, IGNACIO"
     },
     {
       "local": "C.D. CORTIJILLO BAZAN \"A\"",
-      "resultado": "19-12-2026 17:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 17:00",
       "visitante": "C. D. TEATINOS C. F.",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "MOLLINA C.D.",
-      "resultado": "vs",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "Descansa",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "C.D. CHURRIANA",
-      "resultado": "vs",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:15",
       "visitante": "C.D. BENALMADENA ATLETICO \"A\"",
-      "estado": "Programado"
-    },
-    {
-      "local": "U.D. MORTADELO 20-12-2026 13:15 C.D. SIERRA DE YEGUAS Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ MORENO, GONZALO",
-      "resultado": "U.D. MORTADELO",
-      "visitante": "20-12-2026 13:15",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "U.D. MORTADELO 20-12-2026 13:15 C.D. SIERRA DE YEGUAS Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hie",
+      "arbitro": "RODRIGUEZ MORENO, GONZALO U.D. MORTADELO 20-12-2026 13:15 C.D. SIERRA DE YEGUAS Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ MORENO, GONZALO"
     },
     {
       "local": "U.D. MORTADELO",
-      "resultado": "20-12-2026 13:15",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 14:00",
       "visitante": "C.D. SIERRA DE YEGUAS",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. TIRO PICHON 20-12-2026 14:00 U.D. LOS PRADOS \"A\" Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial Árbitro: SANCHEZ ALCANTARA, PEDRO TOMAS",
-      "resultado": "C.D. TIRO PICHON",
-      "visitante": "20-12-2026 14:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. TIRO PICHON 20-12-2026 14:00 U.D. LOS PRADOS \"A\" Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "SANCHEZ ALCANTARA, PEDRO TOMAS C.D. TIRO PICHON 20-12-2026 14:00 U.D. LOS PRADOS \"A\" Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial Árbitro: SANCHEZ ALCANTARA, PEDRO TOMAS"
     },
     {
       "local": "C.D. TIRO PICHON",
-      "resultado": "20-12-2026 14:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 15:45",
       "visitante": "U.D. LOS PRADOS \"A\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "ARCHIDONA ATCO. 20-12-2026 15:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: DIAZ ROSAS, RUBEN",
-      "resultado": "ARCHIDONA ATCO.",
-      "visitante": "20-12-2026 15:45",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "ARCHIDONA ATCO. 20-12-2026 15:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba",
+      "arbitro": "DIAZ ROSAS, RUBEN ARCHIDONA ATCO. 20-12-2026 15:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: DIAZ ROSAS, RUBEN"
     },
     {
       "local": "ARCHIDONA ATCO.",
-      "resultado": "20-12-2026 15:45",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 16:00",
       "visitante": "C.D. LA UNIDAD NUEVA MALAGA \"A\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. ATLÉTICO ALHAURÍN \"B\" 20-12-2026 16:00 C.D. CONEJITO DE MALAGA \"B\" Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: LOPEZ RUEDA, JUAN",
-      "resultado": "C.D. ATLÉTICO ALHAURÍN \"B\"",
-      "visitante": "20-12-2026 16:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. ATLÉTICO ALHAURÍN \"B\" 20-12-2026 16:00 C.D. CONEJITO DE MALAGA \"B\" Alhaurín de la Torre - El Pinar Campo Municipal ",
+      "arbitro": "LOPEZ RUEDA, JUAN C.D. ATLÉTICO ALHAURÍN \"B\" 20-12-2026 16:00 C.D. CONEJITO DE MALAGA \"B\" Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: LOPEZ RUEDA, JUAN"
     },
     {
       "local": "C.D. ATLÉTICO ALHAURÍN \"B\"",
-      "resultado": "20-12-2026 16:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 16:00",
       "visitante": "C.D. CONEJITO DE MALAGA \"B\"",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

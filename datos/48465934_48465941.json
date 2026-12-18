@@ -1,96 +1,78 @@
 {
   "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 7",
-  "ultima_actualizacion": "18/12/2026 17:34",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "U.D BENAHAVIS C.F 19-12-2026 17:00 U.D. SAN PEDRO \"A\" Benahavís - Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: RIVAS DOMINGUEZ, JOSE FRANCISCO",
-      "resultado": "U.D BENAHAVIS C.F",
-      "visitante": "19-12-2026 17:00",
-      "estado": "Programado"
-    },
-    {
       "local": "U.D BENAHAVIS C.F",
-      "resultado": "19-12-2026 17:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 17:00",
       "visitante": "U.D. SAN PEDRO \"A\"",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "PEÑA COMPADRES",
-      "resultado": "vs",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:15",
       "visitante": "U.D. CASARES",
-      "estado": "Programado"
-    },
-    {
-      "local": "C.D. ATLETICO BENAMIEL C.F. \"B\" 20-12-2026 12:15 CANDOR C.F. Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: MUÑOZ PEREZ, IVAN",
-      "resultado": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
-      "visitante": "20-12-2026 12:15",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" 20-12-2026 12:15 CANDOR C.F. Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba A",
+      "arbitro": "MUÑOZ PEREZ, IVAN C.D. ATLETICO BENAMIEL C.F. \"B\" 20-12-2026 12:15 CANDOR C.F. Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: MUÑOZ PEREZ, IVAN"
     },
     {
       "local": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
-      "resultado": "20-12-2026 12:15",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:00",
       "visitante": "CANDOR C.F.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "CALA MIJAS C.D. \"B\" 20-12-2026 13:00 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: GALLEGO SERRANO, ISMAEL",
-      "resultado": "CALA MIJAS C.D. \"B\"",
-      "visitante": "20-12-2026 13:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "CALA MIJAS C.D. \"B\" 20-12-2026 13:00 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Francisco Santana Paquirri Campo Municipal (F",
+      "arbitro": "GALLEGO SERRANO, ISMAEL CALA MIJAS C.D. \"B\" 20-12-2026 13:00 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: GALLEGO SERRANO, ISMAEL"
     },
     {
       "local": "CALA MIJAS C.D. \"B\"",
-      "resultado": "20-12-2026 13:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:30",
       "visitante": "C.D. ESTEPONA FUTBOL BASE \"B\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "U.D. FUENGIROLA LOS BOLICHES 20-12-2026 13:30 PABLO PICASSO CD AS.DVA. CF \"A\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARMONA SEDEÑO, ANGEL",
-      "resultado": "U.D. FUENGIROLA LOS BOLICHES",
-      "visitante": "20-12-2026 13:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "U.D. FUENGIROLA LOS BOLICHES 20-12-2026 13:30 PABLO PICASSO CD AS.DVA. CF \"A\" Fuengirola - Suel Campo Municipal (F11-F7)",
+      "arbitro": "CARMONA SEDEÑO, ANGEL U.D. FUENGIROLA LOS BOLICHES 20-12-2026 13:30 PABLO PICASSO CD AS.DVA. CF \"A\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARMONA SEDEÑO, ANGEL"
     },
     {
       "local": "U.D. FUENGIROLA LOS BOLICHES",
-      "resultado": "20-12-2026 13:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 15:30",
       "visitante": "PABLO PICASSO CD AS.DVA. CF \"A\"",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. MIJAS \"B\" 20-12-2026 15:30 C.D. JUANITO DE FUENGIROLA Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: CALIN LISNIUC, CLAUDIU FLORIN",
-      "resultado": "C.D. MIJAS \"B\"",
-      "visitante": "20-12-2026 15:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. MIJAS \"B\" 20-12-2026 15:30 C.D. JUANITO DE FUENGIROLA Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artif",
+      "arbitro": "CALIN LISNIUC, CLAUDIU FLORIN C.D. MIJAS \"B\" 20-12-2026 15:30 C.D. JUANITO DE FUENGIROLA Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: CALIN LISNIUC, CLAUDIU FLORIN"
     },
     {
       "local": "C.D. MIJAS \"B\"",
-      "resultado": "20-12-2026 15:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:00",
       "visitante": "C.D. JUANITO DE FUENGIROLA",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. FUTBOL BANUS \"B\" 20-12-2026 17:00 C.E.S. NUEVA ANDALUCIA Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Artificial Árbitro: ORTEGA SANCHEZ, FRANCISCO MANUEL",
-      "resultado": "C.D. FUTBOL BANUS \"B\"",
-      "visitante": "20-12-2026 17:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. FUTBOL BANUS \"B\" 20-12-2026 17:00 C.E.S. NUEVA ANDALUCIA Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Art",
+      "arbitro": "ORTEGA SANCHEZ, FRANCISCO MANUEL C.D. FUTBOL BANUS \"B\" 20-12-2026 17:00 C.E.S. NUEVA ANDALUCIA Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Artificial Árbitro: ORTEGA SANCHEZ, FRANCISCO MANUEL"
     },
     {
       "local": "C.D. FUTBOL BANUS \"B\"",
-      "resultado": "20-12-2026 17:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
       "visitante": "C.E.S. NUEVA ANDALUCIA",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "ESTEPONENSE C.D.F. \"A\" 20-12-2026 20:00 C.D. FÚTBOL CLUB MARBELLI Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artificial Árbitro: DOMINGUEZ AGUILERA, PEDRO",
-      "resultado": "ESTEPONENSE C.D.F. \"A\"",
-      "visitante": "20-12-2026 20:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "ESTEPONENSE C.D.F. \"A\" 20-12-2026 20:00 C.D. FÚTBOL CLUB MARBELLI Estepona - San Fernando Campo Municipal (F11,F7) Hierb",
+      "arbitro": "DOMINGUEZ AGUILERA, PEDRO ESTEPONENSE C.D.F. \"A\" 20-12-2026 20:00 C.D. FÚTBOL CLUB MARBELLI Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artificial Árbitro: DOMINGUEZ AGUILERA, PEDRO"
     },
     {
       "local": "ESTEPONENSE C.D.F. \"A\"",
-      "resultado": "20-12-2026 20:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
       "visitante": "C.D. FÚTBOL CLUB MARBELLI",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

@@ -1,78 +1,60 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 2",
-  "ultima_actualizacion": "18/12/2026 17:34",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "UNIÓN DEPORTIVA FUENTE DE PIEDRA C.F. 19-12-2026 17:00 CD VILLANUEVA DE LA CONCEPCION Fuente de Piedra - Campo Municipal (F11-F7) Hierba Artificial Árbitro: QUERINO GARCÍA , ELOY",
-      "resultado": "UNIÓN DEPORTIVA FUENTE DE PIEDRA C.F.",
-      "visitante": "19-12-2026 17:00",
-      "estado": "Programado"
-    },
-    {
       "local": "UNIÓN DEPORTIVA FUENTE DE PIEDRA C.F.",
-      "resultado": "19-12-2026 17:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:15",
       "visitante": "CD VILLANUEVA DE LA CONCEPCION",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "CD RACING MALAGUEÑO 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: PINILLA MOLINA, FERNANDO LUIS",
-      "resultado": "CD RACING MALAGUEÑO",
-      "visitante": "19-12-2026 19:15",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "CD RACING MALAGUEÑO 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba A",
+      "arbitro": "PINILLA MOLINA, FERNANDO LUIS CD RACING MALAGUEÑO 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: PINILLA MOLINA, FERNANDO LUIS"
     },
     {
       "local": "CD RACING MALAGUEÑO",
-      "resultado": "19-12-2026 19:15",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:00",
       "visitante": "ALMARGEN UNION DVA C.D.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "SAN JULIAN ATLÉTICO 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO",
-      "resultado": "SAN JULIAN ATLÉTICO",
-      "visitante": "20-12-2026 12:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "SAN JULIAN ATLÉTICO 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "RODRIGUEZ GUERRERO, SANTIAGO SAN JULIAN ATLÉTICO 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO"
     },
     {
       "local": "SAN JULIAN ATLÉTICO",
-      "resultado": "20-12-2026 12:00",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:30",
       "visitante": "C.D. MOLLINA",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.F. UNION DEPORTIVA ALAMEDA 20-12-2026 17:30 UNIÓN DEPORTIVA TAPIA Alameda - Antonio Soriano Melero Campo Municipal (F11,F7) Hierba Artificial Árbitro: MORALES MUÑOZ , ADRIAN",
-      "resultado": "C.F. UNION DEPORTIVA ALAMEDA",
-      "visitante": "20-12-2026 17:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.F. UNION DEPORTIVA ALAMEDA 20-12-2026 17:30 UNIÓN DEPORTIVA TAPIA Alameda - Antonio Soriano Melero Campo Municipal (F1",
+      "arbitro": "MORALES MUÑOZ , ADRIAN C.F. UNION DEPORTIVA ALAMEDA 20-12-2026 17:30 UNIÓN DEPORTIVA TAPIA Alameda - Antonio Soriano Melero Campo Municipal (F11,F7) Hierba Artificial Árbitro: MORALES MUÑOZ , ADRIAN"
     },
     {
       "local": "C.F. UNION DEPORTIVA ALAMEDA",
-      "resultado": "20-12-2026 17:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:30",
       "visitante": "UNIÓN DEPORTIVA TAPIA",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "CLUB DEPORTIVO MALAGA ATHLETIC 2026 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMOS RUIZ, MIGUEL ANGEL",
-      "resultado": "CLUB DEPORTIVO MALAGA ATHLETIC 2026",
-      "visitante": "20-12-2026 18:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "CLUB DEPORTIVO MALAGA ATHLETIC 2026 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal (F1",
+      "arbitro": "RAMOS RUIZ, MIGUEL ANGEL CLUB DEPORTIVO MALAGA ATHLETIC 2026 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMOS RUIZ, MIGUEL ANGEL"
     },
     {
       "local": "CLUB DEPORTIVO MALAGA ATHLETIC 2026",
-      "resultado": "20-12-2026 18:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 19:30",
       "visitante": "CD CUEVAS BAJAS ATLÉTICO",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "MARBELLA BALOMPIE ATCO DE C.D. \"B\" 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: SANTAMARIA MONTALBAN, CHRISTIAN",
-      "resultado": "MARBELLA BALOMPIE ATCO DE C.D. \"B\"",
-      "visitante": "20-12-2026 19:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "MARBELLA BALOMPIE ATCO DE C.D. \"B\" 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polideporti",
+      "arbitro": "SANTAMARIA MONTALBAN, CHRISTIAN MARBELLA BALOMPIE ATCO DE C.D. \"B\" 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: SANTAMARIA MONTALBAN, CHRISTIAN"
     },
     {
       "local": "MARBELLA BALOMPIE ATCO DE C.D. \"B\"",
-      "resultado": "20-12-2026 19:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 19:30",
       "visitante": "U.D. SANTA ROSALIA MAQUEDA",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

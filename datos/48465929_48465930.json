@@ -1,102 +1,78 @@
 {
   "nombre": "2ª Andaluza Juvenil Divina Seguros (Málaga) - Grupo Único",
-  "ultima_actualizacion": "18/12/2026 17:34",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
-      "local": "MARBELLA F.C. 19-12-2026 18:00 PUERTO DE LA TORRE LOS MORALES Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: RUEDA MALDONADO, ALEJANDRO",
-      "resultado": "MARBELLA F.C.",
-      "visitante": "19-12-2026 18:00",
-      "estado": "Programado"
-    },
-    {
       "local": "MARBELLA F.C.",
-      "resultado": "19-12-2026 18:00",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:30",
       "visitante": "PUERTO DE LA TORRE LOS MORALES",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "- CD UD DOS HERMANAS SAN ANDRES \"A\" 19-12-2026 18:30 C.D. VAZQUEZ CULTURAL Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: MUÑOZ PEREZ, IVAN",
-      "resultado": "- CD UD DOS HERMANAS SAN ANDRES \"A\"",
-      "visitante": "19-12-2026 18:30",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "- CD UD DOS HERMANAS SAN ANDRES \"A\" 19-12-2026 18:30 C.D. VAZQUEZ CULTURAL Málaga - El Duende Campo Municipal (F11-F7) H",
+      "arbitro": "MUÑOZ PEREZ, IVAN - CD UD DOS HERMANAS SAN ANDRES \"A\" 19-12-2026 18:30 C.D. VAZQUEZ CULTURAL Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: MUÑOZ PEREZ, IVAN"
     },
     {
       "local": "- CD UD DOS HERMANAS SAN ANDRES \"A\"",
-      "resultado": "19-12-2026 18:30",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:30",
       "visitante": "C.D. VAZQUEZ CULTURAL",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "A.D. MALAKA C.F. 19-12-2026 18:30 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: DURAN GARCIA, JOSE DANIEL",
-      "resultado": "A.D. MALAKA C.F.",
-      "visitante": "19-12-2026 18:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "A.D. MALAKA C.F. 19-12-2026 18:30 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - Malaka Campo Municipal (F11-F7) Hierba Artific",
+      "arbitro": "DURAN GARCIA, JOSE DANIEL A.D. MALAKA C.F. 19-12-2026 18:30 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: DURAN GARCIA, JOSE DANIEL"
     },
     {
       "local": "A.D. MALAKA C.F.",
-      "resultado": "19-12-2026 18:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:15",
       "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. RINCON 20-12-2026 11:15 C.D. 26 DE FEBRERO Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN",
-      "resultado": "C.D. RINCON",
-      "visitante": "20-12-2026 11:15",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. RINCON 20-12-2026 11:15 C.D. 26 DE FEBRERO Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hier",
+      "arbitro": "AZUAGA GARCIA, ADRIAN C.D. RINCON 20-12-2026 11:15 C.D. 26 DE FEBRERO Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
     },
     {
       "local": "C.D. RINCON",
-      "resultado": "20-12-2026 11:15",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 16:30",
       "visitante": "C.D. 26 DE FEBRERO",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. ESTEPONA FÚTBOL SENIOR 20-12-2026 16:30 C.D. EL PALO FÚTBOL CLUB Estepona - El Cipres Hierba Artificial Árbitro: ANDRES CARAVACA, HUGO",
-      "resultado": "C.D. ESTEPONA FÚTBOL SENIOR",
-      "visitante": "20-12-2026 16:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. ESTEPONA FÚTBOL SENIOR 20-12-2026 16:30 C.D. EL PALO FÚTBOL CLUB Estepona - El Cipres Hierba Artificial",
+      "arbitro": "ANDRES CARAVACA, HUGO C.D. ESTEPONA FÚTBOL SENIOR 20-12-2026 16:30 C.D. EL PALO FÚTBOL CLUB Estepona - El Cipres Hierba Artificial Árbitro: ANDRES CARAVACA, HUGO"
     },
     {
       "local": "C.D. ESTEPONA FÚTBOL SENIOR",
-      "resultado": "20-12-2026 16:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:45",
       "visitante": "C.D. EL PALO FÚTBOL CLUB",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "ANTEQUERA C.F. S.A.D. 20-12-2026 18:45 C.D. SAN FELIX Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Artificial Árbitro: QUERINO GARCÍA , ELOY",
-      "resultado": "ANTEQUERA C.F. S.A.D.",
-      "visitante": "20-12-2026 18:45",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "ANTEQUERA C.F. S.A.D. 20-12-2026 18:45 C.D. SAN FELIX Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Ar",
+      "arbitro": "QUERINO GARCÍA , ELOY ANTEQUERA C.F. S.A.D. 20-12-2026 18:45 C.D. SAN FELIX Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Artificial Árbitro: QUERINO GARCÍA , ELOY"
     },
     {
       "local": "ANTEQUERA C.F. S.A.D.",
-      "resultado": "20-12-2026 18:45",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
       "visitante": "C.D. SAN FELIX",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. TIRO PICHON Suspendido 20-12-2026 20:00 U.D. LA MOSCA Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial",
-      "resultado": "C.D. TIRO PICHON",
-      "visitante": "Suspendido 20-12-2026 20:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. TIRO PICHON Suspendido 20-12-2026 20:00 U.D. LA MOSCA Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
       "local": "C.D. TIRO PICHON",
-      "resultado": "Suspendido 20-12-2026 20:00",
+      "resultado": "VS",
+      "fecha_hora": "23-12-2026 20:00",
       "visitante": "U.D. LA MOSCA",
-      "estado": "Finalizado"
-    },
-    {
-      "local": "C.D. E.F. JOSÉ SANTACRUZ 23-12-2026 20:00 C.D. LA UNIDAD NUEVA MALAGA Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial",
-      "resultado": "C.D. E.F. JOSÉ SANTACRUZ",
-      "visitante": "23-12-2026 20:00",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "C.D. E.F. JOSÉ SANTACRUZ 23-12-2026 20:00 C.D. LA UNIDAD NUEVA MALAGA Vélez Málaga - Fernando Hierro Campo Municipal (F1",
+      "arbitro": ""
     },
     {
       "local": "C.D. E.F. JOSÉ SANTACRUZ",
-      "resultado": "23-12-2026 20:00",
+      "resultado": "VS",
+      "fecha_hora": "23-12-2026 20:00",
       "visitante": "C.D. LA UNIDAD NUEVA MALAGA",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }

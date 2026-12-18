@@ -1,54 +1,78 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 17:34",
+  "ultima_actualizacion": "18/12/2026 17:39",
   "partidos": [
     {
       "local": "CLUB ATLÉTICO CHANI 20-12-2026 09:30 HUMILDAD F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "resultado": "CLUB ATLÉTICO CHANI",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "20-12-2026 09:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "CLUB ATLÉTICO CHANI",
-      "resultado": "20-12-2026 09:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 09:30",
       "visitante": "HUMILDAD F.C.",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "TECO THE LAST DANCE 20-12-2026 10:30 LOS BURLAOS 2.0 Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "resultado": "TECO THE LAST DANCE",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "20-12-2026 10:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "TECO THE LAST DANCE",
-      "resultado": "20-12-2026 10:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:30",
       "visitante": "LOS BURLAOS 2.0",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "LOS DE SIEMPRE F.S. 20-12-2026 11:30 C.D. MARAVILLA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "resultado": "LOS DE SIEMPRE F.S.",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "20-12-2026 11:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "LOS DE SIEMPRE F.S.",
-      "resultado": "20-12-2026 11:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:30",
       "visitante": "C.D. MARAVILLA F.S.",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "INAZUMA FUTSAL 20-12-2026 12:30 VALHALLA F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "resultado": "INAZUMA FUTSAL",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "20-12-2026 12:30",
-      "estado": "Programado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     },
     {
       "local": "INAZUMA FUTSAL",
-      "resultado": "20-12-2026 12:30",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
       "visitante": "VALHALLA F.C.",
-      "estado": "Finalizado"
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
     }
   ]
 }
