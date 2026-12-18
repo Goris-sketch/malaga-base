@@ -1,0 +1,60 @@
+{
+  "nombre": "2ª Andaluza Femenina Cadete (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "PORTADA ALTA ATCO.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:00",
+      "visitante": "C.D. TORREMOYA",
+      "estado": "Programado",
+      "campo": "CLUB DE FUTBOL FEMENINO MALAGUEÑA 19-12-2026 12:00 CD. ESTEPONA FEMENINO \"A\" Málaga - Los Prados Campo Municipal (F11-F7",
+      "arbitro": "RUIZ NIETO, IZHAN CLUB DE FUTBOL FEMENINO MALAGUEÑA 19-12-2026 12:00 CD. ESTEPONA FEMENINO \"A\" Málaga - Los Prados Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ NIETO, IZHAN"
+    },
+    {
+      "local": "CLUB DE FUTBOL FEMENINO MALAGUEÑA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 13:45",
+      "visitante": "CD. ESTEPONA FEMENINO \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. RINCON 19-12-2026 13:45 ROMA LUZ C.F. \"B\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierb",
+      "arbitro": "ROSAS GARCÍA, CARLA C.D. RINCON 19-12-2026 13:45 ROMA LUZ C.F. \"B\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: ROSAS GARCÍA, CARLA"
+    },
+    {
+      "local": "C.D. RINCON",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:00",
+      "visitante": "ROMA LUZ C.F. \"B\"",
+      "estado": "Programado",
+      "campo": "C.D. E.F. JOSE SANTACRUZ 19-12-2026 16:00 SECCIÓN DEPORTIVA FUNDACIÓN MCF Vélez Málaga - Fernando Hierro Campo Municipal",
+      "arbitro": "GUTIERREZ ORTEGA, JORGE FRANCISCO C.D. E.F. JOSE SANTACRUZ 19-12-2026 16:00 SECCIÓN DEPORTIVA FUNDACIÓN MCF Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: GUTIERREZ ORTEGA, JORGE FRANCISCO"
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 17:00",
+      "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+      "estado": "Programado",
+      "campo": "SANTA ROSALIA MAQUEDA U.D. 19-12-2026 17:00 C.D. P.F.C. MÁLAGA Málaga - Santa Rosalía Maqueda Campo Municipal (F11,F7) H",
+      "arbitro": "GONZALEZ FERNANDEZ, ESTHER SANTA ROSALIA MAQUEDA U.D. 19-12-2026 17:00 C.D. P.F.C. MÁLAGA Málaga - Santa Rosalía Maqueda Campo Municipal (F11,F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
+    },
+    {
+      "local": "SANTA ROSALIA MAQUEDA U.D.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:00",
+      "visitante": "C.D. P.F.C. MÁLAGA",
+      "estado": "Programado",
+      "campo": "CD UNION DEPORTIVA ANTEQUERA FEMENINO 20-12-2026 10:00 LA CALA C.D. Antequera - Ciudad de Antequera Campo Municipal (F11",
+      "arbitro": "CARMONA FUENTES, JUAN PABLO CD UNION DEPORTIVA ANTEQUERA FEMENINO 20-12-2026 10:00 LA CALA C.D. Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARMONA FUENTES, JUAN PABLO"
+    },
+    {
+      "local": "CD UNION DEPORTIVA ANTEQUERA FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:00",
+      "visitante": "LA CALA C.D.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

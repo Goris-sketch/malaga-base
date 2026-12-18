@@ -1,0 +1,33 @@
+{
+  "nombre": "Liga Local Marbella - MINIPEQUES - Fomento Bebe Completo (1 temporada) (Málaga) - Grupo único",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "PABLO PICASSO CD AS.DVA.CF. MINIPEQUE - BEBE FOMENTO COMPLETO - LIGA",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO MINIPEQUE - BEBE FOMENTO COMPLETO - \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026",
+      "visitante": "C.D. COLEGIO SAN JOSÉ MINIPEQUE - BEBE FOMENTO COMPLETO - LIGA LOCAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D.FUTBOL CLUB MARBELLÍ MINIPEQUE - BEBE FOMENTO COMPLETO - LIGA LOCA",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "PEÑA COMPADRES MINIPEQUE - BEBE FOMENTO COMPLETO - LIGA LOCAL \"C\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

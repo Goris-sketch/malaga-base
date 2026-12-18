@@ -1,0 +1,69 @@
+{
+  "nombre": "2ª Andaluza Femenina Cadete (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "CANDOR C.F.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:15",
+      "visitante": "CD. ESTEPONA FEMENINO \"B\"",
+      "estado": "Programado",
+      "campo": "C.D. ATLÉTICO FEMENINO BEN-NAMIEL 19-12-2026 16:15 PABLO PICASSO CD AS.DVA. CF Benalmádena - El Tomillar Campo Municipal",
+      "arbitro": "URBANO DAHBI, DAVID C.D. ATLÉTICO FEMENINO BEN-NAMIEL 19-12-2026 16:15 PABLO PICASSO CD AS.DVA. CF Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: URBANO DAHBI, DAVID"
+    },
+    {
+      "local": "C.D. ATLÉTICO FEMENINO BEN-NAMIEL",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "PABLO PICASSO CD AS.DVA. CF",
+      "estado": "Programado",
+      "campo": "PEÑA COMPADRES 19-12-2026 18:00 C.D. ALHAURÍN Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hier",
+      "arbitro": "GALLEGOS JIMENEZ, JUAN GABRIEL PEÑA COMPADRES 19-12-2026 18:00 C.D. ALHAURÍN Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: GALLEGOS JIMENEZ, JUAN GABRIEL"
+    },
+    {
+      "local": "PEÑA COMPADRES",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:30",
+      "visitante": "C.D. ALHAURÍN",
+      "estado": "Programado",
+      "campo": "C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO 19-12-2026 19:30 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Marbella - Vigil de",
+      "arbitro": "FIGUEROA CALVO, ÁLVARO C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO 19-12-2026 19:30 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Marbella - Vigil de Quiñoñes Campo Municipal (F11,F7) Hierba Artificial Árbitro: FIGUEROA CALVO, ÁLVARO"
+    },
+    {
+      "local": "C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 19:30",
+      "visitante": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:30",
+      "visitante": "ROMA LUZ C.F. \"A\"",
+      "estado": "Programado",
+      "campo": "JUVENTUD FUENGIROLA C.F. 20-12-2026 10:30 C.D. BENALMADENA ATLETICO Fuengirola - Elola Campo Municipal (F11,F7) Hierba A",
+      "arbitro": "NAVARRO RAMÍREZ, VÍCTOR JUVENTUD FUENGIROLA C.F. 20-12-2026 10:30 C.D. BENALMADENA ATLETICO Fuengirola - Elola Campo Municipal (F11,F7) Hierba Artificial Árbitro: NAVARRO RAMÍREZ, VÍCTOR"
+    },
+    {
+      "local": "JUVENTUD FUENGIROLA C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:10",
+      "visitante": "C.D. BENALMADENA ATLETICO",
+      "estado": "Programado",
+      "campo": "CLUB DEPORTIVO LA CARIHUELA C.F. 20-12-2026 12:10 C.D. TORREÓN CALA MIJAS Torremolinos - Ciudad de Torremolinos Complejo",
+      "arbitro": "LEIVA ANGELES, LUIS MIGUEL CLUB DEPORTIVO LA CARIHUELA C.F. 20-12-2026 12:10 C.D. TORREÓN CALA MIJAS Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F11-F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
+    },
+    {
+      "local": "CLUB DEPORTIVO LA CARIHUELA C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:10",
+      "visitante": "C.D. TORREÓN CALA MIJAS",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

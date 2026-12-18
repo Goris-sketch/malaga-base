@@ -103,5 +103,105 @@
     "id": "48465934_48465941",
     "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 7",
     "partidos_count": 8
+  },
+  {
+    "id": "50415770_50416309",
+    "nombre": "5ª Andaluza Prebenjamín (Málaga) - Grupo único",
+    "partidos_count": 7
+  },
+  {
+    "id": "51300754_51300927",
+    "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 1",
+    "partidos_count": 4
+  },
+  {
+    "id": "51300754_51300934",
+    "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 2",
+    "partidos_count": 4
+  },
+  {
+    "id": "50866733_50870820",
+    "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 1",
+    "partidos_count": 2
+  },
+  {
+    "id": "50866733_50870919",
+    "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 2",
+    "partidos_count": 4
+  },
+  {
+    "id": "50866973_50871254",
+    "nombre": "Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo único",
+    "partidos_count": 1
+  },
+  {
+    "id": "50416422_50416533",
+    "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 1",
+    "partidos_count": 7
+  },
+  {
+    "id": "50416422_50416588",
+    "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 2",
+    "partidos_count": 6
+  },
+  {
+    "id": "50416422_50416641",
+    "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 3",
+    "partidos_count": 2
+  },
+  {
+    "id": "50867023_50871517",
+    "nombre": "Liga Local Marbella - MINIPEQUES - Fomento Bebe Completo (1 temporada) (Málaga) - Grupo único",
+    "partidos_count": 3
+  },
+  {
+    "id": "48466033_49939938",
+    "nombre": "2ª Andaluza Femenina Sénior (Málaga) - Grupo único",
+    "partidos_count": 6
+  },
+  {
+    "id": "48466037_48466038",
+    "nombre": "2ª Andaluza Femenina Juvenil (Málaga) - Grupo único",
+    "partidos_count": 9
+  },
+  {
+    "id": "48466039_48466040",
+    "nombre": "2ª Andaluza Femenina Cadete (Málaga) - Grupo 1",
+    "partidos_count": 6
+  },
+  {
+    "id": "48466039_49983954",
+    "nombre": "2ª Andaluza Femenina Cadete (Málaga) - Grupo 2",
+    "partidos_count": 7
+  },
+  {
+    "id": "48466042_48466043",
+    "nombre": "3ª Andaluza Femenina Cadete (Málaga) - Grupo Único",
+    "partidos_count": 7
+  },
+  {
+    "id": "48466044_48466045",
+    "nombre": "2ª Andaluza Femenina Infantil (Málaga) - Grupo Único",
+    "partidos_count": 7
+  },
+  {
+    "id": "48466046_48466047",
+    "nombre": "3ª Andaluza Femenina Infantil (Málaga) - Grupo 1",
+    "partidos_count": 5
+  },
+  {
+    "id": "48466046_48466048",
+    "nombre": "3ª Andaluza Femenina Infantil (Málaga) - Grupo 2",
+    "partidos_count": 6
+  },
+  {
+    "id": "48466049_48466050",
+    "nombre": "2ª Andaluza Femenina Alevín (Málaga) - Grupo 1",
+    "partidos_count": 0
+  },
+  {
+    "id": "48466049_48466051",
+    "nombre": "2ª Andaluza Femenina Alevín (Málaga) - Grupo 2",
+    "partidos_count": 0
   }
 ]

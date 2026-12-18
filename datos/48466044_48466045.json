@@ -1,0 +1,69 @@
+{
+  "nombre": "2ª Andaluza Femenina Infantil (Málaga) - Grupo Único",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "PORTADA ALTA ATCO.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 13:45",
+      "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+      "estado": "Programado",
+      "campo": "CLUB DE FUTBOL FEMENINO MALAGUEÑA 19-12-2026 13:45 C.D. RINCON Málaga - Los Prados Campo Municipal (F11-F7) Hierba Artif",
+      "arbitro": ""
+    },
+    {
+      "local": "CLUB DE FUTBOL FEMENINO MALAGUEÑA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 17:00",
+      "visitante": "C.D. RINCON",
+      "estado": "Programado",
+      "campo": "JUVENTUD FUENGIROLA C.F. 19-12-2026 17:00 C.D. ALORA Fuengirola - Elola Campo Municipal (F11,F7) Hierba Artificial JUVEN",
+      "arbitro": ""
+    },
+    {
+      "local": "JUVENTUD FUENGIROLA C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:30",
+      "visitante": "C.D. ALORA",
+      "estado": "Programado",
+      "campo": "C.D. P.F.C. MÁLAGA 20-12-2026 11:30 ROMA LUZ C.F. Cártama - Cártama Ciudad Deportiva (F11-F7) Hierba Artificial C.D. P.F",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. P.F.C. MÁLAGA",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:15",
+      "visitante": "ROMA LUZ C.F.",
+      "estado": "Programado",
+      "campo": "CD UNION DEPORTIVA ANTEQUERA FEMENINO 20-12-2026 12:15 CD. ESTEPONA FEMENINO \"A\" Antequera - Ciudad de Antequera Campo M",
+      "arbitro": ""
+    },
+    {
+      "local": "CD UNION DEPORTIVA ANTEQUERA FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 16:00",
+      "visitante": "CD. ESTEPONA FEMENINO \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ATLÉTICO FEMENINO BEN-NAMIEL \"A\" 20-12-2026 16:00 CLUB DEPORTIVO LA CARIHUELA C.F. \"A\" Benalmádena - El Tomillar Ca",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ATLÉTICO FEMENINO BEN-NAMIEL \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "CLUB DEPORTIVO LA CARIHUELA C.F. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ALHAURÍN \"A\" 20-12-2026 18:00 PABLO PICASSO CD AS.DVA. CF Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALHAURÍN \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "PABLO PICASSO CD AS.DVA. CF",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

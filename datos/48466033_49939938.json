@@ -1,0 +1,60 @@
+{
+  "nombre": "2ª Andaluza Femenina Sénior (Málaga) - Grupo único",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "MARBELLA F.C.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:00",
+      "visitante": "C.D. TORREÓN CALA MIJAS",
+      "estado": "Programado",
+      "campo": "CD. ESTEPONA FEMENINO 19-12-2026 12:00 CD UNION DEPORTIVA ANTEQUERA FEMENINO Estepona - Estadio Atletismo (F11-F7) Hierb",
+      "arbitro": "LOPEZ GONZALEZ , MANUEL CD. ESTEPONA FEMENINO 19-12-2026 12:00 CD UNION DEPORTIVA ANTEQUERA FEMENINO Estepona - Estadio Atletismo (F11-F7) Hierba Artificial Árbitro: LOPEZ GONZALEZ , MANUEL"
+    },
+    {
+      "local": "CD. ESTEPONA FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 19:00",
+      "visitante": "CD UNION DEPORTIVA ANTEQUERA FEMENINO",
+      "estado": "Programado",
+      "campo": "C.D. RINCON 20-12-2026 19:00 PEÑA COMPADRES Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba A",
+      "arbitro": "RODRIGUEZ PASTOR, PABLO FELIPE C.D. RINCON 20-12-2026 19:00 PEÑA COMPADRES Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: RODRIGUEZ PASTOR, PABLO FELIPE"
+    },
+    {
+      "local": "C.D. RINCON",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 19:30",
+      "visitante": "PEÑA COMPADRES",
+      "estado": "Programado",
+      "campo": "SANTA ROSALIA MAQUEDA U.D. 20-12-2026 19:30 C.D. E.F. JOSE SANTACRUZ Málaga - Santa Rosalía Maqueda Campo Municipal (F11",
+      "arbitro": "FRIAS LOPEZ, GUILLERMO SANTA ROSALIA MAQUEDA U.D. 20-12-2026 19:30 C.D. E.F. JOSE SANTACRUZ Málaga - Santa Rosalía Maqueda Campo Municipal (F11,F7) Hierba Artificial Árbitro: FRIAS LOPEZ, GUILLERMO"
+    },
+    {
+      "local": "SANTA ROSALIA MAQUEDA U.D.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
+      "visitante": "C.D. E.F. JOSE SANTACRUZ",
+      "estado": "Programado",
+      "campo": "CANDOR C.F. 20-12-2026 20:00 EL PALO C.D. Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Candor Hierba Artificia",
+      "arbitro": "RUIZ TIRADO, FRANCISCO JAVIER CANDOR C.F. 20-12-2026 20:00 EL PALO C.D. Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Candor Hierba Artificial Árbitro: RUIZ TIRADO, FRANCISCO JAVIER"
+    },
+    {
+      "local": "CANDOR C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
+      "visitante": "EL PALO C.D.",
+      "estado": "Programado",
+      "campo": "C.D. ALHAURÍN 20-12-2026 20:00 C.C. ALORA Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "PERALTA GODOY, DAVID C.D. ALHAURÍN 20-12-2026 20:00 C.C. ALORA Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: PERALTA GODOY, DAVID"
+    },
+    {
+      "local": "C.D. ALHAURÍN",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 20:00",
+      "visitante": "C.C. ALORA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

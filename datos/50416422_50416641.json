@@ -1,0 +1,24 @@
+{
+  "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 3",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "UNION MANILVA C.F. C.D.",
+      "resultado": "VS",
+      "fecha_hora": "3 - 1 16-12-2026 18:30",
+      "visitante": "UNION DEPORTIVA ESTEPONENSE",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. ESTEPONA FUTBOL BASE \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "PEÑA COMPADRES ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "PABLO PICASSO CD AS DVA CF - ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLET",
+      "estado": "Programado",
+      "campo": "C.D.FUTBOL CLUB MARBELLÍ ESTRELLITAS - PREBENJAMIN FOMENTO COMPLETO - 18-12-2026 CD LAS CHAPAS - ESTRELLITAS - PREBENJAM",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D.FUTBOL CLUB MARBELLÍ ESTRELLITAS - PREBENJAMIN FOMENTO COMPLETO -",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "CD LAS CHAPAS - ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCA",
+      "estado": "Programado",
+      "campo": "CD SPORTCAB MARBELLA ESTRELLITAS - FOMENTO PREBENJAMÍN COMPLETO - LIGA \"B\" 18-12-2026 C.D. VAZQUEZ CULTURAL ESTRELLITA -",
+      "arbitro": ""
+    },
+    {
+      "local": "CD SPORTCAB MARBELLA ESTRELLITAS - FOMENTO PREBENJAMÍN COMPLETO - LIGA \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. VAZQUEZ CULTURAL ESTRELLITA - PREBENJAMIN FOMENTO COMPLETO - LIGA \"A\"",
+      "estado": "Programado",
+      "campo": "NUEVA ANDALUCIA ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCA \"A\" 18-12-2026 C.D. ATLÉTICO DE MARBELLA PARAISO ",
+      "arbitro": ""
+    },
+    {
+      "local": "NUEVA ANDALUCIA ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026",
+      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO ESTRELLITAS - PREBENJAMIN FOMENTO C",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

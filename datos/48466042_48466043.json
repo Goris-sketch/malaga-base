@@ -1,0 +1,69 @@
+{
+  "nombre": "3ª Andaluza Femenina Cadete (Málaga) - Grupo Único",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "C.D. CAMPANILLAS",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "C.D. CONEJITO DE MALAGA",
+      "estado": "Programado",
+      "campo": "C.D. TORREMOYA 19-12-2026 18:00 U.D. SAN PEDRO Vélez Málaga - Benajarafe Campo Municipal (F11,F7) Hierba Artificial C.D.",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. TORREMOYA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "U.D. SAN PEDRO",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. FARO DE TORROX 1994",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
+      "visitante": "C.D. ATHLETIC DE COÍN",
+      "estado": "Programado",
+      "campo": "A.D. ALMAYATE 20-12-2026 12:30 JUVENTUD FUENGIROLA C.F. Vélez Málaga - La Ermita Campo Municipal (F11,F7) Hierba Artific",
+      "arbitro": ""
+    },
+    {
+      "local": "A.D. ALMAYATE",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:00",
+      "visitante": "JUVENTUD FUENGIROLA C.F.",
+      "estado": "Programado",
+      "campo": "C.D. ALHAURÍN \"A\" 20-12-2026 13:00 C.D. FUTBOL BANUS Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Art",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALHAURÍN \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 14:00",
+      "visitante": "C.D. FUTBOL BANUS",
+      "estado": "Programado",
+      "campo": "PUERTO DE LA TORRE LOS MORALES 20-12-2026 14:00 UNION MANILVA C.F. C.D. Málaga - Ángel Martos Luque Campo Municipal (F11",
+      "arbitro": ""
+    },
+    {
+      "local": "PUERTO DE LA TORRE LOS MORALES",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "UNION MANILVA C.F. C.D.",
+      "estado": "Programado",
+      "campo": "C.D. NERJA 20-12-2026 18:00 BENAMOCARRA U.D. Nerja - Pepe Luís Bobadilla Campo Municipal - (F11-F7) Hierba Artificial C.",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. NERJA",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "BENAMOCARRA U.D.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

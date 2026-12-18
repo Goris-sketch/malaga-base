@@ -1,0 +1,42 @@
+{
+  "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "C.D. PLAYAS RINCÓN DE LA VICTORIA 730 F.S.",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 16:30",
+      "visitante": "PEDRINHO FUTBOL SALA",
+      "estado": "Programado",
+      "campo": "EL DIVINO PASTOR 1 - 37 18-12-2026 16:30 BERNARDO CABELLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - ",
+      "arbitro": "ALBA RUIZ, MARTIN EL DIVINO PASTOR 1 - 37 18-12-2026 16:30 BERNARDO CABELLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ALBA RUIZ, MARTIN"
+    },
+    {
+      "local": "EL DIVINO PASTOR",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 16:30",
+      "visitante": "BERNARDO CABELLO F.S.",
+      "estado": "Programado",
+      "campo": "LICEO FRANCES INTERNACIONAL DE MALAGA \"A\" 4 - 1 18-12-2026 16:30 LA ROCA Málaga - Ciudad Jardín (Pista Exterior) Pista E",
+      "arbitro": "MARTÍN GUERRA, YERAY LICEO FRANCES INTERNACIONAL DE MALAGA \"A\" 4 - 1 18-12-2026 16:30 LA ROCA Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MARTÍN GUERRA, YERAY"
+    },
+    {
+      "local": "LICEO FRANCES INTERNACIONAL DE MALAGA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 17:30",
+      "visitante": "LA ROCA",
+      "estado": "Programado",
+      "campo": "C.D. AV EL TORCAL Suspendido 18-12-2026 17:30 C.D. TORRES DE LA SAGRADA FAMILIA Málaga - Ciudad Jardín (Pista Exterior) ",
+      "arbitro": "MARTINEZ PEREZ, SERGIO C.D. AV EL TORCAL Suspendido 18-12-2026 17:30 C.D. TORRES DE LA SAGRADA FAMILIA Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MARTINEZ PEREZ, SERGIO"
+    },
+    {
+      "local": "C.D. AV EL TORCAL",
+      "resultado": "VS",
+      "fecha_hora": "Suspendido 18-12-2026 17:30",
+      "visitante": "C.D. TORRES DE LA SAGRADA FAMILIA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

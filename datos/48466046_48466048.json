@@ -1,0 +1,60 @@
+{
+  "nombre": "3ª Andaluza Femenina Infantil (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "PEÑA COMPADRES",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "C.D. BENALMADENA ATLETICO",
+      "estado": "Programado",
+      "campo": "CD. ESTEPONA FEMENINO \"B\" 19-12-2026 10:00 CASARES U.D. Estepona - Estadio Atletismo (F11-F7) Hierba Artificial CD. ESTE",
+      "arbitro": ""
+    },
+    {
+      "local": "CD. ESTEPONA FEMENINO \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "CASARES U.D.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "UNION MANILVA C.F. C.D.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "U.D. SAN PEDRO",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "JUVENTUD FUENGIROLA C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:30",
+      "visitante": "C.D. TORREÓN CALA MIJAS",
+      "estado": "Programado",
+      "campo": "CANDOR C.F. 20-12-2026 10:30 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7)",
+      "arbitro": ""
+    },
+    {
+      "local": "CANDOR C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:00",
+      "visitante": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS",
+      "estado": "Programado",
+      "campo": "C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO 20-12-2026 11:00 NUEVA ANDALUCIA C.E.S. \"A\" Marbella - Vigil de Quiñoñes ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 11:00",
+      "visitante": "NUEVA ANDALUCIA C.E.S. \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

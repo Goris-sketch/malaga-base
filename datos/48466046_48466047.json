@@ -1,0 +1,51 @@
+{
+  "nombre": "3ª Andaluza Femenina Infantil (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "LA CALA C.D.",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 18:30",
+      "visitante": "C.D. CAMPANILLAS",
+      "estado": "Programado",
+      "campo": "C.D. ATHLETIC DE COIN 18-12-2026 18:30 A.D. ALMAYATE Coín - Ntra Sra de la Fuensanta Campo Municipal (F11,F7) Hierba Art",
+      "arbitro": "COMAN MAYA, MARTIN EZEQUIEL C.D. ATHLETIC DE COIN 18-12-2026 18:30 A.D. ALMAYATE Coín - Ntra Sra de la Fuensanta Campo Municipal (F11,F7) Hierba Artificial Árbitro: COMAN MAYA, MARTIN EZEQUIEL"
+    },
+    {
+      "local": "C.D. ATHLETIC DE COIN",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "A.D. ALMAYATE",
+      "estado": "Programado",
+      "campo": "C.D. NERJA 19-12-2026 10:00 C.D. E.F. JOSE SANTACRUZ Nerja - Pepe Luís Bobadilla Campo Municipal - (F11-F7) Hierba Artif",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. NERJA",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 10:00",
+      "visitante": "C.D. E.F. JOSE SANTACRUZ",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PORTADA ALTA ATCO.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:30",
+      "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "C.D. CARTAMA 20-12-2026 10:30 CLUB DE FUTBOL FEMENINO MALAGUEÑA \"B\" Málaga - José Villegas Campo Municipal (F11-F7) Hier",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. CARTAMA",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 10:30",
+      "visitante": "CLUB DE FUTBOL FEMENINO MALAGUEÑA \"B\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

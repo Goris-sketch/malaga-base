@@ -37,19 +37,19 @@ Competiciones encontradas (Málaga/2026-2027): 70
   [50866038] Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga): 0 grupos
   [48466023] 3ª Andaluza Prebenjamín (Málaga): 0 grupos
   [48466028] 4ª Andaluza Prebenjamín (Málaga): 0 grupos
-  [50415770] 5ª Andaluza Prebenjamín (Málaga): 0 grupos
-  [51300754] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga): 0 grupos
-  [50866733] Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga): 0 grupos
-  [50866973] Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga): 0 grupos
-  [50416422] 2ª Andaluza Bebe (Málaga): 0 grupos
-  [50867023] Liga Local Marbella - MINIPEQUES - Fomento Bebe Completo (1 temporada) (Málaga): 0 grupos
-  [48466033] 2ª Andaluza Femenina Sénior (Málaga): 0 grupos
-  [48466037] 2ª Andaluza Femenina Juvenil (Málaga): 0 grupos
-  [48466039] 2ª Andaluza Femenina Cadete (Málaga): 0 grupos
-  [48466042] 3ª Andaluza Femenina Cadete (Málaga): 0 grupos
-  [48466044] 2ª Andaluza Femenina Infantil (Málaga): 0 grupos
-  [48466046] 3ª Andaluza Femenina Infantil (Málaga): 0 grupos
-  [48466049] 2ª Andaluza Femenina Alevín (Málaga): 0 grupos
+  [50415770] 5ª Andaluza Prebenjamín (Málaga): 1 grupos
+  [51300754] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga): 2 grupos
+  [50866733] Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga): 2 grupos
+  [50866973] Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga): 1 grupos
+  [50416422] 2ª Andaluza Bebe (Málaga): 3 grupos
+  [50867023] Liga Local Marbella - MINIPEQUES - Fomento Bebe Completo (1 temporada) (Málaga): 1 grupos
+  [48466033] 2ª Andaluza Femenina Sénior (Málaga): 1 grupos
+  [48466037] 2ª Andaluza Femenina Juvenil (Málaga): 1 grupos
+  [48466039] 2ª Andaluza Femenina Cadete (Málaga): 2 grupos
+  [48466042] 3ª Andaluza Femenina Cadete (Málaga): 1 grupos
+  [48466044] 2ª Andaluza Femenina Infantil (Málaga): 1 grupos
+  [48466046] 3ª Andaluza Femenina Infantil (Málaga): 2 grupos
+  [48466049] 2ª Andaluza Femenina Alevín (Málaga): 2 grupos
   [48466053] 2ª Andaluza Femenina Benjamín (Málaga): 0 grupos
   [48466055] 2ª Andaluza Senior F.S. (Málaga): 0 grupos
   [48466058] 2ª Andaluza Juvenil F.S. (Málaga): 0 grupos
@@ -71,4 +71,4 @@ Competiciones encontradas (Málaga/2026-2027): 70
   [48325461] Copa Alevín Fútbol Playa (Málaga): 0 grupos
   [48325565] Copa Infantil Fútbol Playa (Málaga): 0 grupos
   [48331972] Copa Infantil Femenina Fútbol Playa (Málaga): 0 grupos
-Total ligas/grupos descargados: 21
+Total ligas/grupos descargados: 41

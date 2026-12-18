@@ -1,0 +1,69 @@
+{
+  "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "SAN JULIAN ATLETICO",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 17:00",
+      "visitante": "C.D. CARLINDA",
+      "estado": "Programado",
+      "campo": "U.D. MORTADELO 4 - 0 18-12-2026 17:00 C.D. CONEJITO DE MALAGA \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal ",
+      "arbitro": "REYES LASTRA, CARLOS U.D. MORTADELO 4 - 0 18-12-2026 17:00 C.D. CONEJITO DE MALAGA \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
+    },
+    {
+      "local": "U.D. MORTADELO",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 17:30",
+      "visitante": "C.D. CONEJITO DE MALAGA \"A\"",
+      "estado": "Programado",
+      "campo": "C. D. CORTIJILLO BAZAN - 10 18-12-2026 17:30 C.D. JUVENTUD DE TORREMOLINOS C.F. Málaga - Cortijillo Bazán Campo Municipa",
+      "arbitro": "BOUDALFA, FERAS C. D. CORTIJILLO BAZAN - 10 18-12-2026 17:30 C.D. JUVENTUD DE TORREMOLINOS C.F. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: BOUDALFA, FERAS"
+    },
+    {
+      "local": "C. D. CORTIJILLO BAZAN",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 11:30",
+      "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F.",
+      "estado": "Programado",
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. 19-12-2026 11:30 LA CALA C.D. \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11",
+      "arbitro": ""
+    },
+    {
+      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 12:50",
+      "visitante": "LA CALA C.D. \"B\"",
+      "estado": "Programado",
+      "campo": "CP MIJAS LAS LAGUNAS 19-12-2026 12:50 BENAGALBON C.D. Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial CP",
+      "arbitro": ""
+    },
+    {
+      "local": "CP MIJAS LAS LAGUNAS",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 16:00",
+      "visitante": "BENAGALBON C.D.",
+      "estado": "Programado",
+      "campo": "ALHAURIN DE LA TORRE C.F. 19-12-2026 16:00 LA CALA C.D. Alhaurín de la Torre - Carranque Campo Municipal (F7) Hierba Art",
+      "arbitro": ""
+    },
+    {
+      "local": "ALHAURIN DE LA TORRE C.F.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
+      "visitante": "LA CALA C.D.",
+      "estado": "Programado",
+      "campo": "C.D. ALBION FC ELITE AC 20-12-2026 12:30 MALAKA C.F. A.D. \"A\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial C.D. ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALBION FC ELITE AC",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 12:30",
+      "visitante": "MALAKA C.F. A.D. \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

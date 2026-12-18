@@ -1,0 +1,24 @@
+{
+  "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "C.D. COLEGIO SAN JOSÉ - ESTRELLITAS - PREBENJAMIN FOMENTO COMPLETO - L \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026",
+      "visitante": "ECOS C.F. - ESTRELLITAS PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. SPORTCAB MARBELLA ESTRELLITAS - FOMENTO PREBENJAMÍN COMPLETO - LI",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026",
+      "visitante": "COLEGIO ALEMÁN ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "nombre": "2ª Andaluza Femenina Juvenil (Málaga) - Grupo único",
+  "ultima_actualizacion": "18/12/2026 17:48",
+  "partidos": [
+    {
+      "local": "C.D. SIERRA DE YEGUAS",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "C.D. E.F. JOSE SANTACRUZ",
+      "estado": "Programado",
+      "campo": "PABLO PICASSO CD AS.DVA. CF 19-12-2026 18:00 ROMA LUZ C.F. Marbella - Arroyo I Polideportivo Municipal (F11-F7) Hierba A",
+      "arbitro": "HADDAD BAKALI, ACHRAF PABLO PICASSO CD AS.DVA. CF 19-12-2026 18:00 ROMA LUZ C.F. Marbella - Arroyo I Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: HADDAD BAKALI, ACHRAF"
+    },
+    {
+      "local": "PABLO PICASSO CD AS.DVA. CF",
+      "resultado": "VS",
+      "fecha_hora": "19-12-2026 18:00",
+      "visitante": "ROMA LUZ C.F.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PORTADA ALTA ATCO.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "CLUB DE FUTBOL FEMENINO MALAGUEÑA \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 13:30",
+      "visitante": "C.D. BENALMADENA ATLETICO",
+      "estado": "Programado",
+      "campo": "LA CALA C.D. 20-12-2026 13:30 C.D. ALHAURÍN Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artifici",
+      "arbitro": "ROMAN NAVAS, ADRIAN LA CALA C.D. 20-12-2026 13:30 C.D. ALHAURÍN Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
+    },
+    {
+      "local": "LA CALA C.D.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 14:15",
+      "visitante": "C.D. ALHAURÍN",
+      "estado": "Programado",
+      "campo": "C.D. ATLÉTICO FEMENINO BEN-NAMIEL 20-12-2026 14:15 CLUB DE FUTBOL FEMENINO MALAGUEÑA Benalmádena - El Tomillar Campo Mun",
+      "arbitro": "PEÑA RAMIREZ, RUBEN C.D. ATLÉTICO FEMENINO BEN-NAMIEL 20-12-2026 14:15 CLUB DE FUTBOL FEMENINO MALAGUEÑA Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: PEÑA RAMIREZ, RUBEN"
+    },
+    {
+      "local": "C.D. ATLÉTICO FEMENINO BEN-NAMIEL",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 15:45",
+      "visitante": "CLUB DE FUTBOL FEMENINO MALAGUEÑA",
+      "estado": "Programado",
+      "campo": "C.D. CARTAMA 20-12-2026 15:45 JUVENTUD FUENGIROLA C.F. Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "MARQUEZ POSTIGO, FERNANDO ALONSO C.D. CARTAMA 20-12-2026 15:45 JUVENTUD FUENGIROLA C.F. Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARQUEZ POSTIGO, FERNANDO ALONSO"
+    },
+    {
+      "local": "C.D. CARTAMA",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 17:30",
+      "visitante": "JUVENTUD FUENGIROLA C.F.",
+      "estado": "Programado",
+      "campo": "SANTA ROSALIA MAQUEDA U.D. 20-12-2026 17:30 MALAGA C.F. S.A.D. Málaga - Santa Rosalía Maqueda Campo Municipal (F11,F7) H",
+      "arbitro": "FRIAS LOPEZ, GUILLERMO SANTA ROSALIA MAQUEDA U.D. 20-12-2026 17:30 MALAGA C.F. S.A.D. Málaga - Santa Rosalía Maqueda Campo Municipal (F11,F7) Hierba Artificial Árbitro: FRIAS LOPEZ, GUILLERMO"
+    },
+    {
+      "local": "SANTA ROSALIA MAQUEDA U.D.",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "MALAGA C.F. S.A.D.",
+      "estado": "Programado",
+      "campo": "C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO 20-12-2026 18:00 C.D. P.F.C. MÁLAGA Marbella - Vigil de Quiñoñes Campo Mu",
+      "arbitro": "CANCA RUBIO, MIGUEL C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO 20-12-2026 18:00 C.D. P.F.C. MÁLAGA Marbella - Vigil de Quiñoñes Campo Municipal (F11,F7) Hierba Artificial Árbitro: CANCA RUBIO, MIGUEL"
+    },
+    {
+      "local": "C.D. MARBELLA PROMESAS CLUB DE FÚTBOL FEMENINO",
+      "resultado": "VS",
+      "fecha_hora": "20-12-2026 18:00",
+      "visitante": "C.D. P.F.C. MÁLAGA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ]
+}
