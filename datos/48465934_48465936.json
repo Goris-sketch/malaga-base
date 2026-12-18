@@ -1,0 +1,90 @@
+{
+  "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "C.D. ATHLETIC PUERTA BLANCA 18-12-2026 20:30 C.D. U.D. DOS HERMANAS SAN ANDRES \"C\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: CABELLO VAZQUEZ, SERGIO",
+      "resultado": "C.D. ATHLETIC PUERTA BLANCA",
+      "visitante": "18-12-2026 20:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. ATHLETIC PUERTA BLANCA",
+      "resultado": "18-12-2026 20:30",
+      "visitante": "C.D. U.D. DOS HERMANAS SAN ANDRES \"C\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "OLIMPICA VICTORIANA C.F. 19-12-2026 17:00 ROMA LUZ C.F. \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba Artificial Árbitro: SANTAMARIA MONTALBAN, CHRISTIAN",
+      "resultado": "OLIMPICA VICTORIANA C.F.",
+      "visitante": "19-12-2026 17:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "OLIMPICA VICTORIANA C.F.",
+      "resultado": "19-12-2026 17:00",
+      "visitante": "ROMA LUZ C.F. \"B\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. GUADALMAR \"A\"",
+      "resultado": "vs",
+      "visitante": "C.D. FUTBOL ROMERAL \"A\"",
+      "estado": "Programado"
+    },
+    {
+      "local": "CF JUVENTUD VELEÑO LA CANTERA \"B\"",
+      "resultado": "vs",
+      "visitante": "ANTEQUERA C.F. S.A.D.",
+      "estado": "Programado"
+    },
+    {
+      "local": "U.D. HUMILLADERO 20-12-2026 17:00 LAURO C.D. \"B\" Humilladero - Campo Municipal (F11,F7) Hierba Artificial Árbitro: PEDERNERA, LAUTARO NICOLAS",
+      "resultado": "U.D. HUMILLADERO",
+      "visitante": "20-12-2026 17:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "U.D. HUMILLADERO",
+      "resultado": "20-12-2026 17:00",
+      "visitante": "LAURO C.D. \"B\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "ATLETICO ESTACION \"B\" 20-12-2026 18:00 C.F. UNION DEPORTIVA ALAMEDA Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AGUILAR PANIAGUA, SALVADOR",
+      "resultado": "ATLETICO ESTACION \"B\"",
+      "visitante": "20-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "ATLETICO ESTACION \"B\"",
+      "resultado": "20-12-2026 18:00",
+      "visitante": "C.F. UNION DEPORTIVA ALAMEDA",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D.LA UNIDAD NUEVA MÁLAGA \"B\" 20-12-2026 19:00 C. D. UNIÓN DEPORTIVA ROSARIO Málaga - La Unidad Campo Municipal (F11-F7) Hierba Artificial Árbitro: DEL PINO LITVINENKO, ALEXEY",
+      "resultado": "C.D.LA UNIDAD NUEVA MÁLAGA \"B\"",
+      "visitante": "20-12-2026 19:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D.LA UNIDAD NUEVA MÁLAGA \"B\"",
+      "resultado": "20-12-2026 19:00",
+      "visitante": "C. D. UNIÓN DEPORTIVA ROSARIO",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "PUERTO DE LA TORRE LOS MORALES \"A\" 20-12-2026 20:00 U.D. SANTA ROSALIA MAQUEDA \"A\" Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: PAREJA GARCIA, ANTONIO JAVIER",
+      "resultado": "PUERTO DE LA TORRE LOS MORALES \"A\"",
+      "visitante": "20-12-2026 20:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "PUERTO DE LA TORRE LOS MORALES \"A\"",
+      "resultado": "20-12-2026 20:00",
+      "visitante": "U.D. SANTA ROSALIA MAQUEDA \"A\"",
+      "estado": "Finalizado"
+    }
+  ]
+}

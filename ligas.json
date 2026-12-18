@@ -1,1 +1,107 @@
-[]
+[
+  {
+    "id": "48465920_48465921",
+    "nombre": "1ª Andaluza Sénior (Málaga) - GRUPO UNICO",
+    "partidos_count": 18
+  },
+  {
+    "id": "48768306_48768353",
+    "nombre": "Copa Andalucía - Fase Provincial - 1ª Andaluza Sénior (Málaga) - Grupo único",
+    "partidos_count": 2
+  },
+  {
+    "id": "48465922_48901198",
+    "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
+    "partidos_count": 16
+  },
+  {
+    "id": "48465922_48901352",
+    "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 2",
+    "partidos_count": 16
+  },
+  {
+    "id": "48465924_48465925",
+    "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 1",
+    "partidos_count": 12
+  },
+  {
+    "id": "48465924_48465926",
+    "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 2",
+    "partidos_count": 12
+  },
+  {
+    "id": "48465924_48465927",
+    "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 3",
+    "partidos_count": 13
+  },
+  {
+    "id": "51163478_51349154",
+    "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 1",
+    "partidos_count": 8
+  },
+  {
+    "id": "51163478_51350445",
+    "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 2",
+    "partidos_count": 8
+  },
+  {
+    "id": "51163478_51350473",
+    "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 3",
+    "partidos_count": 8
+  },
+  {
+    "id": "51201850_51201853",
+    "nombre": "FUTBOL ANDANDO - Grupo único",
+    "partidos_count": 6
+  },
+  {
+    "id": "48465929_48465930",
+    "nombre": "2ª Andaluza Juvenil Divina Seguros (Málaga) - Grupo Único",
+    "partidos_count": 16
+  },
+  {
+    "id": "48465931_48465932",
+    "nombre": "3ª Andaluza Juvenil (Málaga) - Grupo 1",
+    "partidos_count": 16
+  },
+  {
+    "id": "48465931_48465933",
+    "nombre": "3ª Andaluza Juvenil (Málaga) - Grupo 2",
+    "partidos_count": 16
+  },
+  {
+    "id": "48465934_48465935",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 1",
+    "partidos_count": 15
+  },
+  {
+    "id": "48465934_48465936",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 2",
+    "partidos_count": 14
+  },
+  {
+    "id": "48465934_48465937",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 3",
+    "partidos_count": 14
+  },
+  {
+    "id": "48465934_48465938",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 4",
+    "partidos_count": 14
+  },
+  {
+    "id": "48465934_48465939",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 5",
+    "partidos_count": 14
+  },
+  {
+    "id": "48465934_48465940",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 6",
+    "partidos_count": 15
+  },
+  {
+    "id": "48465934_48465941",
+    "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 7",
+    "partidos_count": 15
+  }
+]

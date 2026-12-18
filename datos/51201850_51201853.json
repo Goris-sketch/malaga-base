@@ -1,0 +1,42 @@
+{
+  "nombre": "FUTBOL ANDANDO - Grupo único",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "WALKING FOOTBALL VELEZ C.F. \"B\" 30-12-2026 00:00 C.D. RECREATIVO VETERANOS RINCON DE LA AXARQUIA Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial",
+      "resultado": "WALKING FOOTBALL VELEZ C.F. \"B\"",
+      "visitante": "30-12-2026 00:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "WALKING FOOTBALL VELEZ C.F. \"B\"",
+      "resultado": "30-12-2026 00:00",
+      "visitante": "C.D. RECREATIVO VETERANOS RINCON DE LA AXARQUIA",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "CD AMIGOS DEL CHURRIANA 21 30-12-2026 00:00 MARBELLA FÚTBOL ANDANDO Málaga - Alfredo Viñolo Campo Municipal - Churriana (F11,F7) Hierba Artificial",
+      "resultado": "CD AMIGOS DEL CHURRIANA 21",
+      "visitante": "30-12-2026 00:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "CD AMIGOS DEL CHURRIANA 21",
+      "resultado": "30-12-2026 00:00",
+      "visitante": "MARBELLA FÚTBOL ANDANDO",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "WALKING FOOTBALL VELEZ C.F. \"A\" 30-12-2026 00:00 CD AD MARBESULA-MARBELLA Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial",
+      "resultado": "WALKING FOOTBALL VELEZ C.F. \"A\"",
+      "visitante": "30-12-2026 00:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "WALKING FOOTBALL VELEZ C.F. \"A\"",
+      "resultado": "30-12-2026 00:00",
+      "visitante": "CD AD MARBESULA-MARBELLA",
+      "estado": "Finalizado"
+    }
+  ]
+}

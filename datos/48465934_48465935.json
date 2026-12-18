@@ -1,0 +1,96 @@
+{
+  "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "A.D. ALMAYATE 18-12-2026 19:00 C.D. TORROX Vélez Málaga - La Ermita Campo Municipal (F11,F7) Hierba Artificial Árbitro: MUÑOZ MARQUEZ, DANIEL",
+      "resultado": "A.D. ALMAYATE",
+      "visitante": "18-12-2026 19:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "A.D. ALMAYATE",
+      "resultado": "18-12-2026 19:00",
+      "visitante": "C.D. TORROX",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "BENAMOCARRA U.D. 19-12-2026 18:00 C.D. RINCON Benamocarra - Adolfo Alba Ruíz Campo Municipal (F11, F7) Hierba Artificial Árbitro: REY GODINEZ, DANIEL",
+      "resultado": "BENAMOCARRA U.D.",
+      "visitante": "19-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "BENAMOCARRA U.D.",
+      "resultado": "19-12-2026 18:00",
+      "visitante": "C.D. RINCON",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "CF JUVENTUD VELEÑO LA CANTERA \"A\" 19-12-2026 19:30 U.D. TORRE DEL MAR \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: GOMEZ ANTEZANA, ERVIN JOSE",
+      "resultado": "CF JUVENTUD VELEÑO LA CANTERA \"A\"",
+      "visitante": "19-12-2026 19:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "CF JUVENTUD VELEÑO LA CANTERA \"A\"",
+      "resultado": "19-12-2026 19:30",
+      "visitante": "U.D. TORRE DEL MAR \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. TORREMOYA 19-12-2026 20:00 BENAGALBON CD \"A\" Vélez Málaga - Benajarafe Campo Municipal (F11,F7) Hierba Artificial Árbitro: MARTIN BARRANQUERO, JORGE",
+      "resultado": "C.D. TORREMOYA",
+      "visitante": "19-12-2026 20:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. TORREMOYA",
+      "resultado": "19-12-2026 20:00",
+      "visitante": "BENAGALBON CD \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ 19-12-2026 20:00 C.D. NERJA Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: HEVILLA JIMENEZ, FRANCISCA MARIA",
+      "resultado": "C.D. E.F. JOSE SANTACRUZ",
+      "visitante": "19-12-2026 20:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. E.F. JOSE SANTACRUZ",
+      "resultado": "19-12-2026 20:00",
+      "visitante": "C.D. NERJA",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "FUTBOL BASE TORREÑO C.D. A.D. \"A\"",
+      "resultado": "vs",
+      "visitante": "RVO. EL MORCHE",
+      "estado": "Programado"
+    },
+    {
+      "local": "U.D. ALGARROBO",
+      "resultado": "vs",
+      "visitante": "CLUB DE FUTBOL EL BARRIO 2022",
+      "estado": "Programado"
+    },
+    {
+      "local": "Descansa",
+      "resultado": "vs",
+      "visitante": "LA CALA C.D. \"A\"",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. PERIANA 20-12-2026 17:00 C. ATL. BEZMILIANA Periana - Campo Municipal (F11,F7) Hierba Artificial Árbitro: VIANA PEREZ, LUIS MIGUEL",
+      "resultado": "C.D. PERIANA",
+      "visitante": "20-12-2026 17:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. PERIANA",
+      "resultado": "20-12-2026 17:00",
+      "visitante": "C. ATL. BEZMILIANA",
+      "estado": "Finalizado"
+    }
+  ]
+}

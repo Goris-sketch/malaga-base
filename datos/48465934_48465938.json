@@ -1,0 +1,90 @@
+{
+  "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 4",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "C.D. PIZARRA ATLÉTICO C.F. \"B\" 18-12-2026 21:00 ATLETICO SAN JULIAN \"A\" Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: CAMPOS LOPEZ, JOSE MANUEL",
+      "resultado": "C.D. PIZARRA ATLÉTICO C.F. \"B\"",
+      "visitante": "18-12-2026 21:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. PIZARRA ATLÉTICO C.F. \"B\"",
+      "resultado": "18-12-2026 21:00",
+      "visitante": "ATLETICO SAN JULIAN \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. CAMPILLOS 19-12-2026 17:30 PORTADA ALTA ATCO. \"A\" Campillos - Andrés Padilla - Estadio Municipal (F11,F7) Hierba Artificial Árbitro: SÁNCHEZ NARBONA, RAMON",
+      "resultado": "C.D. CAMPILLOS",
+      "visitante": "19-12-2026 17:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. CAMPILLOS",
+      "resultado": "19-12-2026 17:30",
+      "visitante": "PORTADA ALTA ATCO. \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "PUERTO DE LA TORRE LOS MORALES \"B\"",
+      "resultado": "vs",
+      "visitante": "Descansa",
+      "estado": "Programado"
+    },
+    {
+      "local": "GUADALMAR C.D. \"B\"",
+      "resultado": "vs",
+      "visitante": "ALHAURIN DE LA TORRE C.F. \"C\"",
+      "estado": "Programado"
+    },
+    {
+      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 20-12-2026 10:00 SECCIÓN DEPORTIVA FUNDACIÓN MCF Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ REBOLLO, MARCOS",
+      "resultado": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+      "visitante": "20-12-2026 10:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+      "resultado": "20-12-2026 10:00",
+      "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. CASABERMEJA 20-12-2026 11:00 EL PALO C.D. \"A\" Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: SERRANO OLMEDO, SERGIO",
+      "resultado": "C.D. CASABERMEJA",
+      "visitante": "20-12-2026 11:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. CASABERMEJA",
+      "resultado": "20-12-2026 11:00",
+      "visitante": "EL PALO C.D. \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "ATLETICO JUVAL \"A\" 20-12-2026 16:00 C.D. CONEJITO DE MALAGA \"A\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: AGUILAR PEREZ, SERGIO",
+      "resultado": "ATLETICO JUVAL \"A\"",
+      "visitante": "20-12-2026 16:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "ATLETICO JUVAL \"A\"",
+      "resultado": "20-12-2026 16:00",
+      "visitante": "C.D. CONEJITO DE MALAGA \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "UNIÓN DEPORTIVA TAPIA 20-12-2026 18:00 C.D. CARTAMA \"B\" Vva Tapia - Campo Municipal Alvaro Moreno Hierba Artificial Árbitro: DURAN GARCIA, JOSE DANIEL",
+      "resultado": "UNIÓN DEPORTIVA TAPIA",
+      "visitante": "20-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "UNIÓN DEPORTIVA TAPIA",
+      "resultado": "20-12-2026 18:00",
+      "visitante": "C.D. CARTAMA \"B\"",
+      "estado": "Finalizado"
+    }
+  ]
+}

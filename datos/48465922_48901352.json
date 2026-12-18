@@ -1,0 +1,102 @@
+{
+  "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 2",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "C.D. ALORA \"A\" 19-12-2026 16:30 C.D. SIERRA DE YEGUAS Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierba Artificial Árbitro: AGUILERA SIERRA, RUBÉN",
+      "resultado": "C.D. ALORA \"A\"",
+      "visitante": "19-12-2026 16:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. ALORA \"A\"",
+      "resultado": "19-12-2026 16:30",
+      "visitante": "C.D. SIERRA DE YEGUAS",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.F. EL BURGO 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN",
+      "resultado": "C.F. EL BURGO",
+      "visitante": "19-12-2026 17:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.F. EL BURGO",
+      "resultado": "19-12-2026 17:30",
+      "visitante": "ALHAURIN DE LA TORRE C.F.",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol (F11) Hierba Artificial Árbitro: GARCIA LOPEZ, JOSE LUIS",
+      "resultado": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES",
+      "visitante": "19-12-2026 17:45",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES",
+      "resultado": "19-12-2026 17:45",
+      "visitante": "C.D. CAMPILLOS",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. FÚTBOL CLUB MARBELLI 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL",
+      "resultado": "C.D. FÚTBOL CLUB MARBELLI",
+      "visitante": "19-12-2026 19:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. FÚTBOL CLUB MARBELLI",
+      "resultado": "19-12-2026 19:00",
+      "visitante": "CANDOR C.F.",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "ALMOGIA ATLETIC 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F7) Hierba Artificial Árbitro: HERRERA MERCHAN, CRISTOBAL",
+      "resultado": "ALMOGIA ATLETIC",
+      "visitante": "20-12-2026 16:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "ALMOGIA ATLETIC",
+      "resultado": "20-12-2026 16:30",
+      "visitante": "C.D. VALLE DE ABDALAJIS U.D.",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. CARTAMA 20-12-2026 18:00 ARDALES ATLETICO C.D. Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RIVAS DOMINGUEZ, JOSE FRANCISCO",
+      "resultado": "C.D. CARTAMA",
+      "visitante": "20-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. CARTAMA",
+      "resultado": "20-12-2026 18:00",
+      "visitante": "ARDALES ATLETICO C.D.",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "PEÑA COMPADRES 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: DRAIF MAZGALDI, MOHAMED",
+      "resultado": "PEÑA COMPADRES",
+      "visitante": "20-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "PEÑA COMPADRES",
+      "resultado": "20-12-2026 18:00",
+      "visitante": "COSTA UNIDA C.F.",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "CD INCONDICIONALES 20-12-2026 20:00 U.D. HUMILLADERO Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: BOUMOHCINE FAHSI MESBAH, HOUSSAIN",
+      "resultado": "CD INCONDICIONALES",
+      "visitante": "20-12-2026 20:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "CD INCONDICIONALES",
+      "resultado": "20-12-2026 20:00",
+      "visitante": "U.D. HUMILLADERO",
+      "estado": "Finalizado"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "nombre": "4ª Andaluza Juvenil (Málaga) - Grupo 5",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "LAURO C.D. \"A\" 18-12-2026 20:00 C.D. CAMPANILLAS Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZÁLEZ ORTIZ , FRANCISCO",
+      "resultado": "LAURO C.D. \"A\"",
+      "visitante": "18-12-2026 20:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "LAURO C.D. \"A\"",
+      "resultado": "18-12-2026 20:00",
+      "visitante": "C.D. CAMPANILLAS",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. UNION SIERRA DE LAS NIEVES 19-12-2026 13:00 ALHAURIN DE LA TORRE C.F. \"A\" Estadio Municipal Javier Rueda-Alozaina - Alozaina Campo Municipal (F11,F7) Hierba Artificial Árbitro: PIEDRA RONDON, DAVID",
+      "resultado": "C.D. UNION SIERRA DE LAS NIEVES",
+      "visitante": "19-12-2026 13:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. UNION SIERRA DE LAS NIEVES",
+      "resultado": "19-12-2026 13:00",
+      "visitante": "ALHAURIN DE LA TORRE C.F. \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. ATHLETIC DE COIN \"A\" 19-12-2026 20:00 C.D. ALORA Coín - Ntra Sra de la Fuensanta Campo Municipal (F11,F7) Hierba Artificial Árbitro: MESSOUAB , ILIAS",
+      "resultado": "C.D. ATHLETIC DE COIN \"A\"",
+      "visitante": "19-12-2026 20:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. ATHLETIC DE COIN \"A\"",
+      "resultado": "19-12-2026 20:00",
+      "visitante": "C.D. ALORA",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. CARTAMA \"A\" 20-12-2026 13:30 ASS. DVA. GUARO ATLETIC Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: REAL MONTES, JUAN JOSE",
+      "resultado": "C.D. CARTAMA \"A\"",
+      "visitante": "20-12-2026 13:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. CARTAMA \"A\"",
+      "resultado": "20-12-2026 13:30",
+      "visitante": "ASS. DVA. GUARO ATLETIC",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "ATLETICO ESTACION \"A\" 20-12-2026 16:00 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: GOMEZ MORENO, FRANCISCO",
+      "resultado": "ATLETICO ESTACION \"A\"",
+      "visitante": "20-12-2026 16:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "ATLETICO ESTACION \"A\"",
+      "resultado": "20-12-2026 16:00",
+      "visitante": "C.D. PIZARRA ATLÉTICO C.F. \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. ALHAURINO \"A\" 20-12-2026 17:30 C.D. ATLÉTICO ALHAURÍN \"A\" Alhaurín El Grande - Miguel Fijones Campo Municipal (F11-F7) Hierba Artificial Árbitro: HIJANO ORTEGA, ALEJANDRO",
+      "resultado": "C.D. ALHAURINO \"A\"",
+      "visitante": "20-12-2026 17:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. ALHAURINO \"A\"",
+      "resultado": "20-12-2026 17:30",
+      "visitante": "C.D. ATLÉTICO ALHAURÍN \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. ATLETICO BENAMIEL C.F. \"C\" 20-12-2026 19:30 ALMOGIA ATLETIC Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: MUÑOZ PEREZ, IVAN",
+      "resultado": "C.D. ATLETICO BENAMIEL C.F. \"C\"",
+      "visitante": "20-12-2026 19:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. ATLETICO BENAMIEL C.F. \"C\"",
+      "resultado": "20-12-2026 19:30",
+      "visitante": "ALMOGIA ATLETIC",
+      "estado": "Finalizado"
+    }
+  ]
+}

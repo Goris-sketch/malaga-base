@@ -1,0 +1,102 @@
+{
+  "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "C.D. FOOTFAY UNITED 19-12-2026 17:00 C.D. CHURRIANA Málaga - Carlinda Campo Municipal (F11-F7) Hierba Artificial Árbitro: COZZOLINO CAMPITELLI, MÁXIMO",
+      "resultado": "C.D. FOOTFAY UNITED",
+      "visitante": "19-12-2026 17:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. FOOTFAY UNITED",
+      "resultado": "19-12-2026 17:00",
+      "visitante": "C.D. CHURRIANA",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C. D. UNIÓN DEPORTIVA ROSARIO 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Municipal (F11,F7) Hierba Artificial Árbitro: CUENCA GARCIA, ADOLFO",
+      "resultado": "C. D. UNIÓN DEPORTIVA ROSARIO",
+      "visitante": "19-12-2026 17:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "C. D. UNIÓN DEPORTIVA ROSARIO",
+      "resultado": "19-12-2026 17:30",
+      "visitante": "C.D. VELEZ C.F. 1922",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "RIOGORDO CF 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra Árbitro: VIANA PEREZ, LUIS MIGUEL",
+      "resultado": "RIOGORDO CF",
+      "visitante": "19-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "RIOGORDO CF",
+      "resultado": "19-12-2026 18:00",
+      "visitante": "U.D. ALGARROBO",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. TORROX 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN",
+      "resultado": "C.D. TORROX",
+      "visitante": "19-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. TORROX",
+      "resultado": "19-12-2026 18:00",
+      "visitante": "A.D. ALMAYATE",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA USECHE, JAMES WYATT",
+      "resultado": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO",
+      "visitante": "20-12-2026 17:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO",
+      "resultado": "20-12-2026 17:00",
+      "visitante": "TOTALAN ATLETICO",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "C.D. CASABERMEJA 20-12-2026 18:00 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: TORO MUÑOZ, IVAN",
+      "resultado": "C.D. CASABERMEJA",
+      "visitante": "20-12-2026 18:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "C.D. CASABERMEJA",
+      "resultado": "20-12-2026 18:00",
+      "visitante": "C.D. NERJA",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "ARCHIDONA ATCO. 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRÍGUEZ MARTÍNEZ , MARÍA LAURA",
+      "resultado": "ARCHIDONA ATCO.",
+      "visitante": "20-12-2026 18:15",
+      "estado": "Programado"
+    },
+    {
+      "local": "ARCHIDONA ATCO.",
+      "resultado": "20-12-2026 18:15",
+      "visitante": "GUADALMAR C.D. \"A\"",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "EF DE VELEZ FRANCISCO CASTEJON 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN",
+      "resultado": "EF DE VELEZ FRANCISCO CASTEJON",
+      "visitante": "20-12-2026 19:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "EF DE VELEZ FRANCISCO CASTEJON",
+      "resultado": "20-12-2026 19:30",
+      "visitante": "ATLETICO JUVAL",
+      "estado": "Finalizado"
+    }
+  ]
+}

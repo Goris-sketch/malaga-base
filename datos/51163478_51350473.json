@@ -1,0 +1,54 @@
+{
+  "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 3",
+  "ultima_actualizacion": "18/12/2026 17:28",
+  "partidos": [
+    {
+      "local": "7 DE OCTUBRE FS 20-12-2026 09:30 BARBILLAS F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "7 DE OCTUBRE FS",
+      "visitante": "20-12-2026 09:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "7 DE OCTUBRE FS",
+      "resultado": "20-12-2026 09:30",
+      "visitante": "BARBILLAS F.C.",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "CD COOPERACIÓN 20-12-2026 09:30 BROWNIE AND OLIVE FOOTBALL CLUB Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "CD COOPERACIÓN",
+      "visitante": "20-12-2026 09:30",
+      "estado": "Programado"
+    },
+    {
+      "local": "CD COOPERACIÓN",
+      "resultado": "20-12-2026 09:30",
+      "visitante": "BROWNIE AND OLIVE FOOTBALL CLUB",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "BOKERONES F.C. 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "BOKERONES F.C.",
+      "visitante": "20-12-2026 12:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "BOKERONES F.C.",
+      "resultado": "20-12-2026 12:00",
+      "visitante": "COSTA DEL GOL",
+      "estado": "Finalizado"
+    },
+    {
+      "local": "TIRÓN F.C. 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "TIRÓN F.C.",
+      "visitante": "20-12-2026 13:00",
+      "estado": "Programado"
+    },
+    {
+      "local": "TIRÓN F.C.",
+      "resultado": "20-12-2026 13:00",
+      "visitante": "ATLETICO MEDITERRANEO",
+      "estado": "Finalizado"
+    }
+  ]
+}
