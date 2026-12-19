@@ -18,8 +18,8 @@ Competiciones encontradas (Málaga/2026-2027): 70
   [48465924] 3ª Andaluza Sénior (Málaga): 3 grupos
   [51163478] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga): 3 grupos
   [51201850] FUTBOL ANDANDO: 1 grupos
-  [48465929] 2ª Andaluza Juvenil Divina Seguros (Málaga): 1 grupos
-  [48465931] 3ª Andaluza Juvenil (Málaga): 2 grupos
+  [48465929] 2ª Andaluza Juvenil Divina Seguros (Málaga): 0 grupos
+  [48465931] 3ª Andaluza Juvenil (Málaga): 0 grupos
   [48465934] 4ª Andaluza Juvenil (Málaga): 0 grupos
   [51300559] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento juvenil Basico (1 jornada) (Málaga): 0 grupos
   [48465942] 2ª Andaluza Cadete (Málaga): 0 grupos
@@ -39,14 +39,14 @@ Competiciones encontradas (Málaga/2026-2027): 70
   [48466011] 4ª Andaluza Benjamín (Málaga): 0 grupos
   [50196261] 5ª Andaluza Benjamín (Málaga): 0 grupos
   [51300745] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Benjamín Basico (1 jornada) (Málaga): 0 grupos
-  [50866038] Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga): 0 grupos
-  [48466023] 3ª Andaluza Prebenjamín (Málaga): 0 grupos
+  [50866038] Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga): 3 grupos
+  [48466023] 3ª Andaluza Prebenjamín (Málaga): 3 grupos
   [48466028] 4ª Andaluza Prebenjamín (Málaga): 6 grupos
   [50415770] 5ª Andaluza Prebenjamín (Málaga): 1 grupos
   [51300754] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga): 2 grupos
-  [50866733] Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga): 2 grupos
-  [50866973] Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga): 1 grupos
-  [50416422] 2ª Andaluza Bebe (Málaga): 3 grupos
+  [50866733] Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga): 0 grupos
+  [50866973] Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga): 0 grupos
+  [50416422] 2ª Andaluza Bebe (Málaga): 0 grupos
   [50867023] Liga Local Marbella - MINIPEQUES - Fomento Bebe Completo (1 temporada) (Málaga): 0 grupos
   [48466033] 2ª Andaluza Femenina Sénior (Málaga): 0 grupos
   [48466037] 2ª Andaluza Femenina Juvenil (Málaga): 0 grupos
@@ -71,5 +71,5 @@ Competiciones encontradas (Málaga/2026-2027): 70
   [50867588] Liga Local Marbella - FEMENINO INFANTIL / CADETE - Fomento Femenino Completo (1 temporada) (Málaga): 0 grupos
   [48325565] Copa Infantil Fútbol Playa (Málaga): 0 grupos
   [48331972] Copa Infantil Femenina Fútbol Playa (Málaga): 0 grupos
-Grupos actualizados en esta pasada: 45
+Grupos actualizados en esta pasada: 42
 Total acumulado en ligas.json: 90

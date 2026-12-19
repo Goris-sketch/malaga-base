@@ -1,6 +1,6 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 2",
-  "ultima_actualizacion": "19/12/2026 18:15",
+  "ultima_actualizacion": "19/12/2026 22:56",
   "partidos": [
     {
       "local": "C.D. ALORA \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 17:30",
       "visitante": "C.D. SIERRA DE YEGUAS",
       "estado": "Programado",
-      "campo": "C.F. EL BURGO 2 - 01 Última actualización 18:26 h (min 45) 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo M",
-      "arbitro": "GALVAN MACIAS, CHRISTIAN C.F. EL BURGO 2 - 01 Última actualización 18:26 h (min 45) 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN"
+      "campo": "C.F. EL BURGO 3 - 6 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "GALVAN MACIAS, CHRISTIAN C.F. EL BURGO 3 - 6 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN"
     },
     {
       "local": "C.F. EL BURGO",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 17:45",
       "visitante": "ALHAURIN DE LA TORRE C.F.",
       "estado": "Programado",
-      "campo": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol",
-      "arbitro": "GARCIA LOPEZ, JOSE LUIS C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol (F11) Hierba Artificial Árbitro: GARCIA LOPEZ, JOSE LUIS"
+      "campo": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 2 - 0 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo ",
+      "arbitro": "GARCIA LOPEZ, JOSE LUIS C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 2 - 0 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol (F11) Hierba Artificial Árbitro: GARCIA LOPEZ, JOSE LUIS"
     },
     {
       "local": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 19:00",
       "visitante": "C.D. CAMPILLOS",
       "estado": "Programado",
-      "campo": "C.D. FÚTBOL CLUB MARBELLI 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Ar",
-      "arbitro": "LEIVA ANGELES, LUIS MIGUEL C.D. FÚTBOL CLUB MARBELLI 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
+      "campo": "C.D. FÚTBOL CLUB MARBELLI 2 - 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierb",
+      "arbitro": "LEIVA ANGELES, LUIS MIGUEL C.D. FÚTBOL CLUB MARBELLI 2 - 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
     },
     {
       "local": "C.D. FÚTBOL CLUB MARBELLI",

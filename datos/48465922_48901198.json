@@ -1,6 +1,6 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "19/12/2026 18:15",
+  "ultima_actualizacion": "19/12/2026 22:56",
   "partidos": [
     {
       "local": "C.D. FOOTFAY UNITED",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 17:30",
       "visitante": "C.D. CHURRIANA",
       "estado": "Programado",
-      "campo": "C. D. UNIÓN DEPORTIVA ROSARIO 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Munic",
-      "arbitro": "CUENCA GARCIA, ADOLFO C. D. UNIÓN DEPORTIVA ROSARIO 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Municipal (F11,F7) Hierba Artificial Árbitro: CUENCA GARCIA, ADOLFO"
+      "campo": "C. D. UNIÓN DEPORTIVA ROSARIO - 5 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo M",
+      "arbitro": "CUENCA GARCIA, ADOLFO C. D. UNIÓN DEPORTIVA ROSARIO - 5 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Municipal (F11,F7) Hierba Artificial Árbitro: CUENCA GARCIA, ADOLFO"
     },
     {
       "local": "C. D. UNIÓN DEPORTIVA ROSARIO",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "C.D. VELEZ C.F. 1922",
       "estado": "Programado",
-      "campo": "RIOGORDO CF 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra",
-      "arbitro": "VIANA PEREZ, LUIS MIGUEL RIOGORDO CF 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra Árbitro: VIANA PEREZ, LUIS MIGUEL"
+      "campo": "RIOGORDO CF - 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra",
+      "arbitro": "VIANA PEREZ, LUIS MIGUEL RIOGORDO CF - 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra Árbitro: VIANA PEREZ, LUIS MIGUEL"
     },
     {
       "local": "RIOGORDO CF",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "U.D. ALGARROBO",
       "estado": "Programado",
-      "campo": "C.D. TORROX 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "AZUAGA GARCIA, ADRIAN C.D. TORROX 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
+      "campo": "C.D. TORROX 4 - 0 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "AZUAGA GARCIA, ADRIAN C.D. TORROX 4 - 0 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
     },
     {
       "local": "C.D. TORROX",
