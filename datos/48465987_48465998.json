@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 11",
-  "ultima_actualizacion": "19/12/2026 01:03",
+  "ultima_actualizacion": "19/12/2026 13:54",
   "partidos": [
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"C\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D.F. ESTEPONENSE \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Municipal",
-      "arbitro": "AZZOUZ EL MERZGUIOUI, FARES C.D. ATLETICO BENAMIEL C.F. \"B\" 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZZOUZ EL MERZGUIOUI, FARES"
+      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" 2 - 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Munic",
+      "arbitro": "AZZOUZ EL MERZGUIOUI, FARES C.D. ATLETICO BENAMIEL C.F. \"B\" 2 - 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZZOUZ EL MERZGUIOUI, FARES"
     },
     {
       "local": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D. ESTEPONA FUTBOL BASE \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CANCELADA 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hierba A",
-      "arbitro": "BENAYAD BADER, OMAR C.D. CANCELADA 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hierba Artificial Árbitro: BENAYAD BADER, OMAR"
+      "campo": "C.D. CANCELADA 5 - 1 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hi",
+      "arbitro": "BENAYAD BADER, OMAR C.D. CANCELADA 5 - 1 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hierba Artificial Árbitro: BENAYAD BADER, OMAR"
     },
     {
       "local": "C.D. CANCELADA",

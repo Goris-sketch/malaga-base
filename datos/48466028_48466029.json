@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "19/12/2026 01:25",
+  "ultima_actualizacion": "19/12/2026 14:16",
   "partidos": [
     {
       "local": "C.D. FARO DE TORROX 1994 \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:00",
       "visitante": "ALGARROBO U.D. \"A\"",
       "estado": "Programado",
-      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"A\" 1 - 4 18-12-2026 17:00 C.D. TORREMOYA \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Muni",
-      "arbitro": "AYOUCHI ROBIO, MOHAMED FUTBOL BASE TORREÑO C.D. A.D. \"A\" 1 - 4 18-12-2026 17:00 C.D. TORREMOYA \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (anexo F7) Hierba Artificial Árbitro: AYOUCHI ROBIO, MOHAMED"
+      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"A\" 1 - 1 18-12-2026 17:00 C.D. TORREMOYA \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Muni",
+      "arbitro": "AYOUCHI ROBIO, MOHAMED FUTBOL BASE TORREÑO C.D. A.D. \"A\" 1 - 1 18-12-2026 17:00 C.D. TORREMOYA \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (anexo F7) Hierba Artificial Árbitro: AYOUCHI ROBIO, MOHAMED"
     },
     {
       "local": "FUTBOL BASE TORREÑO C.D. A.D. \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 17:30",
       "visitante": "C.D. TORREMOYA \"A\"",
       "estado": "Programado",
-      "campo": "BENAGALBON C.D. 46 - 8 18-12-2026 17:30 C.D. E.F. JOSE SANTACRUZ \"A\" Rincón de la Victoria - Benagalbón Campo Municipal ",
-      "arbitro": "ROMAN NAVAS, ADRIAN BENAGALBON C.D. 46 - 8 18-12-2026 17:30 C.D. E.F. JOSE SANTACRUZ \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
+      "campo": "BENAGALBON C.D. 4 - 1 18-12-2026 17:30 C.D. E.F. JOSE SANTACRUZ \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (",
+      "arbitro": "ROMAN NAVAS, ADRIAN BENAGALBON C.D. 4 - 1 18-12-2026 17:30 C.D. E.F. JOSE SANTACRUZ \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
     },
     {
       "local": "BENAGALBON C.D.",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. E.F. JOSE SANTACRUZ \"A\"",
       "estado": "Programado",
-      "campo": "RVO. EL MORCHE \"A\" 12 - 4 18-12-2026 18:00 COMPETA C.F. Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa ",
-      "arbitro": "ORTIGOSA BALBOTEO, FRANCISCO SALVADOR RVO. EL MORCHE \"A\" 12 - 4 18-12-2026 18:00 COMPETA C.F. Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa Hierba Artificial Árbitro: ORTIGOSA BALBOTEO, FRANCISCO SALVADOR"
+      "campo": "RVO. EL MORCHE \"A\" 114 - 0 18-12-2026 18:00 COMPETA C.F. Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa",
+      "arbitro": "ORTIGOSA BALBOTEO, FRANCISCO SALVADOR RVO. EL MORCHE \"A\" 114 - 0 18-12-2026 18:00 COMPETA C.F. Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa Hierba Artificial Árbitro: ORTIGOSA BALBOTEO, FRANCISCO SALVADOR"
     },
     {
       "local": "RVO. EL MORCHE \"A\"",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "COMPETA C.F.",
       "estado": "Programado",
-      "campo": "C.D. RINCON 19-12-2026 10:00 LA CALA C.D. Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Art",
-      "arbitro": "MATEOS BRIALES, GUILLERMO C.D. RINCON 19-12-2026 10:00 LA CALA C.D. Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: MATEOS BRIALES, GUILLERMO"
+      "campo": "C.D. RINCON 1 - 4 19-12-2026 10:00 LA CALA C.D. Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hier",
+      "arbitro": "MATEOS BRIALES, GUILLERMO C.D. RINCON 1 - 4 19-12-2026 10:00 LA CALA C.D. Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: MATEOS BRIALES, GUILLERMO"
     },
     {
       "local": "C.D. RINCON",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "LA CALA C.D.",
       "estado": "Programado",
-      "campo": "BEZMILIANA C.ATL \"A\" 19-12-2026 10:00 BENAMOCARRA U.D. Rincón de la Victoria - Manuel Becerra Complejo Deportivo (F7) Hi",
-      "arbitro": "BURGOS CARMONA, ESMERALDA BEZMILIANA C.ATL \"A\" 19-12-2026 10:00 BENAMOCARRA U.D. Rincón de la Victoria - Manuel Becerra Complejo Deportivo (F7) Hierba Artificial Árbitro: BURGOS CARMONA, ESMERALDA"
+      "campo": "BEZMILIANA C.ATL \"A\" 9 - 19-12-2026 10:00 BENAMOCARRA U.D. Rincón de la Victoria - Manuel Becerra Complejo Deportivo (F7",
+      "arbitro": "BURGOS CARMONA, ESMERALDA BEZMILIANA C.ATL \"A\" 9 - 19-12-2026 10:00 BENAMOCARRA U.D. Rincón de la Victoria - Manuel Becerra Complejo Deportivo (F7) Hierba Artificial Árbitro: BURGOS CARMONA, ESMERALDA"
     },
     {
       "local": "BEZMILIANA C.ATL \"A\"",

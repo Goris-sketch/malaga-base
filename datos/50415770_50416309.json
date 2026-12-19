@@ -1,6 +1,6 @@
 {
   "nombre": "5ª Andaluza Prebenjamín (Málaga) - Grupo único",
-  "ultima_actualizacion": "19/12/2026 01:25",
+  "ultima_actualizacion": "19/12/2026 14:16",
   "partidos": [
     {
       "local": "C.D. CORTIJILLO BAZAN",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 19:15",
       "visitante": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
       "estado": "Programado",
-      "campo": "C.D. PIZARRA ATLÉTICO C.F. 1 - 2 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hie",
-      "arbitro": "PALOMO JIMENEZ, JUAN DAVID C.D. PIZARRA ATLÉTICO C.F. 1 - 2 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALOMO JIMENEZ, JUAN DAVID"
+      "campo": "C.D. PIZARRA ATLÉTICO C.F. - 1 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierb",
+      "arbitro": "PALOMO JIMENEZ, JUAN DAVID C.D. PIZARRA ATLÉTICO C.F. - 1 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALOMO JIMENEZ, JUAN DAVID"
     },
     {
       "local": "C.D. PIZARRA ATLÉTICO C.F.",
@@ -17,13 +17,13 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "PORTADA ALTA ATCO.",
       "estado": "Programado",
-      "campo": "C.D. ATLÉTICO ALHAURÍN 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) H",
-      "arbitro": "GARCIA VARA, CRISTINA C.D. ATLÉTICO ALHAURÍN 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA VARA, CRISTINA"
+      "campo": "C.D. ATLÉTICO ALHAURÍN 4 - 7 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11",
+      "arbitro": "GARCIA VARA, CRISTINA C.D. ATLÉTICO ALHAURÍN 4 - 7 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA VARA, CRISTINA"
     },
     {
       "local": "C.D. ATLÉTICO ALHAURÍN",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
+      "fecha_hora": "4 - 7 19-12-2026 10:00",
       "visitante": "C.D. ATHLETIC DE COIN",
       "estado": "Programado",
       "campo": "",

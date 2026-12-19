@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 7",
-  "ultima_actualizacion": "19/12/2026 01:04",
+  "ultima_actualizacion": "19/12/2026 13:55",
   "partidos": [
     {
       "local": "C.D. CHURRIANA \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "ATLETICO JUVAL \"A\"",
       "estado": "Programado",
-      "campo": "U.D. LA MOSCA \"A\" 19-12-2026 10:00 C.D. LAURO \"A\" Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "CARRETERO VENTURA , JORGE NICOLÁS U.D. LA MOSCA \"A\" 19-12-2026 10:00 C.D. LAURO \"A\" Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARRETERO VENTURA , JORGE NICOLÁS"
+      "campo": "U.D. LA MOSCA \"A\" 4 - 4 19-12-2026 10:00 C.D. LAURO \"A\" Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "CARRETERO VENTURA , JORGE NICOLÁS U.D. LA MOSCA \"A\" 4 - 4 19-12-2026 10:00 C.D. LAURO \"A\" Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARRETERO VENTURA , JORGE NICOLÁS"
     },
     {
       "local": "U.D. LA MOSCA \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D. LAURO \"A\"",
       "estado": "Programado",
-      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 19-12-2026 10:00 C.D. ALORA \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F",
-      "arbitro": "LUQUE PALÁ, JOAN PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 19-12-2026 10:00 C.D. ALORA \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: LUQUE PALÁ, JOAN"
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 11 - 4 19-12-2026 10:00 C.D. ALORA \"B\" Málaga - Ciudad Jardín J. Torralba Campo Munic",
+      "arbitro": "LUQUE PALÁ, JOAN PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 11 - 4 19-12-2026 10:00 C.D. ALORA \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: LUQUE PALÁ, JOAN"
     },
     {
       "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",

@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 4",
-  "ultima_actualizacion": "19/12/2026 01:03",
+  "ultima_actualizacion": "19/12/2026 13:54",
   "partidos": [
     {
       "local": "C.D. U.D. DOS HERMANAS SAN ANDRES \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:30",
       "visitante": "C.D. CARLINDA \"B\"",
       "estado": "Programado",
-      "campo": "LA CALA C.D. \"B\" 1 - 11 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) ",
-      "arbitro": "GARCIA GIL, PABLO BRUNO LA CALA C.D. \"B\" 1 - 11 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
+      "campo": "LA CALA C.D. \"B\" 3 - 10 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) ",
+      "arbitro": "GARCIA GIL, PABLO BRUNO LA CALA C.D. \"B\" 3 - 10 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
     },
     {
       "local": "LA CALA C.D. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "ROMA LUZ C.F. \"D\"",
       "estado": "Programado",
-      "campo": "C.D. RINCON \"B\" 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11",
-      "arbitro": "GARCIA GIL, PABLO BRUNO C.D. RINCON \"B\" 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
+      "campo": "C.D. RINCON \"B\" - 3 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal ",
+      "arbitro": "GARCIA GIL, PABLO BRUNO C.D. RINCON \"B\" - 3 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
     },
     {
       "local": "C.D. RINCON \"B\"",
