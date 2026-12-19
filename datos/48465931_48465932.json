@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Juvenil (Málaga) - Grupo 1",
-  "ultima_actualizacion": "18/12/2026 18:12",
+  "ultima_actualizacion": "19/12/2026 18:16",
   "partidos": [
     {
       "local": "C.D. FUTBOL ROMERAL",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "C.D. 26 DE FEBRERO",
       "estado": "Programado",
-      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 19-12-2026 18:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" Málaga - Ciudad Jardín J. T",
-      "arbitro": "ALCAIDE CORDERO, EVA PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 19-12-2026 18:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: ALCAIDE CORDERO, EVA"
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" - 2 Última actualización 19:04 h 19-12-2026 18:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNA",
+      "arbitro": "ALCAIDE CORDERO, EVA PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" - 2 Última actualización 19:04 h 19-12-2026 18:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: ALCAIDE CORDERO, EVA"
     },
     {
       "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
@@ -74,5 +74,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

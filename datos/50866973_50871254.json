@@ -1,6 +1,6 @@
 {
   "nombre": "Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo único",
-  "ultima_actualizacion": "18/12/2026 18:27",
+  "ultima_actualizacion": "19/12/2026 18:31",
   "partidos": [
     {
       "local": "C.D. COLEGIO SAN JOSÉ PEQUES - PREBENJAMIN FOMENTO COMPLETO - LIGA LOC \"C\"",
@@ -11,5 +11,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

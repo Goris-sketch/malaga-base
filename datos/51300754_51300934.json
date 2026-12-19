@@ -1,7 +1,44 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 2",
-  "ultima_actualizacion": "19/12/2026 14:16",
-  "partidos": [],
+  "ultima_actualizacion": "19/12/2026 18:31",
+  "partidos": [
+    {
+      "local": "C.D CHURRIANA FUTSAL \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 17:30",
+      "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "CLUB DEPORTIVO LA GOLETA 50 - 6 18-12-2026 17:30 BLAS INFANTE AEDYD Málaga - Ciudad Jardín (Pista Exterior) Pista Exteri",
+      "arbitro": "ALBA RUIZ, MARTIN CLUB DEPORTIVO LA GOLETA 50 - 6 18-12-2026 17:30 BLAS INFANTE AEDYD Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ALBA RUIZ, MARTIN"
+    },
+    {
+      "local": "CLUB DEPORTIVO LA GOLETA",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 17:30",
+      "visitante": "BLAS INFANTE AEDYD",
+      "estado": "Programado",
+      "campo": "UNION DEPORTIVA CHURRIANA 1 - 0 18-12-2026 17:30 LICEO FRANCES INTERNACIONAL DE MALAGA \"B\" Málaga - Ciudad Jardín (Pista",
+      "arbitro": "MARTÍN GUERRA, YERAY UNION DEPORTIVA CHURRIANA 1 - 0 18-12-2026 17:30 LICEO FRANCES INTERNACIONAL DE MALAGA \"B\" Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MARTÍN GUERRA, YERAY"
+    },
+    {
+      "local": "UNION DEPORTIVA CHURRIANA",
+      "resultado": "VS",
+      "fecha_hora": "18-12-2026 18:25",
+      "visitante": "LICEO FRANCES INTERNACIONAL DE MALAGA \"B\"",
+      "estado": "Programado",
+      "campo": "BOBBY JUMP F.S. 9 - 0 18-12-2026 18:25 C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL \"A\" Málaga - Ciudad Jardín (Pista Exter",
+      "arbitro": "JIMÉNEZ GONZÁLEZ , JORGE BOBBY JUMP F.S. 9 - 0 18-12-2026 18:25 C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL \"A\" Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: JIMÉNEZ GONZÁLEZ , JORGE"
+    },
+    {
+      "local": "BOBBY JUMP F.S.",
+      "resultado": "VS",
+      "fecha_hora": "9 - 0 18-12-2026 18:25",
+      "visitante": "C.D. ROSALEDA F.S. CLÍNICAS RINCÓN DENTAL \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ],
   "partidos_anterior": [],
   "clasificacion": []
 }

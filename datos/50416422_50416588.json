@@ -1,60 +1,7 @@
 {
   "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 2",
-  "ultima_actualizacion": "18/12/2026 18:27",
-  "partidos": [
-    {
-      "local": "C.D. CAMPANILLAS",
-      "resultado": "VS",
-      "fecha_hora": "18-12-2026 17:00",
-      "visitante": "PUERTO DE LA TORRE LOS MORALES",
-      "estado": "Programado",
-      "campo": "C.D. LAURO \"A\" 2 - 3 18-12-2026 17:00 CD UD DOS HERMANAS SAN ANDRES \"A\" Alhaurín de la Torre - El Pinar Campo Municipal ",
-      "arbitro": "SIERRA MORENO, JUAN RICARDO C.D. LAURO \"A\" 2 - 3 18-12-2026 17:00 CD UD DOS HERMANAS SAN ANDRES \"A\" Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIERRA MORENO, JUAN RICARDO"
-    },
-    {
-      "local": "C.D. LAURO \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:15",
-      "visitante": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
-      "estado": "Programado",
-      "campo": "C.D. TIRO PICHON 19-12-2026 10:15 C.D. RINCON Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial C.D. TIRO ",
-      "arbitro": ""
-    },
-    {
-      "local": "C.D. TIRO PICHON",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:00",
-      "visitante": "C.D. RINCON",
-      "estado": "Programado",
-      "campo": "U.D. LOS PRADOS \"A\" 19-12-2026 11:00 U.D. LA MOSCA Málaga - Los Prados Campo Municipal (F11-F7) Hierba Artificial U.D. L",
-      "arbitro": ""
-    },
-    {
-      "local": "U.D. LOS PRADOS \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 16:00",
-      "visitante": "U.D. LA MOSCA",
-      "estado": "Programado",
-      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF 19-12-2026 16:00 C.D. ATHLETIC PUERTA BLANCA MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba A",
-      "arbitro": ""
-    },
-    {
-      "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 16:00",
-      "visitante": "C.D. ATHLETIC PUERTA BLANCA",
-      "estado": "Programado",
-      "campo": "",
-      "arbitro": ""
-    },
-    {
-      "local": "PORTADA ALTA ATCO.",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "C.D. FUTBOL ROMERAL",
-      "estado": "Programado",
-      "campo": "",
-      "arbitro": ""
-    }
-  ]
+  "ultima_actualizacion": "19/12/2026 18:31",
+  "partidos": [],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

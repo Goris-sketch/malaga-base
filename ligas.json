@@ -14,17 +14,20 @@
   {
     "id": "50416422_50416533",
     "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 1",
-    "partidos_count": 7
+    "partidos_count": 7,
+    "clasif_count": 0
   },
   {
     "id": "50416422_50416588",
     "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 2",
-    "partidos_count": 6
+    "partidos_count": 0,
+    "clasif_count": 0
   },
   {
     "id": "50416422_50416641",
     "nombre": "2ª Andaluza Bebe (Málaga) - Grupo 3",
-    "partidos_count": 2
+    "partidos_count": 0,
+    "clasif_count": 0
   },
   {
     "id": "48465942_48465943",
@@ -84,7 +87,8 @@
   {
     "id": "48465929_48465930",
     "nombre": "2ª Andaluza Juvenil Divina Seguros (Málaga) - Grupo Único",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48466058_48466059",
@@ -158,12 +162,14 @@
   {
     "id": "48465931_48465932",
     "nombre": "3ª Andaluza Juvenil (Málaga) - Grupo 1",
-    "partidos_count": 8
+    "partidos_count": 8,
+    "clasif_count": 0
   },
   {
     "id": "48465931_48465933",
     "nombre": "3ª Andaluza Juvenil (Málaga) - Grupo 2",
-    "partidos_count": 8
+    "partidos_count": 0,
+    "clasif_count": 0
   },
   {
     "id": "48466023_48466024",
@@ -429,13 +435,13 @@
   {
     "id": "51300754_51300927",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 1",
-    "partidos_count": 0,
+    "partidos_count": 4,
     "clasif_count": 0
   },
   {
     "id": "51300754_51300934",
     "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 2",
-    "partidos_count": 0,
+    "partidos_count": 4,
     "clasif_count": 0
   },
   {
@@ -474,12 +480,14 @@
   {
     "id": "50866733_50870820",
     "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 1",
-    "partidos_count": 2
+    "partidos_count": 2,
+    "clasif_count": 0
   },
   {
     "id": "50866733_50870919",
     "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 2",
-    "partidos_count": 4
+    "partidos_count": 4,
+    "clasif_count": 0
   },
   {
     "id": "50867023_50871517",
@@ -489,6 +497,7 @@
   {
     "id": "50866973_50871254",
     "nombre": "Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo único",
-    "partidos_count": 1
+    "partidos_count": 1,
+    "clasif_count": 0
   }
 ]

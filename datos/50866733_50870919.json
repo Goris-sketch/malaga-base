@@ -1,6 +1,6 @@
 {
   "nombre": "Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga) - Grupo 2",
-  "ultima_actualizacion": "18/12/2026 17:48",
+  "ultima_actualizacion": "19/12/2026 18:31",
   "partidos": [
     {
       "local": "PEÑA COMPADRES ESTRELLITAS - PREBENJAMÍN FOMENTO COMPLETO - LIGA LOCA \"A\"",
@@ -38,5 +38,7 @@
       "campo": "",
       "arbitro": ""
     }
-  ]
+  ],
+  "partidos_anterior": [],
+  "clasificacion": []
 }

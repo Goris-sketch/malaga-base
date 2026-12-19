@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 5",
-  "ultima_actualizacion": "19/12/2026 14:16",
+  "ultima_actualizacion": "19/12/2026 18:31",
   "partidos": [
     {
       "local": "PEÑA COMPADRES",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D. ATHLETIC CLUB FUENGIROLA",
       "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" - 4 19-12-2026 10:00 NUEVA ANDALUCIA C.E.S. \"A\" Benalmádena - El Tomillar Campo Municipa",
-      "arbitro": "PRIETO ADAMUZ , AITOR C.D. ATLETICO BENAMIEL C.F. \"B\" - 4 19-12-2026 10:00 NUEVA ANDALUCIA C.E.S. \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: PRIETO ADAMUZ , AITOR"
+      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" - 19-12-2026 10:00 NUEVA ANDALUCIA C.E.S. \"A\" Benalmádena - El Tomillar Campo Municipal ",
+      "arbitro": "PRIETO ADAMUZ , AITOR C.D. ATLETICO BENAMIEL C.F. \"B\" - 19-12-2026 10:00 NUEVA ANDALUCIA C.E.S. \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: PRIETO ADAMUZ , AITOR"
     },
     {
       "local": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "NUEVA ANDALUCIA C.E.S. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" 2 - 5 19-12-2026 10:00 C.D. VAZQUEZ CULTURAL Torremolinos - Ciudad de Torremolino",
-      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" 2 - 5 19-12-2026 10:00 C.D. VAZQUEZ CULTURAL Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
+      "campo": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" - 6 19-12-2026 10:00 C.D. VAZQUEZ CULTURAL Torremolinos - Ciudad de Torremolinos ",
+      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" - 6 19-12-2026 10:00 C.D. VAZQUEZ CULTURAL Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
     },
     {
       "local": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 17:15",
       "visitante": "C.D. VAZQUEZ CULTURAL",
       "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" 19-12-2026 17:15 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Las Lagunas Ciudad Depor",
-      "arbitro": "CRUZ ESPINOSA, GUILLERMO CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" 19-12-2026 17:15 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: CRUZ ESPINOSA, GUILLERMO"
+      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" 2 - 0 19-12-2026 17:15 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Las Lagunas Ciudad",
+      "arbitro": "CRUZ ESPINOSA, GUILLERMO CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" 2 - 0 19-12-2026 17:15 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: CRUZ ESPINOSA, GUILLERMO"
     },
     {
       "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",

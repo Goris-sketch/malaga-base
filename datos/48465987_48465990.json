@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 3",
-  "ultima_actualizacion": "19/12/2026 13:54",
+  "ultima_actualizacion": "19/12/2026 18:09",
   "partidos": [
     {
       "local": "C.D. TIRO PICHON \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "ANTEQUERA C.F. S.A.D. \"A\"",
       "estado": "Programado",
-      "campo": "JUVAL ATLETICO \"C\" - 2 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artifi",
-      "arbitro": "CHAVET LUQUE, AROA JUVAL ATLETICO \"C\" - 2 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
+      "campo": "JUVAL ATLETICO \"C\" 2 - 3 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Arti",
+      "arbitro": "CHAVET LUQUE, AROA JUVAL ATLETICO \"C\" 2 - 3 18-12-2026 18:00 ROMA LUZ C.F. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
     },
     {
       "local": "JUVAL ATLETICO \"C\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "ROMA LUZ C.F. \"B\"",
       "estado": "Programado",
-      "campo": "C. D. TEATINOS C. F. 3 - 1 19-12-2026 10:00 C.D. CASABERMEJA MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial",
-      "arbitro": "FERNANDEZ ENNACIRI, ADAM C. D. TEATINOS C. F. 3 - 1 19-12-2026 10:00 C.D. CASABERMEJA MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: FERNANDEZ ENNACIRI, ADAM"
+      "campo": "C. D. TEATINOS C. F. 9 - 5 19-12-2026 10:00 C.D. CASABERMEJA MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial",
+      "arbitro": "FERNANDEZ ENNACIRI, ADAM C. D. TEATINOS C. F. 9 - 5 19-12-2026 10:00 C.D. CASABERMEJA MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: FERNANDEZ ENNACIRI, ADAM"
     },
     {
       "local": "C. D. TEATINOS C. F.",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 11:45",
       "visitante": "C.D. CASABERMEJA",
       "estado": "Programado",
-      "campo": "ARCHIDONA ATCO. 19-12-2026 11:45 C.D. SAN ESTANISLAO Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "MOLINA VEGAS, FRANCISCO ARCHIDONA ATCO. 19-12-2026 11:45 C.D. SAN ESTANISLAO Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: MOLINA VEGAS, FRANCISCO"
+      "campo": "ARCHIDONA ATCO. 42 - 1 19-12-2026 11:45 C.D. SAN ESTANISLAO Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Arti",
+      "arbitro": "MOLINA VEGAS, FRANCISCO ARCHIDONA ATCO. 42 - 1 19-12-2026 11:45 C.D. SAN ESTANISLAO Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: MOLINA VEGAS, FRANCISCO"
     },
     {
       "local": "ARCHIDONA ATCO.",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 12:00",
       "visitante": "C.D. SAN ESTANISLAO",
       "estado": "Programado",
-      "campo": "SAN JULIAN ATLETICO \"A\" 19-12-2026 12:00 C.F. UNION DEPORTIVA ALAMEDA Málaga - San Julián Campo Municipal (F11-F7) Hierb",
-      "arbitro": "EL MOHAMMADI HAFAF , ISAAC SAN JULIAN ATLETICO \"A\" 19-12-2026 12:00 C.F. UNION DEPORTIVA ALAMEDA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: EL MOHAMMADI HAFAF , ISAAC"
+      "campo": "SAN JULIAN ATLETICO \"A\" 0 - 9 19-12-2026 12:00 C.F. UNION DEPORTIVA ALAMEDA Málaga - San Julián Campo Municipal (F11-F7)",
+      "arbitro": "EL MOHAMMADI HAFAF , ISAAC SAN JULIAN ATLETICO \"A\" 0 - 9 19-12-2026 12:00 C.F. UNION DEPORTIVA ALAMEDA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: EL MOHAMMADI HAFAF , ISAAC"
     },
     {
       "local": "SAN JULIAN ATLETICO \"A\"",
@@ -44,13 +44,13 @@
       "fecha_hora": "19-12-2026 17:00",
       "visitante": "C.F. UNION DEPORTIVA ALAMEDA",
       "estado": "Programado",
-      "campo": "C.D. ALGAIDAS 19-12-2026 17:00 C. D. UNIÓN DEPORTIVA ROSARIO \"A\" Villanueva Algaidas - Algaidas Campo Municipal (F11-F7)",
-      "arbitro": "LEIVA ALVAREZ, JONATAN C.D. ALGAIDAS 19-12-2026 17:00 C. D. UNIÓN DEPORTIVA ROSARIO \"A\" Villanueva Algaidas - Algaidas Campo Municipal (F11-F7) Hierba Artificial Árbitro: LEIVA ALVAREZ, JONATAN"
+      "campo": "C.D. ALGAIDAS 7 - 4 19-12-2026 17:00 C. D. UNIÓN DEPORTIVA ROSARIO \"A\" Villanueva Algaidas - Algaidas Campo Municipal (F",
+      "arbitro": "LEIVA ALVAREZ, JONATAN C.D. ALGAIDAS 7 - 4 19-12-2026 17:00 C. D. UNIÓN DEPORTIVA ROSARIO \"A\" Villanueva Algaidas - Algaidas Campo Municipal (F11-F7) Hierba Artificial Árbitro: LEIVA ALVAREZ, JONATAN"
     },
     {
       "local": "C.D. ALGAIDAS",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:00",
+      "fecha_hora": "7 - 4 19-12-2026 17:00",
       "visitante": "C. D. UNIÓN DEPORTIVA ROSARIO \"A\"",
       "estado": "Programado",
       "campo": "",

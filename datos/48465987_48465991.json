@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 4",
-  "ultima_actualizacion": "19/12/2026 13:54",
+  "ultima_actualizacion": "19/12/2026 18:09",
   "partidos": [
     {
       "local": "C.D. U.D. DOS HERMANAS SAN ANDRES \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:30",
       "visitante": "C.D. CARLINDA \"B\"",
       "estado": "Programado",
-      "campo": "LA CALA C.D. \"B\" 3 - 10 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) ",
-      "arbitro": "GARCIA GIL, PABLO BRUNO LA CALA C.D. \"B\" 3 - 10 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
+      "campo": "LA CALA C.D. \"B\" 3 - 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hie",
+      "arbitro": "GARCIA GIL, PABLO BRUNO LA CALA C.D. \"B\" 3 - 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
     },
     {
       "local": "LA CALA C.D. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "ROMA LUZ C.F. \"D\"",
       "estado": "Programado",
-      "campo": "C.D. RINCON \"B\" - 3 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal ",
-      "arbitro": "GARCIA GIL, PABLO BRUNO C.D. RINCON \"B\" - 3 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
+      "campo": "C.D. RINCON \"B\" 18 - 0 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municip",
+      "arbitro": "GARCIA GIL, PABLO BRUNO C.D. RINCON \"B\" 18 - 0 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
     },
     {
       "local": "C.D. RINCON \"B\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 16:00",
       "visitante": "C.D. FUTBOL ROMERAL \"E\"",
       "estado": "Programado",
-      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" 19-12-2026 16:00 JUVAL ATLETICO \"B\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Ar",
-      "arbitro": "PARDO COTO, DANIEL SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" 19-12-2026 16:00 JUVAL ATLETICO \"B\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: PARDO COTO, DANIEL"
+      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" 2 - 6 19-12-2026 16:00 JUVAL ATLETICO \"B\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hie",
+      "arbitro": "PARDO COTO, DANIEL SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" 2 - 6 19-12-2026 16:00 JUVAL ATLETICO \"B\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: PARDO COTO, DANIEL"
     },
     {
       "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\"",
@@ -35,13 +35,13 @@
       "fecha_hora": "19-12-2026 16:20",
       "visitante": "JUVAL ATLETICO \"B\"",
       "estado": "Programado",
-      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"B\" 19-12-2026 16:20 BEZMILIANA C.ATL \"B\" Vélez Málaga - Juan Manuel Azuaga Campo Municipa",
-      "arbitro": "AYOUCHI ROBIO, MOHAMED FUTBOL BASE TORREÑO C.D. A.D. \"B\" 19-12-2026 16:20 BEZMILIANA C.ATL \"B\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: AYOUCHI ROBIO, MOHAMED"
+      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"B\" - 5 19-12-2026 16:20 BEZMILIANA C.ATL \"B\" Vélez Málaga - Juan Manuel Azuaga Campo Muni",
+      "arbitro": "AYOUCHI ROBIO, MOHAMED FUTBOL BASE TORREÑO C.D. A.D. \"B\" - 5 19-12-2026 16:20 BEZMILIANA C.ATL \"B\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: AYOUCHI ROBIO, MOHAMED"
     },
     {
       "local": "FUTBOL BASE TORREÑO C.D. A.D. \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 16:20",
+      "fecha_hora": "- 5 19-12-2026 16:20",
       "visitante": "BEZMILIANA C.ATL \"B\"",
       "estado": "Programado",
       "campo": "",
