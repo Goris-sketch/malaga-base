@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 2",
-  "ultima_actualizacion": "18/12/2026 22:02",
+  "ultima_actualizacion": "19/12/2026 01:25",
   "partidos": [
     {
       "local": "C.D. EL PALO FÚTBOL CLUB",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:45",
       "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
       "estado": "Programado",
-      "campo": "GUADALMAR C.D. \"A\" 4 - 3 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hi",
-      "arbitro": "DUARTE LOPEZ, PABLO GUADALMAR C.D. \"A\" 4 - 3 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hierba Artificial Árbitro: DUARTE LOPEZ, PABLO"
+      "campo": "GUADALMAR C.D. \"A\" 4 - 0 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hi",
+      "arbitro": "DUARTE LOPEZ, PABLO GUADALMAR C.D. \"A\" 4 - 0 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hierba Artificial Árbitro: DUARTE LOPEZ, PABLO"
     },
     {
       "local": "GUADALMAR C.D. \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. LA UNIDAD NUEVA MALAGA \"A\"",
       "estado": "Programado",
-      "campo": "U.D. SANTA ROSALIA MAQUEDA \"A\" 11 - 4 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo",
-      "arbitro": "COMINO MENDEZ, JULIO U.D. SANTA ROSALIA MAQUEDA \"A\" 11 - 4 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo Municipal (F7) Hierba Artificial Árbitro: COMINO MENDEZ, JULIO"
+      "campo": "U.D. SANTA ROSALIA MAQUEDA \"A\" - 1 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo Mu",
+      "arbitro": "COMINO MENDEZ, JULIO U.D. SANTA ROSALIA MAQUEDA \"A\" - 1 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo Municipal (F7) Hierba Artificial Árbitro: COMINO MENDEZ, JULIO"
     },
     {
       "local": "U.D. SANTA ROSALIA MAQUEDA \"A\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 19:30",
       "visitante": "C.D. E.F. JOSE SANTACRUZ \"B\"",
       "estado": "Programado",
-      "campo": "ATLETICO JUVAL 3 - 1 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7)",
-      "arbitro": "CHAVET LUQUE, AROA ATLETICO JUVAL 3 - 1 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
+      "campo": "ATLETICO JUVAL 3 - 2 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7)",
+      "arbitro": "CHAVET LUQUE, AROA ATLETICO JUVAL 3 - 2 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
     },
     {
       "local": "ATLETICO JUVAL",
