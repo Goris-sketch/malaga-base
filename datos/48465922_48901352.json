@@ -1,6 +1,6 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 2",
-  "ultima_actualizacion": "20/12/2026 17:03",
+  "ultima_actualizacion": "20/12/2026 21:18",
   "partidos": [
     {
       "local": "C.D. ALORA \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 17:30",
       "visitante": "C.D. SIERRA DE YEGUAS",
       "estado": "Programado",
-      "campo": "C.F. EL BURGO 3 - 6 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "GALVAN MACIAS, CHRISTIAN C.F. EL BURGO 3 - 6 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN"
+      "campo": "C.F. EL BURGO 5 - 4 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "GALVAN MACIAS, CHRISTIAN C.F. EL BURGO 5 - 4 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN"
     },
     {
       "local": "C.F. EL BURGO",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 17:45",
       "visitante": "ALHAURIN DE LA TORRE C.F.",
       "estado": "Programado",
-      "campo": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 2 - 0 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo ",
-      "arbitro": "GARCIA LOPEZ, JOSE LUIS C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 2 - 0 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol (F11) Hierba Artificial Árbitro: GARCIA LOPEZ, JOSE LUIS"
+      "campo": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 2 - 26 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo",
+      "arbitro": "GARCIA LOPEZ, JOSE LUIS C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES 2 - 26 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol (F11) Hierba Artificial Árbitro: GARCIA LOPEZ, JOSE LUIS"
     },
     {
       "local": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 19:00",
       "visitante": "C.D. CAMPILLOS",
       "estado": "Programado",
-      "campo": "C.D. FÚTBOL CLUB MARBELLI 2 - 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierb",
-      "arbitro": "LEIVA ANGELES, LUIS MIGUEL C.D. FÚTBOL CLUB MARBELLI 2 - 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
+      "campo": "C.D. FÚTBOL CLUB MARBELLI 2 - 0 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hie",
+      "arbitro": "LEIVA ANGELES, LUIS MIGUEL C.D. FÚTBOL CLUB MARBELLI 2 - 0 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
     },
     {
       "local": "C.D. FÚTBOL CLUB MARBELLI",
@@ -35,8 +35,8 @@
       "fecha_hora": "20-12-2026 16:30",
       "visitante": "CANDOR C.F.",
       "estado": "Programado",
-      "campo": "ALMOGIA ATLETIC 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F7) Hie",
-      "arbitro": "HERRERA MERCHAN, CRISTOBAL ALMOGIA ATLETIC 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F7) Hierba Artificial Árbitro: HERRERA MERCHAN, CRISTOBAL"
+      "campo": "ALMOGIA ATLETIC 5 - 4 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F",
+      "arbitro": "HERRERA MERCHAN, CRISTOBAL ALMOGIA ATLETIC 5 - 4 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F7) Hierba Artificial Árbitro: HERRERA MERCHAN, CRISTOBAL"
     },
     {
       "local": "ALMOGIA ATLETIC",
@@ -53,8 +53,8 @@
       "fecha_hora": "20-12-2026 18:00",
       "visitante": "ARDALES ATLETICO C.D.",
       "estado": "Programado",
-      "campo": "PEÑA COMPADRES 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) H",
-      "arbitro": "DRAIF MAZGALDI, MOHAMED PEÑA COMPADRES 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: DRAIF MAZGALDI, MOHAMED"
+      "campo": "PEÑA COMPADRES 3 - 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F",
+      "arbitro": "DRAIF MAZGALDI, MOHAMED PEÑA COMPADRES 3 - 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: DRAIF MAZGALDI, MOHAMED"
     },
     {
       "local": "PEÑA COMPADRES",
