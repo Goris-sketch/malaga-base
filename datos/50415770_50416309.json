@@ -1,6 +1,6 @@
 {
   "nombre": "5ª Andaluza Prebenjamín (Málaga) - Grupo único",
-  "ultima_actualizacion": "20/12/2026 21:34",
+  "ultima_actualizacion": "21/12/2026 01:19",
   "partidos": [
     {
       "local": "C.D. CORTIJILLO BAZAN",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 19:15",
       "visitante": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
       "estado": "Programado",
-      "campo": "C.D. PIZARRA ATLÉTICO C.F. 2 - 8 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hie",
-      "arbitro": "PALOMO JIMENEZ, JUAN DAVID C.D. PIZARRA ATLÉTICO C.F. 2 - 8 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALOMO JIMENEZ, JUAN DAVID"
+      "campo": "C.D. PIZARRA ATLÉTICO C.F. 01 - 3 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hi",
+      "arbitro": "PALOMO JIMENEZ, JUAN DAVID C.D. PIZARRA ATLÉTICO C.F. 01 - 3 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALOMO JIMENEZ, JUAN DAVID"
     },
     {
       "local": "C.D. PIZARRA ATLÉTICO C.F.",
@@ -17,13 +17,13 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "PORTADA ALTA ATCO.",
       "estado": "Programado",
-      "campo": "C.D. ATLÉTICO ALHAURÍN - 5 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F",
-      "arbitro": "GARCIA VARA, CRISTINA C.D. ATLÉTICO ALHAURÍN - 5 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA VARA, CRISTINA"
+      "campo": "C.D. ATLÉTICO ALHAURÍN 01 - 2 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F1",
+      "arbitro": "GARCIA VARA, CRISTINA C.D. ATLÉTICO ALHAURÍN 01 - 2 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA VARA, CRISTINA"
     },
     {
       "local": "C.D. ATLÉTICO ALHAURÍN",
       "resultado": "VS",
-      "fecha_hora": "- 5 19-12-2026 10:00",
+      "fecha_hora": "01 - 2 19-12-2026 10:00",
       "visitante": "C.D. ATHLETIC DE COIN",
       "estado": "Programado",
       "campo": "",
@@ -35,8 +35,8 @@
       "fecha_hora": "20-12-2026 11:30",
       "visitante": "Descansa",
       "estado": "Programado",
-      "campo": "C.D. ALBION FC ELITE AC - 5 20-12-2026 11:30 C.D. FUTBOL ROMERAL MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial",
-      "arbitro": "ECH-CHAREF , MAHMOUD C.D. ALBION FC ELITE AC - 5 20-12-2026 11:30 C.D. FUTBOL ROMERAL MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial Árbitro: ECH-CHAREF , MAHMOUD"
+      "campo": "C.D. ALBION FC ELITE AC 10 - 3 20-12-2026 11:30 C.D. FUTBOL ROMERAL MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial",
+      "arbitro": "ECH-CHAREF , MAHMOUD C.D. ALBION FC ELITE AC 10 - 3 20-12-2026 11:30 C.D. FUTBOL ROMERAL MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial Árbitro: ECH-CHAREF , MAHMOUD"
     },
     {
       "local": "C.D. ALBION FC ELITE AC",
@@ -44,8 +44,8 @@
       "fecha_hora": "20-12-2026 12:30",
       "visitante": "C.D. FUTBOL ROMERAL",
       "estado": "Programado",
-      "campo": "PUERTO DE LA TORRE LOS MORALES 2 - 3 20-12-2026 12:30 ARRIATE C.D. A.D. Málaga - Ángel Martos Luque Campo Municipal (F11",
-      "arbitro": "ROMERA MARTINEZ, JUAN BORJA PUERTO DE LA TORRE LOS MORALES 2 - 3 20-12-2026 12:30 ARRIATE C.D. A.D. Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: ROMERA MARTINEZ, JUAN BORJA"
+      "campo": "PUERTO DE LA TORRE LOS MORALES 6 - 6 20-12-2026 12:30 ARRIATE C.D. A.D. Málaga - Ángel Martos Luque Campo Municipal (F11",
+      "arbitro": "ROMERA MARTINEZ, JUAN BORJA PUERTO DE LA TORRE LOS MORALES 6 - 6 20-12-2026 12:30 ARRIATE C.D. A.D. Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: ROMERA MARTINEZ, JUAN BORJA"
     },
     {
       "local": "PUERTO DE LA TORRE LOS MORALES",
@@ -53,13 +53,13 @@
       "fecha_hora": "20-12-2026 13:00",
       "visitante": "ARRIATE C.D. A.D.",
       "estado": "Programado",
-      "campo": "C.D. ALHAURINO 8 - 7 20-12-2026 13:00 LAURO C.D. Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba",
-      "arbitro": "ROSALES CORTES, CRISTIAN JESUS C.D. ALHAURINO 8 - 7 20-12-2026 13:00 LAURO C.D. Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba Artificial Árbitro: ROSALES CORTES, CRISTIAN JESUS"
+      "campo": "C.D. ALHAURINO 7 - 3 20-12-2026 13:00 LAURO C.D. Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba",
+      "arbitro": "ROSALES CORTES, CRISTIAN JESUS C.D. ALHAURINO 7 - 3 20-12-2026 13:00 LAURO C.D. Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba Artificial Árbitro: ROSALES CORTES, CRISTIAN JESUS"
     },
     {
       "local": "C.D. ALHAURINO",
       "resultado": "VS",
-      "fecha_hora": "8 - 7 20-12-2026 13:00",
+      "fecha_hora": "7 - 3 20-12-2026 13:00",
       "visitante": "LAURO C.D.",
       "estado": "Programado",
       "campo": "",

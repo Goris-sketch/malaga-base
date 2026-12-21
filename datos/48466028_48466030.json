@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 2",
-  "ultima_actualizacion": "20/12/2026 21:33",
+  "ultima_actualizacion": "21/12/2026 01:19",
   "partidos": [
     {
       "local": "C.D. EL PALO FÚTBOL CLUB",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:45",
       "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
       "estado": "Programado",
-      "campo": "GUADALMAR C.D. \"A\" - 0 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hier",
-      "arbitro": "DUARTE LOPEZ, PABLO GUADALMAR C.D. \"A\" - 0 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hierba Artificial Árbitro: DUARTE LOPEZ, PABLO"
+      "campo": "GUADALMAR C.D. \"A\" 3 - 0 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hi",
+      "arbitro": "DUARTE LOPEZ, PABLO GUADALMAR C.D. \"A\" 3 - 0 18-12-2026 17:45 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Guadalmar Campo Municipal (F11-F7) Hierba Artificial Árbitro: DUARTE LOPEZ, PABLO"
     },
     {
       "local": "GUADALMAR C.D. \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. LA UNIDAD NUEVA MALAGA \"A\"",
       "estado": "Programado",
-      "campo": "U.D. SANTA ROSALIA MAQUEDA \"A\" 7 - 2 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo ",
-      "arbitro": "COMINO MENDEZ, JULIO U.D. SANTA ROSALIA MAQUEDA \"A\" 7 - 2 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo Municipal (F7) Hierba Artificial Árbitro: COMINO MENDEZ, JULIO"
+      "campo": "U.D. SANTA ROSALIA MAQUEDA \"A\" 4 - 1 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo ",
+      "arbitro": "COMINO MENDEZ, JULIO U.D. SANTA ROSALIA MAQUEDA \"A\" 4 - 1 18-12-2026 18:00 C.D. E.F. JOSE SANTACRUZ \"B\" Málaga - Santa Rosalía Maqueda Campo Municipal (F7) Hierba Artificial Árbitro: COMINO MENDEZ, JULIO"
     },
     {
       "local": "U.D. SANTA ROSALIA MAQUEDA \"A\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 19:30",
       "visitante": "C.D. E.F. JOSE SANTACRUZ \"B\"",
       "estado": "Programado",
-      "campo": "ATLETICO JUVAL 3 - 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) H",
-      "arbitro": "CHAVET LUQUE, AROA ATLETICO JUVAL 3 - 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
+      "campo": "ATLETICO JUVAL - 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hie",
+      "arbitro": "CHAVET LUQUE, AROA ATLETICO JUVAL - 18-12-2026 19:30 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: CHAVET LUQUE, AROA"
     },
     {
       "local": "ATLETICO JUVAL",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 11:45",
       "visitante": "PORTADA ALTA ATCO.",
       "estado": "Programado",
-      "campo": "U.D. MORTADELO \"C\" 0 - 19-12-2026 11:45 C.D. FARO DE TORROX 1994 \"B\" Málaga - Guillermo Rodríguez Barciela Campo Municip",
-      "arbitro": "CARMONA FUENTES, JUAN PABLO U.D. MORTADELO \"C\" 0 - 19-12-2026 11:45 C.D. FARO DE TORROX 1994 \"B\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARMONA FUENTES, JUAN PABLO"
+      "campo": "U.D. MORTADELO \"C\" 1 - 3 19-12-2026 11:45 C.D. FARO DE TORROX 1994 \"B\" Málaga - Guillermo Rodríguez Barciela Campo Munic",
+      "arbitro": "CARMONA FUENTES, JUAN PABLO U.D. MORTADELO \"C\" 1 - 3 19-12-2026 11:45 C.D. FARO DE TORROX 1994 \"B\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARMONA FUENTES, JUAN PABLO"
     },
     {
       "local": "U.D. MORTADELO \"C\"",
@@ -53,13 +53,13 @@
       "fecha_hora": "20-12-2026 11:00",
       "visitante": "C.D. FARO DE TORROX 1994 \"B\"",
       "estado": "Programado",
-      "campo": "C.D. CONEJITO DE MALAGA \"A\" 3 - 20-12-2026 11:00 C.D. ATHLETIC PUERTA BLANCA Málaga - Guadaljaire Campo Municipal (F7) H",
-      "arbitro": "SAGREDO CASTELLANO , LUCAS C.D. CONEJITO DE MALAGA \"A\" 3 - 20-12-2026 11:00 C.D. ATHLETIC PUERTA BLANCA Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: SAGREDO CASTELLANO , LUCAS"
+      "campo": "C.D. CONEJITO DE MALAGA \"A\" 0 - 20-12-2026 11:00 C.D. ATHLETIC PUERTA BLANCA Málaga - Guadaljaire Campo Municipal (F7) H",
+      "arbitro": "SAGREDO CASTELLANO , LUCAS C.D. CONEJITO DE MALAGA \"A\" 0 - 20-12-2026 11:00 C.D. ATHLETIC PUERTA BLANCA Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: SAGREDO CASTELLANO , LUCAS"
     },
     {
       "local": "C.D. CONEJITO DE MALAGA \"A\"",
       "resultado": "VS",
-      "fecha_hora": "3 - 20-12-2026 11:00",
+      "fecha_hora": "0 - 20-12-2026 11:00",
       "visitante": "C.D. ATHLETIC PUERTA BLANCA",
       "estado": "Programado",
       "campo": "",

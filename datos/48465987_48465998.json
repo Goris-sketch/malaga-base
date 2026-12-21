@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 11",
-  "ultima_actualizacion": "20/12/2026 21:12",
+  "ultima_actualizacion": "21/12/2026 00:58",
   "partidos": [
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"C\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D.F. ESTEPONENSE \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" 4 - 06 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Mu",
-      "arbitro": "AZZOUZ EL MERZGUIOUI, FARES C.D. ATLETICO BENAMIEL C.F. \"B\" 4 - 06 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZZOUZ EL MERZGUIOUI, FARES"
+      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" 3 - 0 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Mun",
+      "arbitro": "AZZOUZ EL MERZGUIOUI, FARES C.D. ATLETICO BENAMIEL C.F. \"B\" 3 - 0 19-12-2026 10:00 C.D. ESTEPONA FUTBOL BASE \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZZOUZ EL MERZGUIOUI, FARES"
     },
     {
       "local": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D. ESTEPONA FUTBOL BASE \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CANCELADA 1 - 1 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hi",
-      "arbitro": "BENAYAD BADER, OMAR C.D. CANCELADA 1 - 1 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hierba Artificial Árbitro: BENAYAD BADER, OMAR"
+      "campo": "C.D. CANCELADA 2 - 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hier",
+      "arbitro": "BENAYAD BADER, OMAR C.D. CANCELADA 2 - 19-12-2026 10:00 C.D. ATLÉTICO DE MARBELLA PARAISO \"A\" Estepona - Cancelada Campo Municipal - F7 Hierba Artificial Árbitro: BENAYAD BADER, OMAR"
     },
     {
       "local": "C.D. CANCELADA",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 11:15",
       "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO \"A\"",
       "estado": "Programado",
-      "campo": "MARBELLA F.C. \"B\" 2 - 2 19-12-2026 11:15 U.D. FUENGIROLA LOS BOLICHES \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7",
-      "arbitro": "GALLEGO SERRANO, ISMAEL MARBELLA F.C. \"B\" 2 - 2 19-12-2026 11:15 U.D. FUENGIROLA LOS BOLICHES \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: GALLEGO SERRANO, ISMAEL"
+      "campo": "MARBELLA F.C. \"B\" 5 - 19-12-2026 11:15 U.D. FUENGIROLA LOS BOLICHES \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7) ",
+      "arbitro": "GALLEGO SERRANO, ISMAEL MARBELLA F.C. \"B\" 5 - 19-12-2026 11:15 U.D. FUENGIROLA LOS BOLICHES \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: GALLEGO SERRANO, ISMAEL"
     },
     {
       "local": "MARBELLA F.C. \"B\"",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 11:20",
       "visitante": "U.D. FUENGIROLA LOS BOLICHES \"A\"",
       "estado": "Programado",
-      "campo": "CANDOR C.F. \"A\" 4 - 1 19-12-2026 11:20 C. D. COLEGIO SAN JOSÉ \"A\" Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7)",
-      "arbitro": "MUÑOZ MORENO, JOSE ANTONIO CANDOR C.F. \"A\" 4 - 1 19-12-2026 11:20 C. D. COLEGIO SAN JOSÉ \"A\" Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Candor Hierba Artificial Árbitro: MUÑOZ MORENO, JOSE ANTONIO"
+      "campo": "CANDOR C.F. \"A\" 7 - 10 19-12-2026 11:20 C. D. COLEGIO SAN JOSÉ \"A\" Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7",
+      "arbitro": "MUÑOZ MORENO, JOSE ANTONIO CANDOR C.F. \"A\" 7 - 10 19-12-2026 11:20 C. D. COLEGIO SAN JOSÉ \"A\" Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Candor Hierba Artificial Árbitro: MUÑOZ MORENO, JOSE ANTONIO"
     },
     {
       "local": "CANDOR C.F. \"A\"",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 11:30",
       "visitante": "C. D. COLEGIO SAN JOSÉ \"A\"",
       "estado": "Programado",
-      "campo": "U.D. SAN PEDRO \"B\" 0 - 19-12-2026 11:30 CD JUVENTUD DE TORREMOLINOS CF \"C\" Marbella - San Pedro Estadio Municipal (F11) ",
-      "arbitro": "BUTT AANTAR, MUHAMMAD ALI U.D. SAN PEDRO \"B\" 0 - 19-12-2026 11:30 CD JUVENTUD DE TORREMOLINOS CF \"C\" Marbella - San Pedro Estadio Municipal (F11) Hierba Artificial Árbitro: BUTT AANTAR, MUHAMMAD ALI"
+      "campo": "U.D. SAN PEDRO \"B\" - 6 19-12-2026 11:30 CD JUVENTUD DE TORREMOLINOS CF \"C\" Marbella - San Pedro Estadio Municipal (F11) ",
+      "arbitro": "BUTT AANTAR, MUHAMMAD ALI U.D. SAN PEDRO \"B\" - 6 19-12-2026 11:30 CD JUVENTUD DE TORREMOLINOS CF \"C\" Marbella - San Pedro Estadio Municipal (F11) Hierba Artificial Árbitro: BUTT AANTAR, MUHAMMAD ALI"
     },
     {
       "local": "U.D. SAN PEDRO \"B\"",
@@ -53,13 +53,13 @@
       "fecha_hora": "19-12-2026 13:30",
       "visitante": "CD JUVENTUD DE TORREMOLINOS CF \"C\"",
       "estado": "Programado",
-      "campo": "C.D. FÚTBOL CLUB MARBELLI \"A\" 4 - 4 19-12-2026 13:30 C.D. ATHLETIC CLUB FUENGIROLA Marbella - Antonio Serrano Lima Compl",
-      "arbitro": "RODRIGUEZ GUERRERO, JOSE C.D. FÚTBOL CLUB MARBELLI \"A\" 4 - 4 19-12-2026 13:30 C.D. ATHLETIC CLUB FUENGIROLA Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, JOSE"
+      "campo": "C.D. FÚTBOL CLUB MARBELLI \"A\" - 8 19-12-2026 13:30 C.D. ATHLETIC CLUB FUENGIROLA Marbella - Antonio Serrano Lima Complej",
+      "arbitro": "RODRIGUEZ GUERRERO, JOSE C.D. FÚTBOL CLUB MARBELLI \"A\" - 8 19-12-2026 13:30 C.D. ATHLETIC CLUB FUENGIROLA Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, JOSE"
     },
     {
       "local": "C.D. FÚTBOL CLUB MARBELLI \"A\"",
       "resultado": "VS",
-      "fecha_hora": "4 - 4 19-12-2026 13:30",
+      "fecha_hora": "- 8 19-12-2026 13:30",
       "visitante": "C.D. ATHLETIC CLUB FUENGIROLA",
       "estado": "Programado",
       "campo": "",
