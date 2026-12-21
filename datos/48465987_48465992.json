@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 5",
-  "ultima_actualizacion": "21/12/2026 00:58",
+  "ultima_actualizacion": "21/12/2026 08:32",
   "partidos": [
     {
       "local": "C.D. RINCON \"C\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:15",
       "visitante": "C.D. CARLINDA \"A\"",
       "estado": "Programado",
-      "campo": "C.D. FUTBOL ROMERAL \"B\" - 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7) Hie",
-      "arbitro": "GONZALEZ FERNANDEZ, ESTHER C.D. FUTBOL ROMERAL \"B\" - 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
+      "campo": "C.D. FUTBOL ROMERAL \"B\" 12 - 1 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7",
+      "arbitro": "GONZALEZ FERNANDEZ, ESTHER C.D. FUTBOL ROMERAL \"B\" 12 - 1 18-12-2026 17:15 C.D. EL PALO FÚTBOL CLUB \"B\" Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
     },
     {
       "local": "C.D. FUTBOL ROMERAL \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:30",
       "visitante": "C.D. EL PALO FÚTBOL CLUB \"B\"",
       "estado": "Programado",
-      "campo": "C.D. BENAGALBON \"B\" 6 - 5 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) H",
-      "arbitro": "BURGOS CARMONA, ESMERALDA C.D. BENAGALBON \"B\" 6 - 5 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BURGOS CARMONA, ESMERALDA"
+      "campo": "C.D. BENAGALBON \"B\" 6 - 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hie",
+      "arbitro": "BURGOS CARMONA, ESMERALDA C.D. BENAGALBON \"B\" 6 - 18-12-2026 18:30 C.D. RONDA \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BURGOS CARMONA, ESMERALDA"
     },
     {
       "local": "C.D. BENAGALBON \"B\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 18:30",
       "visitante": "C.D. RONDA \"A\"",
       "estado": "Programado",
-      "campo": "CONEJITO DE MALAGA C.D. \"A\" - 0 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F7)",
-      "arbitro": "CAMPOS LOPEZ, ANGEL CONEJITO DE MALAGA C.D. \"A\" - 0 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: CAMPOS LOPEZ, ANGEL"
+      "campo": "CONEJITO DE MALAGA C.D. \"A\" 11 - 2 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (",
+      "arbitro": "CAMPOS LOPEZ, ANGEL CONEJITO DE MALAGA C.D. \"A\" 11 - 2 18-12-2026 18:30 ALHAURIN DE LA TORRE C.F. \"A\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: CAMPOS LOPEZ, ANGEL"
     },
     {
       "local": "CONEJITO DE MALAGA C.D. \"A\"",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 12:00",
       "visitante": "ALHAURIN DE LA TORRE C.F. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. E.F. JOSE SANTACRUZ \"B\" 5 - 0 19-12-2026 12:00 C.D. NERJA \"B\" Vélez Málaga - Fernando Hierro Campo Municipal (F7) H",
-      "arbitro": "FERRER LUQUE, ALVARO C.D. E.F. JOSE SANTACRUZ \"B\" 5 - 0 19-12-2026 12:00 C.D. NERJA \"B\" Vélez Málaga - Fernando Hierro Campo Municipal (F7) Hierba Artificial Árbitro: FERRER LUQUE, ALVARO"
+      "campo": "C.D. E.F. JOSE SANTACRUZ \"B\" 6 - 19-12-2026 12:00 C.D. NERJA \"B\" Vélez Málaga - Fernando Hierro Campo Municipal (F7) Hie",
+      "arbitro": "FERRER LUQUE, ALVARO C.D. E.F. JOSE SANTACRUZ \"B\" 6 - 19-12-2026 12:00 C.D. NERJA \"B\" Vélez Málaga - Fernando Hierro Campo Municipal (F7) Hierba Artificial Árbitro: FERRER LUQUE, ALVARO"
     },
     {
       "local": "C.D. E.F. JOSE SANTACRUZ \"B\"",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 13:00",
       "visitante": "C.D. NERJA \"B\"",
       "estado": "Programado",
-      "campo": "U.D. MORTADELO \"A\" 14 - 2 19-12-2026 13:00 EF DE VELEZ FRANCISCO CASTEJON \"C\" Málaga - Guillermo Rodríguez Barciela Camp",
-      "arbitro": "GARCÍA BENÍTEZ, ANTONIO U.D. MORTADELO \"A\" 14 - 2 19-12-2026 13:00 EF DE VELEZ FRANCISCO CASTEJON \"C\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCÍA BENÍTEZ, ANTONIO"
+      "campo": "U.D. MORTADELO \"A\" 2 - 2 19-12-2026 13:00 EF DE VELEZ FRANCISCO CASTEJON \"C\" Málaga - Guillermo Rodríguez Barciela Campo",
+      "arbitro": "GARCÍA BENÍTEZ, ANTONIO U.D. MORTADELO \"A\" 2 - 2 19-12-2026 13:00 EF DE VELEZ FRANCISCO CASTEJON \"C\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCÍA BENÍTEZ, ANTONIO"
     },
     {
       "local": "U.D. MORTADELO \"A\"",
@@ -53,13 +53,13 @@
       "fecha_hora": "19-12-2026 16:20",
       "visitante": "EF DE VELEZ FRANCISCO CASTEJON \"C\"",
       "estado": "Programado",
-      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"C\" 4 - 8 19-12-2026 16:20 MALAKA C.F. A.D. \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Mu",
-      "arbitro": "GOMEZ ANTEZANA, ERVIN JOSE FUTBOL BASE TORREÑO C.D. A.D. \"C\" 4 - 8 19-12-2026 16:20 MALAKA C.F. A.D. \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: GOMEZ ANTEZANA, ERVIN JOSE"
+      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"C\" 04 - 19-12-2026 16:20 MALAKA C.F. A.D. \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Mun",
+      "arbitro": "GOMEZ ANTEZANA, ERVIN JOSE FUTBOL BASE TORREÑO C.D. A.D. \"C\" 04 - 19-12-2026 16:20 MALAKA C.F. A.D. \"A\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: GOMEZ ANTEZANA, ERVIN JOSE"
     },
     {
       "local": "FUTBOL BASE TORREÑO C.D. A.D. \"C\"",
       "resultado": "VS",
-      "fecha_hora": "4 - 8 19-12-2026 16:20",
+      "fecha_hora": "04 - 19-12-2026 16:20",
       "visitante": "MALAKA C.F. A.D. \"A\"",
       "estado": "Programado",
       "campo": "",

@@ -1,6 +1,6 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 3",
-  "ultima_actualizacion": "21/12/2026 01:04",
+  "ultima_actualizacion": "21/12/2026 08:38",
   "partidos": [
     {
       "local": "7 DE OCTUBRE FS",
@@ -8,8 +8,8 @@
       "fecha_hora": "20-12-2026 09:30",
       "visitante": "BARBILLAS F.C.",
       "estado": "Programado",
-      "campo": "CD COOPERACIÓN - 1 20-12-2026 09:30 BROWNIE AND OLIVE FOOTBALL CLUB Málaga - Ciudad Jardín (Pista Exterior) Pista Exteri",
-      "arbitro": "FERNANDEZ ORTIZ, ALBERTO CD COOPERACIÓN - 1 20-12-2026 09:30 BROWNIE AND OLIVE FOOTBALL CLUB Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: FERNANDEZ ORTIZ, ALBERTO"
+      "campo": "CD COOPERACIÓN - 4 20-12-2026 09:30 BROWNIE AND OLIVE FOOTBALL CLUB Málaga - Ciudad Jardín (Pista Exterior) Pista Exteri",
+      "arbitro": "FERNANDEZ ORTIZ, ALBERTO CD COOPERACIÓN - 4 20-12-2026 09:30 BROWNIE AND OLIVE FOOTBALL CLUB Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: FERNANDEZ ORTIZ, ALBERTO"
     },
     {
       "local": "CD COOPERACIÓN",
@@ -17,8 +17,8 @@
       "fecha_hora": "20-12-2026 12:00",
       "visitante": "BROWNIE AND OLIVE FOOTBALL CLUB",
       "estado": "Programado",
-      "campo": "BOKERONES F.C. - 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "ABRINES CARRILLO, ALEJANDRO BOKERONES F.C. - 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
+      "campo": "BOKERONES F.C. 7 - 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "arbitro": "ABRINES CARRILLO, ALEJANDRO BOKERONES F.C. 7 - 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
     },
     {
       "local": "BOKERONES F.C.",
@@ -26,13 +26,13 @@
       "fecha_hora": "20-12-2026 13:00",
       "visitante": "COSTA DEL GOL",
       "estado": "Programado",
-      "campo": "TIRÓN F.C. - 5 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "ABRINES CARRILLO, ALEJANDRO TIRÓN F.C. - 5 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
+      "campo": "TIRÓN F.C. 4 - 3 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "arbitro": "ABRINES CARRILLO, ALEJANDRO TIRÓN F.C. 4 - 3 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
     },
     {
       "local": "TIRÓN F.C.",
       "resultado": "VS",
-      "fecha_hora": "- 5 20-12-2026 13:00",
+      "fecha_hora": "4 - 3 20-12-2026 13:00",
       "visitante": "ATLETICO MEDITERRANEO",
       "estado": "Programado",
       "campo": "",

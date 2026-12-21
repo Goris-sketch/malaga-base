@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 2",
-  "ultima_actualizacion": "21/12/2026 01:19",
+  "ultima_actualizacion": "21/12/2026 08:53",
   "partidos": [
     {
       "local": "U.D. LA MOSCA \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:00",
       "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
       "estado": "Programado",
-      "campo": "C.D. ATHLETIC PUERTA BLANCA 20 - 18-12-2026 17:00 C.D. TIRO PICHON \"A\" Málaga - José Gámez Villalba Campo Municipal (F11",
-      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. ATHLETIC PUERTA BLANCA 20 - 18-12-2026 17:00 C.D. TIRO PICHON \"A\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
+      "campo": "C.D. ATHLETIC PUERTA BLANCA 6 - 1 18-12-2026 17:00 C.D. TIRO PICHON \"A\" Málaga - José Gámez Villalba Campo Municipal (F1",
+      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. ATHLETIC PUERTA BLANCA 6 - 1 18-12-2026 17:00 C.D. TIRO PICHON \"A\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
     },
     {
       "local": "C.D. ATHLETIC PUERTA BLANCA",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:30",
       "visitante": "C.D. TIRO PICHON \"A\"",
       "estado": "Programado",
-      "campo": "CD UD DOS HERMANAS SAN ANDRES \"A\" 0 - 4 18-12-2026 18:30 ANTEQUERA C.F. S.A.D. Málaga - El Duende Campo Municipal (F11-F",
-      "arbitro": "RUIZ BORREGO, JAVIER CD UD DOS HERMANAS SAN ANDRES \"A\" 0 - 4 18-12-2026 18:30 ANTEQUERA C.F. S.A.D. Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ BORREGO, JAVIER"
+      "campo": "CD UD DOS HERMANAS SAN ANDRES \"A\" 0 - 2 18-12-2026 18:30 ANTEQUERA C.F. S.A.D. Málaga - El Duende Campo Municipal (F11-F",
+      "arbitro": "RUIZ BORREGO, JAVIER CD UD DOS HERMANAS SAN ANDRES \"A\" 0 - 2 18-12-2026 18:30 ANTEQUERA C.F. S.A.D. Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ BORREGO, JAVIER"
     },
     {
       "local": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 11:00",
       "visitante": "ANTEQUERA C.F. S.A.D.",
       "estado": "Programado",
-      "campo": "MALAGA CF S.A.D. 110 - 2 19-12-2026 11:00 A.D. MALAKA C.F. \"A\" Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Arti",
-      "arbitro": "BARROSO GONZÁLEZ, GONZALO MALAGA CF S.A.D. 110 - 2 19-12-2026 11:00 A.D. MALAKA C.F. \"A\" Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artificial Árbitro: BARROSO GONZÁLEZ, GONZALO"
+      "campo": "MALAGA CF S.A.D. 14 - 3 19-12-2026 11:00 A.D. MALAKA C.F. \"A\" Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artif",
+      "arbitro": "BARROSO GONZÁLEZ, GONZALO MALAGA CF S.A.D. 14 - 3 19-12-2026 11:00 A.D. MALAKA C.F. \"A\" Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artificial Árbitro: BARROSO GONZÁLEZ, GONZALO"
     },
     {
       "local": "MALAGA CF S.A.D.",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 12:00",
       "visitante": "A.D. MALAKA C.F. \"A\"",
       "estado": "Programado",
-      "campo": "SAN JULIAN ATLETICO \"A\" 2 - 46 19-12-2026 12:00 U.D. MORTADELO \"A\" Málaga - San Julián Campo Municipal (F11-F7) Hierba A",
-      "arbitro": "FERNANDEZ ENNACIRI, ISMAEL SAN JULIAN ATLETICO \"A\" 2 - 46 19-12-2026 12:00 U.D. MORTADELO \"A\" Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: FERNANDEZ ENNACIRI, ISMAEL"
+      "campo": "SAN JULIAN ATLETICO \"A\" - 4 19-12-2026 12:00 U.D. MORTADELO \"A\" Málaga - San Julián Campo Municipal (F11-F7) Hierba Arti",
+      "arbitro": "FERNANDEZ ENNACIRI, ISMAEL SAN JULIAN ATLETICO \"A\" - 4 19-12-2026 12:00 U.D. MORTADELO \"A\" Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: FERNANDEZ ENNACIRI, ISMAEL"
     },
     {
       "local": "SAN JULIAN ATLETICO \"A\"",
@@ -44,8 +44,8 @@
       "fecha_hora": "20-12-2026 11:15",
       "visitante": "U.D. MORTADELO \"A\"",
       "estado": "Programado",
-      "campo": "ALHAURIN DE LA TORRE C.F. \"A\" - 7 20-12-2026 11:15 LAURO C.D. Alhaurín de la Torre - Carranque Campo Municipal (F7) Hier",
-      "arbitro": "COMAN MAYA, MARTIN EZEQUIEL ALHAURIN DE LA TORRE C.F. \"A\" - 7 20-12-2026 11:15 LAURO C.D. Alhaurín de la Torre - Carranque Campo Municipal (F7) Hierba Artificial Árbitro: COMAN MAYA, MARTIN EZEQUIEL"
+      "campo": "ALHAURIN DE LA TORRE C.F. \"A\" 43 - 20-12-2026 11:15 LAURO C.D. Alhaurín de la Torre - Carranque Campo Municipal (F7) Hie",
+      "arbitro": "COMAN MAYA, MARTIN EZEQUIEL ALHAURIN DE LA TORRE C.F. \"A\" 43 - 20-12-2026 11:15 LAURO C.D. Alhaurín de la Torre - Carranque Campo Municipal (F7) Hierba Artificial Árbitro: COMAN MAYA, MARTIN EZEQUIEL"
     },
     {
       "local": "ALHAURIN DE LA TORRE C.F. \"A\"",
@@ -53,13 +53,13 @@
       "fecha_hora": "20-12-2026 11:15",
       "visitante": "LAURO C.D.",
       "estado": "Programado",
-      "campo": "PUERTO DE LA TORRE LOS MORALES 4 - 20-12-2026 11:15 C.D. EL PALO FÚTBOL CLUB Málaga - Ángel Martos Luque Campo Municipal",
-      "arbitro": "ROMERA MARTINEZ, JUAN BORJA PUERTO DE LA TORRE LOS MORALES 4 - 20-12-2026 11:15 C.D. EL PALO FÚTBOL CLUB Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: ROMERA MARTINEZ, JUAN BORJA"
+      "campo": "PUERTO DE LA TORRE LOS MORALES 6 - 9 20-12-2026 11:15 C.D. EL PALO FÚTBOL CLUB Málaga - Ángel Martos Luque Campo Municip",
+      "arbitro": "ROMERA MARTINEZ, JUAN BORJA PUERTO DE LA TORRE LOS MORALES 6 - 9 20-12-2026 11:15 C.D. EL PALO FÚTBOL CLUB Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: ROMERA MARTINEZ, JUAN BORJA"
     },
     {
       "local": "PUERTO DE LA TORRE LOS MORALES",
       "resultado": "VS",
-      "fecha_hora": "4 - 20-12-2026 11:15",
+      "fecha_hora": "6 - 9 20-12-2026 11:15",
       "visitante": "C.D. EL PALO FÚTBOL CLUB",
       "estado": "Programado",
       "campo": "",

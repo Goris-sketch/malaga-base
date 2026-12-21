@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 12",
-  "ultima_actualizacion": "21/12/2026 00:58",
+  "ultima_actualizacion": "21/12/2026 08:32",
   "partidos": [
     {
       "local": "C.D. ATLETICO BENAMIEL C.F. \"C\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "17-12-2026 18:00",
       "visitante": "C.D. MIJAS \"B\"",
       "estado": "Programado",
-      "campo": "UNION MANILVA C.F. C.D. \"B\" 0 - 10 17-12-2026 18:00 NUEVA ANDALUCIA C.E.S. \"B\" Manilva - Las Viñas Campo Municipal (F11-",
-      "arbitro": "LOPEZ GONZALEZ , MANUEL UNION MANILVA C.F. C.D. \"B\" 0 - 10 17-12-2026 18:00 NUEVA ANDALUCIA C.E.S. \"B\" Manilva - Las Viñas Campo Municipal (F11-F7) Hierba Artificial Árbitro: LOPEZ GONZALEZ , MANUEL"
+      "campo": "UNION MANILVA C.F. C.D. \"B\" 4 - 12 17-12-2026 18:00 NUEVA ANDALUCIA C.E.S. \"B\" Manilva - Las Viñas Campo Municipal (F11-",
+      "arbitro": "LOPEZ GONZALEZ , MANUEL UNION MANILVA C.F. C.D. \"B\" 4 - 12 17-12-2026 18:00 NUEVA ANDALUCIA C.E.S. \"B\" Manilva - Las Viñas Campo Municipal (F11-F7) Hierba Artificial Árbitro: LOPEZ GONZALEZ , MANUEL"
     },
     {
       "local": "UNION MANILVA C.F. C.D. \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:30",
       "visitante": "NUEVA ANDALUCIA C.E.S. \"B\"",
       "estado": "Programado",
-      "campo": "C.D. LAS CHAPAS FUTBOL \"A\" 2 - 7 19-12-2026 10:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" Marbella - Santa María de Las Ch",
-      "arbitro": "RUEDA MALDONADO, ALEJANDRO C.D. LAS CHAPAS FUTBOL \"A\" 2 - 7 19-12-2026 10:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: RUEDA MALDONADO, ALEJANDRO"
+      "campo": "C.D. LAS CHAPAS FUTBOL \"A\" 6 - 19-12-2026 10:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" Marbella - Santa María de Las Chap",
+      "arbitro": "RUEDA MALDONADO, ALEJANDRO C.D. LAS CHAPAS FUTBOL \"A\" 6 - 19-12-2026 10:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: RUEDA MALDONADO, ALEJANDRO"
     },
     {
       "local": "C.D. LAS CHAPAS FUTBOL \"A\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 12:15",
       "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO \"B\"",
       "estado": "Programado",
-      "campo": "U.D. OJÉN - 3 19-12-2026 12:15 CP MIJAS LAS LAGUNAS \"A\" Ojén - El Arenal Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "FIGUEROA CALVO, ÁLVARO U.D. OJÉN - 3 19-12-2026 12:15 CP MIJAS LAS LAGUNAS \"A\" Ojén - El Arenal Campo Municipal (F11-F7) Hierba Artificial Árbitro: FIGUEROA CALVO, ÁLVARO"
+      "campo": "U.D. OJÉN 1 - 7 19-12-2026 12:15 CP MIJAS LAS LAGUNAS \"A\" Ojén - El Arenal Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "FIGUEROA CALVO, ÁLVARO U.D. OJÉN 1 - 7 19-12-2026 12:15 CP MIJAS LAS LAGUNAS \"A\" Ojén - El Arenal Campo Municipal (F11-F7) Hierba Artificial Árbitro: FIGUEROA CALVO, ÁLVARO"
     },
     {
       "local": "U.D. OJÉN",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 12:45",
       "visitante": "CP MIJAS LAS LAGUNAS \"A\"",
       "estado": "Programado",
-      "campo": "MARBELLA F.C. \"A\" 3 - 4 19-12-2026 12:45 PEÑA COMPADRES \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artif",
-      "arbitro": "CASTILLO CORTES, JAVIER MARBELLA F.C. \"A\" 3 - 4 19-12-2026 12:45 PEÑA COMPADRES \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: CASTILLO CORTES, JAVIER"
+      "campo": "MARBELLA F.C. \"A\" 5 - 42 19-12-2026 12:45 PEÑA COMPADRES \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Arti",
+      "arbitro": "CASTILLO CORTES, JAVIER MARBELLA F.C. \"A\" 5 - 42 19-12-2026 12:45 PEÑA COMPADRES \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: CASTILLO CORTES, JAVIER"
     },
     {
       "local": "MARBELLA F.C. \"A\"",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 13:00",
       "visitante": "PEÑA COMPADRES \"B\"",
       "estado": "Programado",
-      "campo": "C.D. BENALMADENA ATLETICO \"A\" 0 - 3 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Benalmádena - Arroyo Miel Po",
-      "arbitro": "RUIZ CAMINO, ELADIO C.D. BENALMADENA ATLETICO \"A\" 0 - 3 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ CAMINO, ELADIO"
+      "campo": "C.D. BENALMADENA ATLETICO \"A\" 10 - 2 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Benalmádena - Arroyo Miel P",
+      "arbitro": "RUIZ CAMINO, ELADIO C.D. BENALMADENA ATLETICO \"A\" 10 - 2 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ CAMINO, ELADIO"
     },
     {
       "local": "C.D. BENALMADENA ATLETICO \"A\"",

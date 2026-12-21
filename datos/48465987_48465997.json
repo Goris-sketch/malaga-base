@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 10",
-  "ultima_actualizacion": "21/12/2026 00:58",
+  "ultima_actualizacion": "21/12/2026 08:32",
   "partidos": [
     {
       "local": "C.D. ESTEPONA FÚTBOL SENIOR",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:30",
       "visitante": "C.D. ESTEPONA FUTBOL BASE \"C\"",
       "estado": "Programado",
-      "campo": "UNION DEPORTIVA ESTEPONENSE \"A\" - 16 18-12-2026 17:30 NUEVA ANDALUCIA C.E.S. \"A\" Estepona - San Fernando Campo Municipal",
-      "arbitro": "HLAL, AKRAM UNION DEPORTIVA ESTEPONENSE \"A\" - 16 18-12-2026 17:30 NUEVA ANDALUCIA C.E.S. \"A\" Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artificial Árbitro: HLAL, AKRAM"
+      "campo": "UNION DEPORTIVA ESTEPONENSE \"A\" - 11 18-12-2026 17:30 NUEVA ANDALUCIA C.E.S. \"A\" Estepona - San Fernando Campo Municipal",
+      "arbitro": "HLAL, AKRAM UNION DEPORTIVA ESTEPONENSE \"A\" - 11 18-12-2026 17:30 NUEVA ANDALUCIA C.E.S. \"A\" Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artificial Árbitro: HLAL, AKRAM"
     },
     {
       "local": "UNION DEPORTIVA ESTEPONENSE \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "NUEVA ANDALUCIA C.E.S. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" - 0 19-12-2026 18:00 C.D.F. ESTEPONENSE \"B\" Benalmádena Pueblo Ramón Rico",
-      "arbitro": "RUIZ TIRADO, FRANCISCO JAVIER C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" - 0 19-12-2026 18:00 C.D.F. ESTEPONENSE \"B\" Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ TIRADO, FRANCISCO JAVIER"
+      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 10 - 0 19-12-2026 18:00 C.D.F. ESTEPONENSE \"B\" Benalmádena Pueblo Ramón R",
+      "arbitro": "RUIZ TIRADO, FRANCISCO JAVIER C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 10 - 0 19-12-2026 18:00 C.D.F. ESTEPONENSE \"B\" Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ TIRADO, FRANCISCO JAVIER"
     },
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
@@ -26,13 +26,13 @@
       "fecha_hora": "19-12-2026 18:30",
       "visitante": "C.D.F. ESTEPONENSE \"B\"",
       "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\" 3 - 12 19-12-2026 18:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"C\" Mijas - Las Lagun",
-      "arbitro": "GONZALEZ GRISALEÑA, IRENE CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\" 3 - 12 19-12-2026 18:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"C\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: GONZALEZ GRISALEÑA, IRENE"
+      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\" 6 - 0 19-12-2026 18:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"C\" Mijas - Las Laguna",
+      "arbitro": "GONZALEZ GRISALEÑA, IRENE CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\" 6 - 0 19-12-2026 18:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"C\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: GONZALEZ GRISALEÑA, IRENE"
     },
     {
       "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\"",
       "resultado": "VS",
-      "fecha_hora": "3 - 12 19-12-2026 18:30",
+      "fecha_hora": "6 - 0 19-12-2026 18:30",
       "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO \"C\"",
       "estado": "Programado",
       "campo": "",
@@ -53,8 +53,8 @@
       "fecha_hora": "20-12-2026 10:00",
       "visitante": "U.D. SAN PEDRO \"A\"",
       "estado": "Programado",
-      "campo": "U.D. FUENGIROLA LOS BOLICHES \"B\" 5 - 4 20-12-2026 10:00 C.D. ATLETICO BENAMIEL C.F. \"A\" Fuengirola - Suel Campo Municipa",
-      "arbitro": "CORZO GUERRERO, JUAN U.D. FUENGIROLA LOS BOLICHES \"B\" 5 - 4 20-12-2026 10:00 C.D. ATLETICO BENAMIEL C.F. \"A\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: CORZO GUERRERO, JUAN"
+      "campo": "U.D. FUENGIROLA LOS BOLICHES \"B\" 4 - 4 20-12-2026 10:00 C.D. ATLETICO BENAMIEL C.F. \"A\" Fuengirola - Suel Campo Municipa",
+      "arbitro": "CORZO GUERRERO, JUAN U.D. FUENGIROLA LOS BOLICHES \"B\" 4 - 4 20-12-2026 10:00 C.D. ATLETICO BENAMIEL C.F. \"A\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: CORZO GUERRERO, JUAN"
     },
     {
       "local": "U.D. FUENGIROLA LOS BOLICHES \"B\"",
@@ -62,13 +62,13 @@
       "fecha_hora": "20-12-2026 10:00",
       "visitante": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CALA MIJAS \"A\" 3 - 10 20-12-2026 10:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" Mijas - Francisco Santana Paquirri Ca",
-      "arbitro": "ELHEMYANI GHANNAY, SAAD C.D. CALA MIJAS \"A\" 3 - 10 20-12-2026 10:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: ELHEMYANI GHANNAY, SAAD"
+      "campo": "C.D. CALA MIJAS \"A\" 3 - 5 20-12-2026 10:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" Mijas - Francisco Santana Paquirri Cam",
+      "arbitro": "ELHEMYANI GHANNAY, SAAD C.D. CALA MIJAS \"A\" 3 - 5 20-12-2026 10:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: ELHEMYANI GHANNAY, SAAD"
     },
     {
       "local": "C.D. CALA MIJAS \"A\"",
       "resultado": "VS",
-      "fecha_hora": "3 - 10 20-12-2026 10:00",
+      "fecha_hora": "3 - 5 20-12-2026 10:00",
       "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\"",
       "estado": "Programado",
       "campo": "",

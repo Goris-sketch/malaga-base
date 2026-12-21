@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Alevín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "21/12/2026 00:57",
+  "ultima_actualizacion": "21/12/2026 08:32",
   "partidos": [
     {
       "local": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "GUADALMAR C.D.",
       "estado": "Programado",
-      "campo": "C.D. ATHLETIC PUERTA BLANCA - 3 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba",
-      "arbitro": "CABELLO VAZQUEZ, SERGIO C.D. ATHLETIC PUERTA BLANCA - 3 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: CABELLO VAZQUEZ, SERGIO"
+      "campo": "C.D. ATHLETIC PUERTA BLANCA 8 - 0 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hier",
+      "arbitro": "CABELLO VAZQUEZ, SERGIO C.D. ATHLETIC PUERTA BLANCA 8 - 0 18-12-2026 18:00 C.D. NERJA Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: CABELLO VAZQUEZ, SERGIO"
     },
     {
       "local": "C.D. ATHLETIC PUERTA BLANCA",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:45",
       "visitante": "C.D. NERJA",
       "estado": "Programado",
-      "campo": "C.D. CORTIJILLO BAZAN 8 - 4 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hier",
-      "arbitro": "SAGREDO CASTELLANO , LUCAS C.D. CORTIJILLO BAZAN 8 - 4 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: SAGREDO CASTELLANO , LUCAS"
+      "campo": "C.D. CORTIJILLO BAZAN 5 - 5 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hier",
+      "arbitro": "SAGREDO CASTELLANO , LUCAS C.D. CORTIJILLO BAZAN 5 - 5 18-12-2026 18:45 C.D. FUTBOL ROMERAL Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: SAGREDO CASTELLANO , LUCAS"
     },
     {
       "local": "C.D. CORTIJILLO BAZAN",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 19:00",
       "visitante": "C.D. FUTBOL ROMERAL",
       "estado": "Programado",
-      "campo": "C.D. EL PALO FÚTBOL CLUB - 6 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F",
-      "arbitro": "LOPEZ GALLARDO, ANGEL C.D. EL PALO FÚTBOL CLUB - 6 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artificial Árbitro: LOPEZ GALLARDO, ANGEL"
+      "campo": "C.D. EL PALO FÚTBOL CLUB - 5 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F",
+      "arbitro": "LOPEZ GALLARDO, ANGEL C.D. EL PALO FÚTBOL CLUB - 5 18-12-2026 19:00 C.D. E.F. JOSE SANTACRUZ \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artificial Árbitro: LOPEZ GALLARDO, ANGEL"
     },
     {
       "local": "C.D. EL PALO FÚTBOL CLUB",
@@ -35,8 +35,8 @@
       "fecha_hora": "18-12-2026 19:30",
       "visitante": "C.D. E.F. JOSE SANTACRUZ \"A\"",
       "estado": "Programado",
-      "campo": "C.D. LA UNIDAD NUEVA MALAGA 2 - 2 18-12-2026 19:30 C.D. ATLÉTICO DE MARBELLA PARAISO ACADEMIA ATLETICO DE MADRID \"B\" Mál",
-      "arbitro": "CARRASCO JIMENA, ALVARO C.D. LA UNIDAD NUEVA MALAGA 2 - 2 18-12-2026 19:30 C.D. ATLÉTICO DE MARBELLA PARAISO ACADEMIA ATLETICO DE MADRID \"B\" Málaga - La Unidad Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARRASCO JIMENA, ALVARO"
+      "campo": "C.D. LA UNIDAD NUEVA MALAGA - 18-12-2026 19:30 C.D. ATLÉTICO DE MARBELLA PARAISO ACADEMIA ATLETICO DE MADRID \"B\" Málaga ",
+      "arbitro": "CARRASCO JIMENA, ALVARO C.D. LA UNIDAD NUEVA MALAGA - 18-12-2026 19:30 C.D. ATLÉTICO DE MARBELLA PARAISO ACADEMIA ATLETICO DE MADRID \"B\" Málaga - La Unidad Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARRASCO JIMENA, ALVARO"
     },
     {
       "local": "C.D. LA UNIDAD NUEVA MALAGA",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO ACADEMIA ATLETICO DE MADRID \"B\"",
       "estado": "Programado",
-      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 5 - 10 19-12-2026 10:00 C.D. TIRO PICHON Málaga - Ciudad Jardín J. Torralba Campo Mun",
-      "arbitro": "DEL PINO LITVINENKO, ALEXEY PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 5 - 10 19-12-2026 10:00 C.D. TIRO PICHON Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: DEL PINO LITVINENKO, ALEXEY"
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" - 7 19-12-2026 10:00 C.D. TIRO PICHON Málaga - Ciudad Jardín J. Torralba Campo Munici",
+      "arbitro": "DEL PINO LITVINENKO, ALEXEY PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" - 7 19-12-2026 10:00 C.D. TIRO PICHON Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: DEL PINO LITVINENKO, ALEXEY"
     },
     {
       "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
@@ -53,8 +53,8 @@
       "fecha_hora": "19-12-2026 11:00",
       "visitante": "C.D. TIRO PICHON",
       "estado": "Programado",
-      "campo": "C.D. RONDA \"A\" 4 - 8 19-12-2026 11:00 ALHAURIN DE LA TORRE C.F. Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
-      "arbitro": "RUÍZ SEGUNDO, VALERIA C.D. RONDA \"A\" 4 - 8 19-12-2026 11:00 ALHAURIN DE LA TORRE C.F. Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: RUÍZ SEGUNDO, VALERIA"
+      "campo": "C.D. RONDA \"A\" - 9 19-12-2026 11:00 ALHAURIN DE LA TORRE C.F. Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
+      "arbitro": "RUÍZ SEGUNDO, VALERIA C.D. RONDA \"A\" - 9 19-12-2026 11:00 ALHAURIN DE LA TORRE C.F. Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: RUÍZ SEGUNDO, VALERIA"
     },
     {
       "local": "C.D. RONDA \"A\"",
@@ -62,13 +62,13 @@
       "fecha_hora": "19-12-2026 16:00",
       "visitante": "ALHAURIN DE LA TORRE C.F.",
       "estado": "Programado",
-      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF - 30 19-12-2026 16:00 U.D. LA MOSCA \"A\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Ar",
-      "arbitro": "MONTERO SAMANIEGO, SERGIO SECCIÓN DEPORTIVA FUNDACIÓN MCF - 30 19-12-2026 16:00 U.D. LA MOSCA \"A\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: MONTERO SAMANIEGO, SERGIO"
+      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF 3 - 19-12-2026 16:00 U.D. LA MOSCA \"A\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Art",
+      "arbitro": "MONTERO SAMANIEGO, SERGIO SECCIÓN DEPORTIVA FUNDACIÓN MCF 3 - 19-12-2026 16:00 U.D. LA MOSCA \"A\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: MONTERO SAMANIEGO, SERGIO"
     },
     {
       "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
       "resultado": "VS",
-      "fecha_hora": "- 30 19-12-2026 16:00",
+      "fecha_hora": "3 - 19-12-2026 16:00",
       "visitante": "U.D. LA MOSCA \"A\"",
       "estado": "Programado",
       "campo": "",
