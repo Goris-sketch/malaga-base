@@ -1,6 +1,6 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 2",
-  "ultima_actualizacion": "22/12/2026 08:49",
+  "ultima_actualizacion": "22/12/2026 17:32",
   "partidos": [
     {
       "local": "ASOCIACION NENA PAINE",
@@ -8,8 +8,8 @@
       "fecha_hora": "20-12-2026 10:30",
       "visitante": "BODEGUITA F.S.",
       "estado": "Programado",
-      "campo": "HUERTA NUEVA F.S. - 20-12-2026 10:30 F.C. CAMARADAS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "ESTRADA GRIJALBA, MIGUEL HUERTA NUEVA F.S. - 20-12-2026 10:30 F.C. CAMARADAS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
+      "campo": "HUERTA NUEVA F.S. 4 - 6 20-12-2026 10:30 F.C. CAMARADAS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "arbitro": "ESTRADA GRIJALBA, MIGUEL HUERTA NUEVA F.S. 4 - 6 20-12-2026 10:30 F.C. CAMARADAS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
     },
     {
       "local": "HUERTA NUEVA F.S.",
@@ -26,13 +26,13 @@
       "fecha_hora": "20-12-2026 12:30",
       "visitante": "JUVENCIA F.S.",
       "estado": "Programado",
-      "campo": "MALAKOS F.S. 3 - 3 20-12-2026 12:30 ATLETICO MOLINILLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cem",
-      "arbitro": "ESTRADA GRIJALBA, MIGUEL MALAKOS F.S. 3 - 3 20-12-2026 12:30 ATLETICO MOLINILLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
+      "campo": "MALAKOS F.S. 2 - 4 20-12-2026 12:30 ATLETICO MOLINILLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cem",
+      "arbitro": "ESTRADA GRIJALBA, MIGUEL MALAKOS F.S. 2 - 4 20-12-2026 12:30 ATLETICO MOLINILLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
     },
     {
       "local": "MALAKOS F.S.",
       "resultado": "VS",
-      "fecha_hora": "3 - 3 20-12-2026 12:30",
+      "fecha_hora": "2 - 4 20-12-2026 12:30",
       "visitante": "ATLETICO MOLINILLO F.S.",
       "estado": "Programado",
       "campo": "",

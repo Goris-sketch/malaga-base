@@ -1,6 +1,6 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 3",
-  "ultima_actualizacion": "22/12/2026 08:49",
+  "ultima_actualizacion": "22/12/2026 17:32",
   "partidos": [
     {
       "local": "7 DE OCTUBRE FS",
@@ -17,8 +17,8 @@
       "fecha_hora": "20-12-2026 12:00",
       "visitante": "BROWNIE AND OLIVE FOOTBALL CLUB",
       "estado": "Programado",
-      "campo": "BOKERONES F.C. 0 - 2 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "ABRINES CARRILLO, ALEJANDRO BOKERONES F.C. 0 - 2 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
+      "campo": "BOKERONES F.C. 8 - 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "arbitro": "ABRINES CARRILLO, ALEJANDRO BOKERONES F.C. 8 - 20-12-2026 12:00 COSTA DEL GOL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
     },
     {
       "local": "BOKERONES F.C.",
@@ -26,13 +26,13 @@
       "fecha_hora": "20-12-2026 13:00",
       "visitante": "COSTA DEL GOL",
       "estado": "Programado",
-      "campo": "TIRÓN F.C. 4 - 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "ABRINES CARRILLO, ALEJANDRO TIRÓN F.C. 4 - 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
+      "campo": "TIRÓN F.C. 3 - 1 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "arbitro": "ABRINES CARRILLO, ALEJANDRO TIRÓN F.C. 3 - 1 20-12-2026 13:00 ATLETICO MEDITERRANEO Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ABRINES CARRILLO, ALEJANDRO"
     },
     {
       "local": "TIRÓN F.C.",
       "resultado": "VS",
-      "fecha_hora": "4 - 20-12-2026 13:00",
+      "fecha_hora": "3 - 1 20-12-2026 13:00",
       "visitante": "ATLETICO MEDITERRANEO",
       "estado": "Programado",
       "campo": "",

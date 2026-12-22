@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 3",
-  "ultima_actualizacion": "22/12/2026 09:05",
+  "ultima_actualizacion": "22/12/2026 17:48",
   "partidos": [
     {
       "local": "SAN ESTANISLAO C.D.",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. CORTIJILLO BAZAN",
       "estado": "Programado",
-      "campo": "C.D. CAMPANILLAS 3 - 6 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artifici",
-      "arbitro": "GONZALEZ ARRABAL, ANDRES C.D. CAMPANILLAS 3 - 6 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ ARRABAL, ANDRES"
+      "campo": "C.D. CAMPANILLAS 6 - 7 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": "GONZALEZ ARRABAL, ANDRES C.D. CAMPANILLAS 6 - 7 18-12-2026 18:00 C.D. CASABERMEJA Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ ARRABAL, ANDRES"
     },
     {
       "local": "C.D. CAMPANILLAS",
@@ -26,8 +26,8 @@
       "fecha_hora": "18-12-2026 19:00",
       "visitante": "C.D. CASABERMEJA",
       "estado": "Programado",
-      "campo": "C.D. RONDA \"A\" 10 - 2 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
-      "arbitro": "ROBLES GUERRERO, JULIA C.D. RONDA \"A\" 10 - 2 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: ROBLES GUERRERO, JULIA"
+      "campo": "C.D. RONDA \"A\" - 0 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
+      "arbitro": "ROBLES GUERRERO, JULIA C.D. RONDA \"A\" - 0 18-12-2026 19:00 SAN JULIAN ATLETICO Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: ROBLES GUERRERO, JULIA"
     },
     {
       "local": "C.D. RONDA \"A\"",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 11:30",
       "visitante": "SAN JULIAN ATLETICO",
       "estado": "Programado",
-      "campo": "C.D. 26 DE FEBRERO \"A\" 2 - 19-12-2026 11:30 ROMA LUZ C.F. \"A\" Málaga - La Virreina Campo Municipal (F11-F7) Hierba Artif",
-      "arbitro": "BAHDAOUI LASSLAA, OUSSAMA C.D. 26 DE FEBRERO \"A\" 2 - 19-12-2026 11:30 ROMA LUZ C.F. \"A\" Málaga - La Virreina Campo Municipal (F11-F7) Hierba Artificial Árbitro: BAHDAOUI LASSLAA, OUSSAMA"
+      "campo": "C.D. 26 DE FEBRERO \"A\" - 5 19-12-2026 11:30 ROMA LUZ C.F. \"A\" Málaga - La Virreina Campo Municipal (F11-F7) Hierba Artif",
+      "arbitro": "BAHDAOUI LASSLAA, OUSSAMA C.D. 26 DE FEBRERO \"A\" - 5 19-12-2026 11:30 ROMA LUZ C.F. \"A\" Málaga - La Virreina Campo Municipal (F11-F7) Hierba Artificial Árbitro: BAHDAOUI LASSLAA, OUSSAMA"
     },
     {
       "local": "C.D. 26 DE FEBRERO \"A\"",
@@ -44,13 +44,13 @@
       "fecha_hora": "19-12-2026 11:45",
       "visitante": "ROMA LUZ C.F. \"A\"",
       "estado": "Programado",
-      "campo": "MORTADELO U.D. \"A\" 3 - 7 19-12-2026 11:45 C.D. ALHAURINO Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) ",
-      "arbitro": "GARCÍA BENÍTEZ, ANTONIO MORTADELO U.D. \"A\" 3 - 7 19-12-2026 11:45 C.D. ALHAURINO Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCÍA BENÍTEZ, ANTONIO"
+      "campo": "MORTADELO U.D. \"A\" 1 - 19-12-2026 11:45 C.D. ALHAURINO Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hi",
+      "arbitro": "GARCÍA BENÍTEZ, ANTONIO MORTADELO U.D. \"A\" 1 - 19-12-2026 11:45 C.D. ALHAURINO Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCÍA BENÍTEZ, ANTONIO"
     },
     {
       "local": "MORTADELO U.D. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "3 - 7 19-12-2026 11:45",
+      "fecha_hora": "1 - 19-12-2026 11:45",
       "visitante": "C.D. ALHAURINO",
       "estado": "Programado",
       "campo": "",

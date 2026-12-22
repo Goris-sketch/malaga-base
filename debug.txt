@@ -1,6 +1,6 @@
 Status HTTP inicial: 200
-Longitud HTML inicial: 50115
-Competiciones encontradas (Málaga/2026-2027): 70
+Longitud HTML inicial: 49762
+Competiciones encontradas (Málaga/2026-2027): 67
   [48465982] 2ª Andaluza Alevín (Málaga): 1 grupos
   [48465984] 3ª Andaluza Alevín (Málaga): 2 grupos
   [48465987] 4ª Andaluza Alevín (Málaga): 12 grupos
@@ -44,10 +44,7 @@ Competiciones encontradas (Málaga/2026-2027): 70
   [48466028] 4ª Andaluza Prebenjamín (Málaga): 6 grupos
   [50415770] 5ª Andaluza Prebenjamín (Málaga): 1 grupos
   [51300754] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga): 2 grupos
-  [50866733] Liga Local Marbella - ESTRELLITAS - Fomento Prebenjamín Completo (1 temporada) (Málaga): 0 grupos
-  [50866973] Liga Local Marbella - PEQUES - Fomento Prebenjamín Completo (1 temporada) (Málaga): 0 grupos
   [50416422] 2ª Andaluza Bebe (Málaga): 0 grupos
-  [50867023] Liga Local Marbella - MINIPEQUES - Fomento Bebe Completo (1 temporada) (Málaga): 0 grupos
   [48466033] 2ª Andaluza Femenina Sénior (Málaga): 0 grupos
   [48466037] 2ª Andaluza Femenina Juvenil (Málaga): 0 grupos
   [48466039] 2ª Andaluza Femenina Cadete (Málaga): 0 grupos

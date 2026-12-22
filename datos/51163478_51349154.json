@@ -1,6 +1,6 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 1",
-  "ultima_actualizacion": "22/12/2026 08:49",
+  "ultima_actualizacion": "22/12/2026 17:32",
   "partidos": [
     {
       "local": "CLUB ATLÉTICO CHANI",
@@ -17,8 +17,8 @@
       "fecha_hora": "20-12-2026 11:30",
       "visitante": "LOS BURLAOS 2.0",
       "estado": "Programado",
-      "campo": "LOS DE SIEMPRE F.S. - 5 20-12-2026 11:30 C.D. MARAVILLA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Ce",
-      "arbitro": "MATEOS LÓPEZ, JAVIER LOS DE SIEMPRE F.S. - 5 20-12-2026 11:30 C.D. MARAVILLA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MATEOS LÓPEZ, JAVIER"
+      "campo": "LOS DE SIEMPRE F.S. 6 - 20-12-2026 11:30 C.D. MARAVILLA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Ce",
+      "arbitro": "MATEOS LÓPEZ, JAVIER LOS DE SIEMPRE F.S. 6 - 20-12-2026 11:30 C.D. MARAVILLA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MATEOS LÓPEZ, JAVIER"
     },
     {
       "local": "LOS DE SIEMPRE F.S.",
@@ -26,13 +26,13 @@
       "fecha_hora": "20-12-2026 12:30",
       "visitante": "C.D. MARAVILLA F.S.",
       "estado": "Programado",
-      "campo": "INAZUMA FUTSAL 2 - 2 20-12-2026 12:30 VALHALLA F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "MATEOS LÓPEZ, JAVIER INAZUMA FUTSAL 2 - 2 20-12-2026 12:30 VALHALLA F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MATEOS LÓPEZ, JAVIER"
+      "campo": "INAZUMA FUTSAL 4 - 3 20-12-2026 12:30 VALHALLA F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "arbitro": "MATEOS LÓPEZ, JAVIER INAZUMA FUTSAL 4 - 3 20-12-2026 12:30 VALHALLA F.C. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: MATEOS LÓPEZ, JAVIER"
     },
     {
       "local": "INAZUMA FUTSAL",
       "resultado": "VS",
-      "fecha_hora": "2 - 2 20-12-2026 12:30",
+      "fecha_hora": "4 - 3 20-12-2026 12:30",
       "visitante": "VALHALLA F.C.",
       "estado": "Programado",
       "campo": "",
