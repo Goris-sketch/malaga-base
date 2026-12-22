@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 2",
-  "ultima_actualizacion": "21/12/2026 08:38",
+  "ultima_actualizacion": "22/12/2026 08:49",
   "partidos": [
     {
       "local": "UNIÓN DEPORTIVA FUENTE DE PIEDRA C.F.",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 19:15",
       "visitante": "CD VILLANUEVA DE LA CONCEPCION",
       "estado": "Programado",
-      "campo": "CD RACING MALAGUEÑO 7 - 2 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hi",
-      "arbitro": "PINILLA MOLINA, FERNANDO LUIS CD RACING MALAGUEÑO 7 - 2 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: PINILLA MOLINA, FERNANDO LUIS"
+      "campo": "CD RACING MALAGUEÑO 7 - 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hier",
+      "arbitro": "PINILLA MOLINA, FERNANDO LUIS CD RACING MALAGUEÑO 7 - 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: PINILLA MOLINA, FERNANDO LUIS"
     },
     {
       "local": "CD RACING MALAGUEÑO",
@@ -17,8 +17,8 @@
       "fecha_hora": "20-12-2026 12:00",
       "visitante": "ALMARGEN UNION DVA C.D.",
       "estado": "Programado",
-      "campo": "SAN JULIAN ATLÉTICO 1 - 0 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "RODRIGUEZ GUERRERO, SANTIAGO SAN JULIAN ATLÉTICO 1 - 0 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO"
+      "campo": "SAN JULIAN ATLÉTICO 3 - 2 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "RODRIGUEZ GUERRERO, SANTIAGO SAN JULIAN ATLÉTICO 3 - 2 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO"
     },
     {
       "local": "SAN JULIAN ATLÉTICO",
@@ -35,8 +35,8 @@
       "fecha_hora": "20-12-2026 18:30",
       "visitante": "UNIÓN DEPORTIVA TAPIA",
       "estado": "Programado",
-      "campo": "CLUB DEPORTIVO MALAGA ATHLETIC 2026 4 - 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal",
-      "arbitro": "RAMOS RUIZ, MIGUEL ANGEL CLUB DEPORTIVO MALAGA ATHLETIC 2026 4 - 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMOS RUIZ, MIGUEL ANGEL"
+      "campo": "CLUB DEPORTIVO MALAGA ATHLETIC 2026 7 - 4 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municip",
+      "arbitro": "RAMOS RUIZ, MIGUEL ANGEL CLUB DEPORTIVO MALAGA ATHLETIC 2026 7 - 4 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMOS RUIZ, MIGUEL ANGEL"
     },
     {
       "local": "CLUB DEPORTIVO MALAGA ATHLETIC 2026",
@@ -44,13 +44,13 @@
       "fecha_hora": "20-12-2026 19:30",
       "visitante": "CD CUEVAS BAJAS ATLÉTICO",
       "estado": "Programado",
-      "campo": "MARBELLA BALOMPIE ATCO DE C.D. \"B\" 2 - 0 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polid",
-      "arbitro": "SANTAMARIA MONTALBAN, CHRISTIAN MARBELLA BALOMPIE ATCO DE C.D. \"B\" 2 - 0 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: SANTAMARIA MONTALBAN, CHRISTIAN"
+      "campo": "MARBELLA BALOMPIE ATCO DE C.D. \"B\" 1 - 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polidep",
+      "arbitro": "SANTAMARIA MONTALBAN, CHRISTIAN MARBELLA BALOMPIE ATCO DE C.D. \"B\" 1 - 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: SANTAMARIA MONTALBAN, CHRISTIAN"
     },
     {
       "local": "MARBELLA BALOMPIE ATCO DE C.D. \"B\"",
       "resultado": "VS",
-      "fecha_hora": "2 - 0 20-12-2026 19:30",
+      "fecha_hora": "1 - 20-12-2026 19:30",
       "visitante": "U.D. SANTA ROSALIA MAQUEDA",
       "estado": "Programado",
       "campo": "",

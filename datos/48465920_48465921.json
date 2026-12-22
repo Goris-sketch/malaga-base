@@ -1,6 +1,6 @@
 {
   "nombre": "1ª Andaluza Sénior (Málaga) - GRUPO UNICO",
-  "ultima_actualizacion": "21/12/2026 08:37",
+  "ultima_actualizacion": "22/12/2026 08:49",
   "partidos": [
     {
       "local": "C.D. UNION MANILVA C.F.",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 17:15",
       "visitante": "CARTAMA C.D.",
       "estado": "Programado",
-      "campo": "ATLETICO ESTACION 5 - 19-12-2026 17:15 MALAGA C.F. SAD Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Ar",
-      "arbitro": "MUÑOZ MARQUEZ, DANIEL ATLETICO ESTACION 5 - 19-12-2026 17:15 MALAGA C.F. SAD Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: MUÑOZ MARQUEZ, DANIEL"
+      "campo": "ATLETICO ESTACION 2 - 4 19-12-2026 17:15 MALAGA C.F. SAD Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba ",
+      "arbitro": "MUÑOZ MARQUEZ, DANIEL ATLETICO ESTACION 2 - 4 19-12-2026 17:15 MALAGA C.F. SAD Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: MUÑOZ MARQUEZ, DANIEL"
     },
     {
       "local": "ATLETICO ESTACION",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 17:30",
       "visitante": "MALAGA C.F. SAD",
       "estado": "Programado",
-      "campo": "C.D. RONDA 1 - 3 19-12-2026 17:30 C.D. ESTEPONA FÚTBOL SENIOR Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
-      "arbitro": "GONZALEZ JIMENEZ, JESUS C.D. RONDA 1 - 3 19-12-2026 17:30 C.D. ESTEPONA FÚTBOL SENIOR Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: GONZALEZ JIMENEZ, JESUS"
+      "campo": "C.D. RONDA 3 - 5 19-12-2026 17:30 C.D. ESTEPONA FÚTBOL SENIOR Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
+      "arbitro": "GONZALEZ JIMENEZ, JESUS C.D. RONDA 3 - 5 19-12-2026 17:30 C.D. ESTEPONA FÚTBOL SENIOR Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: GONZALEZ JIMENEZ, JESUS"
     },
     {
       "local": "C.D. RONDA",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 17:30",
       "visitante": "C.D. ESTEPONA FÚTBOL SENIOR",
       "estado": "Programado",
-      "campo": "JUVENTUD DE TORREMOLINOS CF CD 4 - 19-12-2026 17:30 C.D. ATHLETIC DE COIN Torremolinos - Ciudad de Torremolinos Complejo",
-      "arbitro": "MORENTE RODRIGUEZ, ALVARO JUVENTUD DE TORREMOLINOS CF CD 4 - 19-12-2026 17:30 C.D. ATHLETIC DE COIN Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F11-F7) Hierba Artificial Árbitro: MORENTE RODRIGUEZ, ALVARO"
+      "campo": "JUVENTUD DE TORREMOLINOS CF CD 2 - 19-12-2026 17:30 C.D. ATHLETIC DE COIN Torremolinos - Ciudad de Torremolinos Complejo",
+      "arbitro": "MORENTE RODRIGUEZ, ALVARO JUVENTUD DE TORREMOLINOS CF CD 2 - 19-12-2026 17:30 C.D. ATHLETIC DE COIN Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F11-F7) Hierba Artificial Árbitro: MORENTE RODRIGUEZ, ALVARO"
     },
     {
       "local": "JUVENTUD DE TORREMOLINOS CF CD",
@@ -35,8 +35,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "C.D. ATHLETIC DE COIN",
       "estado": "Programado",
-      "campo": "C.D. MIJAS 2 - 19-12-2026 18:00 C.D. PIZARRA ATLÉTICO C.F. Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artif",
-      "arbitro": "SANCHEZ AYALA, JAVIER C.D. MIJAS 2 - 19-12-2026 18:00 C.D. PIZARRA ATLÉTICO C.F. Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: SANCHEZ AYALA, JAVIER"
+      "campo": "C.D. MIJAS 26 - 1 19-12-2026 18:00 C.D. PIZARRA ATLÉTICO C.F. Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Ar",
+      "arbitro": "SANCHEZ AYALA, JAVIER C.D. MIJAS 26 - 1 19-12-2026 18:00 C.D. PIZARRA ATLÉTICO C.F. Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: SANCHEZ AYALA, JAVIER"
     },
     {
       "local": "C.D. MIJAS",
@@ -44,8 +44,8 @@
       "fecha_hora": "19-12-2026 18:15",
       "visitante": "C.D. PIZARRA ATLÉTICO C.F.",
       "estado": "Programado",
-      "campo": "C.D. TRABUCO 4 - 0 19-12-2026 18:15 C.D. CAMPANILLAS Villanueva del Trabuco - El Saladillo Campo Municipal (F11-F7) Hier",
-      "arbitro": "DEL PINO LITVINENKO, ALEXEY C.D. TRABUCO 4 - 0 19-12-2026 18:15 C.D. CAMPANILLAS Villanueva del Trabuco - El Saladillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: DEL PINO LITVINENKO, ALEXEY"
+      "campo": "C.D. TRABUCO 1 - 0 19-12-2026 18:15 C.D. CAMPANILLAS Villanueva del Trabuco - El Saladillo Campo Municipal (F11-F7) Hier",
+      "arbitro": "DEL PINO LITVINENKO, ALEXEY C.D. TRABUCO 1 - 0 19-12-2026 18:15 C.D. CAMPANILLAS Villanueva del Trabuco - El Saladillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: DEL PINO LITVINENKO, ALEXEY"
     },
     {
       "local": "C.D. TRABUCO",
@@ -53,8 +53,8 @@
       "fecha_hora": "19-12-2026 20:00",
       "visitante": "C.D. CAMPANILLAS",
       "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. 0 - 5 19-12-2026 20:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Benalmádena - El Tomillar Campo ",
-      "arbitro": "AZZOUZ EL MERZGUIOUI, FARES C.D. ATLETICO BENAMIEL C.F. 0 - 5 19-12-2026 20:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZZOUZ EL MERZGUIOUI, FARES"
+      "campo": "C.D. ATLETICO BENAMIEL C.F. - 19-12-2026 20:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Benalmádena - El Tomillar Campo Muni",
+      "arbitro": "AZZOUZ EL MERZGUIOUI, FARES C.D. ATLETICO BENAMIEL C.F. - 19-12-2026 20:00 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZZOUZ EL MERZGUIOUI, FARES"
     },
     {
       "local": "C.D. ATLETICO BENAMIEL C.F.",
@@ -62,8 +62,8 @@
       "fecha_hora": "20-12-2026 18:00",
       "visitante": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS",
       "estado": "Programado",
-      "campo": "LA CALA C.D. 2 - 4 20-12-2026 18:00 ANTEQUERA C.F. S.A.D. Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) H",
-      "arbitro": "PINILLA MOLINA, VALENTIN LA CALA C.D. 2 - 4 20-12-2026 18:00 ANTEQUERA C.F. S.A.D. Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: PINILLA MOLINA, VALENTIN"
+      "campo": "LA CALA C.D. - 2 20-12-2026 18:00 ANTEQUERA C.F. S.A.D. Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hie",
+      "arbitro": "PINILLA MOLINA, VALENTIN LA CALA C.D. - 2 20-12-2026 18:00 ANTEQUERA C.F. S.A.D. Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: PINILLA MOLINA, VALENTIN"
     },
     {
       "local": "LA CALA C.D.",
@@ -71,13 +71,13 @@
       "fecha_hora": "20-12-2026 18:30",
       "visitante": "ANTEQUERA C.F. S.A.D.",
       "estado": "Programado",
-      "campo": "U.D. FUENGIROLA LOS BOLICHES 03 - 5 20-12-2026 18:30 PEÑA COMPADRES Fuengirola - Suel Campo Municipal (F11-F7) Hierba Ar",
-      "arbitro": "ALCAIDE CORDERO, EVA U.D. FUENGIROLA LOS BOLICHES 03 - 5 20-12-2026 18:30 PEÑA COMPADRES Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: ALCAIDE CORDERO, EVA"
+      "campo": "U.D. FUENGIROLA LOS BOLICHES 2 - 7 20-12-2026 18:30 PEÑA COMPADRES Fuengirola - Suel Campo Municipal (F11-F7) Hierba Art",
+      "arbitro": "ALCAIDE CORDERO, EVA U.D. FUENGIROLA LOS BOLICHES 2 - 7 20-12-2026 18:30 PEÑA COMPADRES Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: ALCAIDE CORDERO, EVA"
     },
     {
       "local": "U.D. FUENGIROLA LOS BOLICHES",
       "resultado": "VS",
-      "fecha_hora": "03 - 5 20-12-2026 18:30",
+      "fecha_hora": "2 - 7 20-12-2026 18:30",
       "visitante": "PEÑA COMPADRES",
       "estado": "Programado",
       "campo": "",
