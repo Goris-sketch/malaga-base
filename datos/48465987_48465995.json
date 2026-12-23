@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 8",
-  "ultima_actualizacion": "22/12/2026 17:27",
+  "ultima_actualizacion": "23/12/2026 05:09",
   "partidos": [
     {
       "local": "U.D. SANTA ROSALIA MAQUEDA \"B\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 17:30",
       "visitante": "LAURO C.D. \"B\"",
       "estado": "Programado",
-      "campo": "ATLETICO ESTACION \"C\" 3 - 2 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal",
-      "arbitro": "AGUILAR PEREZ, SERGIO ATLETICO ESTACION \"C\" 3 - 2 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AGUILAR PEREZ, SERGIO"
+      "campo": "ATLETICO ESTACION \"C\" - 2 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal -",
+      "arbitro": "AGUILAR PEREZ, SERGIO ATLETICO ESTACION \"C\" - 2 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AGUILAR PEREZ, SERGIO"
     },
     {
       "local": "ATLETICO ESTACION \"C\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "18-12-2026 18:00",
       "visitante": "C.D. PIZARRA ATLÉTICO C.F. \"B\"",
       "estado": "Programado",
-      "campo": "MORTADELO U.D. \"B\" - 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) H",
-      "arbitro": "REYES LASTRA, CARLOS MORTADELO U.D. \"B\" - 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
+      "campo": "MORTADELO U.D. \"B\" 6 - 7 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F",
+      "arbitro": "REYES LASTRA, CARLOS MORTADELO U.D. \"B\" 6 - 7 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
     },
     {
       "local": "MORTADELO U.D. \"B\"",
@@ -26,13 +26,13 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "ROMA LUZ C.F. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CONEJITO DE MALAGA \"B\" 1 - 19-12-2026 10:00 ATLETICO SAN JULIAN \"C\" Málaga - Guadaljaire Campo Municipal (F7) Hierb",
-      "arbitro": "GONZALEZ CABRERA, IGNACIO C.D. CONEJITO DE MALAGA \"B\" 1 - 19-12-2026 10:00 ATLETICO SAN JULIAN \"C\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: GONZALEZ CABRERA, IGNACIO"
+      "campo": "C.D. CONEJITO DE MALAGA \"B\" - 4 19-12-2026 10:00 ATLETICO SAN JULIAN \"C\" Málaga - Guadaljaire Campo Municipal (F7) Hierb",
+      "arbitro": "GONZALEZ CABRERA, IGNACIO C.D. CONEJITO DE MALAGA \"B\" - 4 19-12-2026 10:00 ATLETICO SAN JULIAN \"C\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: GONZALEZ CABRERA, IGNACIO"
     },
     {
       "local": "C.D. CONEJITO DE MALAGA \"B\"",
       "resultado": "VS",
-      "fecha_hora": "1 - 19-12-2026 10:00",
+      "fecha_hora": "- 4 19-12-2026 10:00",
       "visitante": "ATLETICO SAN JULIAN \"C\"",
       "estado": "Programado",
       "campo": "",
@@ -44,8 +44,8 @@
       "fecha_hora": "20-12-2026 10:30",
       "visitante": "Descansa",
       "estado": "Programado",
-      "campo": "CARTAMA C.D. \"B\" 13 - 20-12-2026 10:30 ALHAURIN DE LA TORRE C.F. \"D\" Málaga - José Villegas Campo Municipal (F11-F7) Hie",
-      "arbitro": "RAMIREZ VICARIO, ANGEL CARTAMA C.D. \"B\" 13 - 20-12-2026 10:30 ALHAURIN DE LA TORRE C.F. \"D\" Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMIREZ VICARIO, ANGEL"
+      "campo": "CARTAMA C.D. \"B\" - 04 20-12-2026 10:30 ALHAURIN DE LA TORRE C.F. \"D\" Málaga - José Villegas Campo Municipal (F11-F7) Hie",
+      "arbitro": "RAMIREZ VICARIO, ANGEL CARTAMA C.D. \"B\" - 04 20-12-2026 10:30 ALHAURIN DE LA TORRE C.F. \"D\" Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMIREZ VICARIO, ANGEL"
     },
     {
       "local": "CARTAMA C.D. \"B\"",
@@ -53,8 +53,8 @@
       "fecha_hora": "20-12-2026 11:15",
       "visitante": "ALHAURIN DE LA TORRE C.F. \"D\"",
       "estado": "Programado",
-      "campo": "C.D. ALBION FC ELITE AC \"A\" - 4 20-12-2026 11:15 C.D. ATLÉTICO ALHAURÍN MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Ar",
-      "arbitro": "SANTILLANA LOPEZ, CARLOS C.D. ALBION FC ELITE AC \"A\" - 4 20-12-2026 11:15 C.D. ATLÉTICO ALHAURÍN MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: SANTILLANA LOPEZ, CARLOS"
+      "campo": "C.D. ALBION FC ELITE AC \"A\" 11 - 20-12-2026 11:15 C.D. ATLÉTICO ALHAURÍN MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba A",
+      "arbitro": "SANTILLANA LOPEZ, CARLOS C.D. ALBION FC ELITE AC \"A\" 11 - 20-12-2026 11:15 C.D. ATLÉTICO ALHAURÍN MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: SANTILLANA LOPEZ, CARLOS"
     },
     {
       "local": "C.D. ALBION FC ELITE AC \"A\"",
@@ -62,13 +62,13 @@
       "fecha_hora": "20-12-2026 13:00",
       "visitante": "C.D. ATLÉTICO ALHAURÍN",
       "estado": "Programado",
-      "campo": "C.D. ATHLETIC PUERTA BLANCA \"A\" 4 - 10 20-12-2026 13:00 C.D. ATHLETIC DE COIN \"B\" Málaga - José Gámez Villalba Campo Mun",
-      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. ATHLETIC PUERTA BLANCA \"A\" 4 - 10 20-12-2026 13:00 C.D. ATHLETIC DE COIN \"B\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
+      "campo": "C.D. ATHLETIC PUERTA BLANCA \"A\" 8 - 8 20-12-2026 13:00 C.D. ATHLETIC DE COIN \"B\" Málaga - José Gámez Villalba Campo Muni",
+      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. ATHLETIC PUERTA BLANCA \"A\" 8 - 8 20-12-2026 13:00 C.D. ATHLETIC DE COIN \"B\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
     },
     {
       "local": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
       "resultado": "VS",
-      "fecha_hora": "4 - 10 20-12-2026 13:00",
+      "fecha_hora": "8 - 8 20-12-2026 13:00",
       "visitante": "C.D. ATHLETIC DE COIN \"B\"",
       "estado": "Programado",
       "campo": "",

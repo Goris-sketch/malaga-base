@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 3",
-  "ultima_actualizacion": "22/12/2026 17:48",
+  "ultima_actualizacion": "23/12/2026 05:30",
   "partidos": [
     {
       "local": "CALA MIJAS C.D. \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 10:00",
       "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO",
       "estado": "Programado",
-      "campo": "C.D. BENALMADENA ATLETICO \"A\" - 3 19-12-2026 10:00 C.D. UNION MANILVA C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo M",
-      "arbitro": "CAÑETE WILDEY, MARCO C.D. BENALMADENA ATLETICO \"A\" - 3 19-12-2026 10:00 C.D. UNION MANILVA C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: CAÑETE WILDEY, MARCO"
+      "campo": "C.D. BENALMADENA ATLETICO \"A\" 2 - 4 19-12-2026 10:00 C.D. UNION MANILVA C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo",
+      "arbitro": "CAÑETE WILDEY, MARCO C.D. BENALMADENA ATLETICO \"A\" 2 - 4 19-12-2026 10:00 C.D. UNION MANILVA C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: CAÑETE WILDEY, MARCO"
     },
     {
       "local": "C.D. BENALMADENA ATLETICO \"A\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 11:30",
       "visitante": "C.D. UNION MANILVA C.F. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 4 - 5 19-12-2026 11:30 CP MIJAS LAS LAGUNAS \"A\" Benalmádena Pueblo Ramón ",
-      "arbitro": "SIERRA MORENO, JUAN RICARDO C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 4 - 5 19-12-2026 11:30 CP MIJAS LAS LAGUNAS \"A\" Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIERRA MORENO, JUAN RICARDO"
+      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 5 - 5 19-12-2026 11:30 CP MIJAS LAS LAGUNAS \"A\" Benalmádena Pueblo Ramón ",
+      "arbitro": "SIERRA MORENO, JUAN RICARDO C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 5 - 5 19-12-2026 11:30 CP MIJAS LAS LAGUNAS \"A\" Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIERRA MORENO, JUAN RICARDO"
     },
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 12:00",
       "visitante": "CP MIJAS LAS LAGUNAS \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ESTEPONA FUTBOL BASE 5 - 3 19-12-2026 12:00 C.D. BENAMIEL ATLETICO C.F. \"A\" Estepona - Francisco Muñoz Pérez Estadi",
-      "arbitro": "HLAL, AKRAM C.D. ESTEPONA FUTBOL BASE 5 - 3 19-12-2026 12:00 C.D. BENAMIEL ATLETICO C.F. \"A\" Estepona - Francisco Muñoz Pérez Estadio Municipal (F11,F7) Hierba Artificial Árbitro: HLAL, AKRAM"
+      "campo": "C.D. ESTEPONA FUTBOL BASE 46 - 5 19-12-2026 12:00 C.D. BENAMIEL ATLETICO C.F. \"A\" Estepona - Francisco Muñoz Pérez Estad",
+      "arbitro": "HLAL, AKRAM C.D. ESTEPONA FUTBOL BASE 46 - 5 19-12-2026 12:00 C.D. BENAMIEL ATLETICO C.F. \"A\" Estepona - Francisco Muñoz Pérez Estadio Municipal (F11,F7) Hierba Artificial Árbitro: HLAL, AKRAM"
     },
     {
       "local": "C.D. ESTEPONA FUTBOL BASE",
@@ -35,13 +35,13 @@
       "fecha_hora": "19-12-2026 14:00",
       "visitante": "C.D. BENAMIEL ATLETICO C.F. \"A\"",
       "estado": "Programado",
-      "campo": "CP MIJAS LAS LAGUNAS \"B\" 1 - 8 19-12-2026 14:00 C.D. ATHLETIC CLUB FUENGIROLA Mijas - Las Lagunas Ciudad Deportiva (F11,",
-      "arbitro": "HADDAD BAKALI, RIYAD CP MIJAS LAS LAGUNAS \"B\" 1 - 8 19-12-2026 14:00 C.D. ATHLETIC CLUB FUENGIROLA Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: HADDAD BAKALI, RIYAD"
+      "campo": "CP MIJAS LAS LAGUNAS \"B\" 1 - 9 19-12-2026 14:00 C.D. ATHLETIC CLUB FUENGIROLA Mijas - Las Lagunas Ciudad Deportiva (F11,",
+      "arbitro": "HADDAD BAKALI, RIYAD CP MIJAS LAS LAGUNAS \"B\" 1 - 9 19-12-2026 14:00 C.D. ATHLETIC CLUB FUENGIROLA Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: HADDAD BAKALI, RIYAD"
     },
     {
       "local": "CP MIJAS LAS LAGUNAS \"B\"",
       "resultado": "VS",
-      "fecha_hora": "1 - 8 19-12-2026 14:00",
+      "fecha_hora": "1 - 9 19-12-2026 14:00",
       "visitante": "C.D. ATHLETIC CLUB FUENGIROLA",
       "estado": "Programado",
       "campo": "",

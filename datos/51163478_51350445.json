@@ -1,39 +1,75 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Aficionado Basico (1 jornada) (Málaga) - Grupo 2",
-  "ultima_actualizacion": "22/12/2026 17:32",
+  "ultima_actualizacion": "23/12/2026 05:15",
   "partidos": [
     {
-      "local": "ASOCIACION NENA PAINE",
+      "local": "BODEGUITA F.S. 15-01-2027 MALAKOS F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:30",
-      "visitante": "BODEGUITA F.S.",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
       "estado": "Programado",
-      "campo": "HUERTA NUEVA F.S. 4 - 6 20-12-2026 10:30 F.C. CAMARADAS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
-      "arbitro": "ESTRADA GRIJALBA, MIGUEL HUERTA NUEVA F.S. 4 - 6 20-12-2026 10:30 F.C. CAMARADAS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
+      "campo": "",
+      "arbitro": ""
     },
     {
-      "local": "HUERTA NUEVA F.S.",
+      "local": "BODEGUITA F.S.",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 11:30",
-      "visitante": "F.C. CAMARADAS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "MALAKOS F.S.",
       "estado": "Programado",
-      "campo": "DÍAZ LIÑAN ABOGADOS Suspendido 20-12-2026 11:30 JUVENCIA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - C",
-      "arbitro": "ESTRADA GRIJALBA, MIGUEL DÍAZ LIÑAN ABOGADOS Suspendido 20-12-2026 11:30 JUVENCIA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
+      "campo": "",
+      "arbitro": ""
     },
     {
-      "local": "DÍAZ LIÑAN ABOGADOS",
+      "local": "F.C. CAMARADAS 15-01-2027 ASOCIACION NENA PAINE Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:30",
-      "visitante": "JUVENCIA F.S.",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
       "estado": "Programado",
-      "campo": "MALAKOS F.S. 2 - 4 20-12-2026 12:30 ATLETICO MOLINILLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cem",
-      "arbitro": "ESTRADA GRIJALBA, MIGUEL MALAKOS F.S. 2 - 4 20-12-2026 12:30 ATLETICO MOLINILLO F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento Árbitro: ESTRADA GRIJALBA, MIGUEL"
+      "campo": "",
+      "arbitro": ""
     },
     {
-      "local": "MALAKOS F.S.",
+      "local": "F.C. CAMARADAS",
       "resultado": "VS",
-      "fecha_hora": "2 - 4 20-12-2026 12:30",
-      "visitante": "ATLETICO MOLINILLO F.S.",
+      "fecha_hora": "15-01-2027",
+      "visitante": "ASOCIACION NENA PAINE",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "JUVENCIA F.S. 15-01-2027 HUERTA NUEVA F.S. Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "JUVENCIA F.S.",
+      "resultado": "VS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "HUERTA NUEVA F.S.",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "ATLETICO MOLINILLO F.S. 15-01-2027 DÍAZ LIÑAN ABOGADOS Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "ATLETICO MOLINILLO F.S.",
+      "resultado": "VS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "DÍAZ LIÑAN ABOGADOS",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

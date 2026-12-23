@@ -1,21 +1,21 @@
 {
   "nombre": "Liga Local Marbella - BENJAMÍN -Fomento Benjamín Completo (1 temporada) (Málaga) - Grupo 3",
-  "ultima_actualizacion": "22/12/2026 17:48",
+  "ultima_actualizacion": "23/12/2026 05:30",
   "partidos": [
     {
-      "local": "PEÑA COMPADRES - FEMENINO BENJAMIN / ALEVIN - FOMENTO FEMENINO COMPLE",
+      "local": "THE BRITISCH INTERNACIONAL - FEMENINO BENJAMÍN / ALEVÍN FOMENTO COMPLE \"B\"",
       "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "ALOHA COLLEGE - FEMENINO BENJAMÍN / ALEVÍN FOMENTO COMPLETO - LIGA LOC \"BL\"",
+      "fecha_hora": "15-01-2027",
+      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO - BENJAMÍN FOMENTO COMPLETO - LIGA L",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO - BENJAMÍN FOMENTO COMPLETO - LIGA L",
+      "local": "ALOHA COLLEGE - FEMENINO BENJAMÍN / ALEVÍN FOMENTO COMPLETO - LIGA LOC \"BL\"",
       "resultado": "VS",
-      "fecha_hora": "8 - 6 18-12-2026 16:30",
-      "visitante": "PEÑA COMPADRES - BENJAMÍN FOMENTO COMPLETO - LIGA LOCAL \"A\"",
+      "fecha_hora": "15-01-2027",
+      "visitante": "THE BRITISH INTERNACIONAL - BENJAMIN FOMENTO COMPLETO - LIGA LOCAL",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
