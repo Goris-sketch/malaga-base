@@ -1,6 +1,6 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "23/12/2026 13:22",
+  "ultima_actualizacion": "23/12/2026 19:54",
   "partidos": [
     {
       "local": "C.D. FOOTFAY UNITED",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 17:30",
       "visitante": "C.D. CHURRIANA",
       "estado": "Programado",
-      "campo": "C. D. UNIÓN DEPORTIVA ROSARIO - 1 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo M",
-      "arbitro": "CUENCA GARCIA, ADOLFO C. D. UNIÓN DEPORTIVA ROSARIO - 1 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Municipal (F11,F7) Hierba Artificial Árbitro: CUENCA GARCIA, ADOLFO"
+      "campo": "C. D. UNIÓN DEPORTIVA ROSARIO 1 - 5 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo",
+      "arbitro": "CUENCA GARCIA, ADOLFO C. D. UNIÓN DEPORTIVA ROSARIO 1 - 5 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Municipal (F11,F7) Hierba Artificial Árbitro: CUENCA GARCIA, ADOLFO"
     },
     {
       "local": "C. D. UNIÓN DEPORTIVA ROSARIO",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "C.D. VELEZ C.F. 1922",
       "estado": "Programado",
-      "campo": "RIOGORDO CF 0 - 6 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra",
-      "arbitro": "VIANA PEREZ, LUIS MIGUEL RIOGORDO CF 0 - 6 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra Árbitro: VIANA PEREZ, LUIS MIGUEL"
+      "campo": "RIOGORDO CF 3 - 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra",
+      "arbitro": "VIANA PEREZ, LUIS MIGUEL RIOGORDO CF 3 - 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra Árbitro: VIANA PEREZ, LUIS MIGUEL"
     },
     {
       "local": "RIOGORDO CF",
@@ -26,8 +26,8 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "U.D. ALGARROBO",
       "estado": "Programado",
-      "campo": "C.D. TORROX 2 - 6 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "AZUAGA GARCIA, ADRIAN C.D. TORROX 2 - 6 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
+      "campo": "C.D. TORROX - 3 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "AZUAGA GARCIA, ADRIAN C.D. TORROX - 3 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
     },
     {
       "local": "C.D. TORROX",
@@ -35,8 +35,8 @@
       "fecha_hora": "20-12-2026 17:00",
       "visitante": "A.D. ALMAYATE",
       "estado": "Programado",
-      "campo": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 1 - 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) Hie",
-      "arbitro": "GARCIA USECHE, JAMES WYATT ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 1 - 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA USECHE, JAMES WYATT"
+      "campo": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 5 - 5 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) H",
+      "arbitro": "GARCIA USECHE, JAMES WYATT ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 5 - 5 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA USECHE, JAMES WYATT"
     },
     {
       "local": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO",
@@ -44,8 +44,8 @@
       "fecha_hora": "20-12-2026 18:05",
       "visitante": "TOTALAN ATLETICO",
       "estado": "Programado",
-      "campo": "C.D. CASABERMEJA 4 - 0 20-12-2026 18:05 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artifici",
-      "arbitro": "TORO MUÑOZ, IVAN C.D. CASABERMEJA 4 - 0 20-12-2026 18:05 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: TORO MUÑOZ, IVAN"
+      "campo": "C.D. CASABERMEJA 1 - 20-12-2026 18:05 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": "TORO MUÑOZ, IVAN C.D. CASABERMEJA 1 - 20-12-2026 18:05 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: TORO MUÑOZ, IVAN"
     },
     {
       "local": "C.D. CASABERMEJA",
@@ -53,8 +53,8 @@
       "fecha_hora": "20-12-2026 18:15",
       "visitante": "C.D. NERJA",
       "estado": "Programado",
-      "campo": "ARCHIDONA ATCO. - 2 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artifici",
-      "arbitro": "RODRÍGUEZ MARTÍNEZ , MARÍA LAURA ARCHIDONA ATCO. - 2 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRÍGUEZ MARTÍNEZ , MARÍA LAURA"
+      "campo": "ARCHIDONA ATCO. - 6 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": "RODRÍGUEZ MARTÍNEZ , MARÍA LAURA ARCHIDONA ATCO. - 6 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRÍGUEZ MARTÍNEZ , MARÍA LAURA"
     },
     {
       "local": "ARCHIDONA ATCO.",
@@ -62,13 +62,13 @@
       "fecha_hora": "20-12-2026 19:30",
       "visitante": "GUADALMAR C.D. \"A\"",
       "estado": "Programado",
-      "campo": "EF DE VELEZ FRANCISCO CASTEJON - 2 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7",
-      "arbitro": "ROMAN NAVAS, ADRIAN EF DE VELEZ FRANCISCO CASTEJON - 2 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
+      "campo": "EF DE VELEZ FRANCISCO CASTEJON 3 - 5 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-",
+      "arbitro": "ROMAN NAVAS, ADRIAN EF DE VELEZ FRANCISCO CASTEJON 3 - 5 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
     },
     {
       "local": "EF DE VELEZ FRANCISCO CASTEJON",
       "resultado": "VS",
-      "fecha_hora": "- 2 20-12-2026 19:30",
+      "fecha_hora": "3 - 5 20-12-2026 19:30",
       "visitante": "ATLETICO JUVAL",
       "estado": "Programado",
       "campo": "",

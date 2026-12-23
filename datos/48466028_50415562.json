@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 6",
-  "ultima_actualizacion": "23/12/2026 13:38",
+  "ultima_actualizacion": "23/12/2026 20:10",
   "partidos": [
     {
       "local": "C.D. JUVENTUD DE TORREMOLINOS CF \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 10:30",
       "visitante": "C.D. FÚTBOL CLUB MARBELLI",
       "estado": "Programado",
-      "campo": "C.D. CALA MIJAS \"A\" - 19-12-2026 10:30 CANDOR C.F. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Ar",
-      "arbitro": "MUÑOZ RODRÍGUEZ, MANUEL MATÍAS C.D. CALA MIJAS \"A\" - 19-12-2026 10:30 CANDOR C.F. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: MUÑOZ RODRÍGUEZ, MANUEL MATÍAS"
+      "campo": "C.D. CALA MIJAS \"A\" 6 - 19-12-2026 10:30 CANDOR C.F. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba ",
+      "arbitro": "MUÑOZ RODRÍGUEZ, MANUEL MATÍAS C.D. CALA MIJAS \"A\" 6 - 19-12-2026 10:30 CANDOR C.F. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: MUÑOZ RODRÍGUEZ, MANUEL MATÍAS"
     },
     {
       "local": "C.D. CALA MIJAS \"A\"",
@@ -26,13 +26,13 @@
       "fecha_hora": "19-12-2026 14:00",
       "visitante": "CANDOR C.F.",
       "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" 23 - 03 19-12-2026 14:00 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas ",
-      "arbitro": "MANCILLA GONZALEZ, FRANCISCO DAVID CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" 23 - 03 19-12-2026 14:00 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: MANCILLA GONZALEZ, FRANCISCO DAVID"
+      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" 6 - 0 19-12-2026 14:00 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ci",
+      "arbitro": "MANCILLA GONZALEZ, FRANCISCO DAVID CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" 6 - 0 19-12-2026 14:00 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: MANCILLA GONZALEZ, FRANCISCO DAVID"
     },
     {
       "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\"",
       "resultado": "VS",
-      "fecha_hora": "23 - 03 19-12-2026 14:00",
+      "fecha_hora": "6 - 0 19-12-2026 14:00",
       "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO",
       "estado": "Programado",
       "campo": "",
@@ -44,13 +44,13 @@
       "fecha_hora": "20-12-2026 10:00",
       "visitante": "UNION MANILVA C.F. C.D. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. \"A\" 4 - 6 20-12-2026 10:00 FUENGIROLA LOS BOLICHES U.D. Benalmádena - El Tomillar Campo Muni",
-      "arbitro": "SIERRA MORENO, JUAN RICARDO C.D. ATLETICO BENAMIEL C.F. \"A\" 4 - 6 20-12-2026 10:00 FUENGIROLA LOS BOLICHES U.D. Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIERRA MORENO, JUAN RICARDO"
+      "campo": "C.D. ATLETICO BENAMIEL C.F. \"A\" - 20-12-2026 10:00 FUENGIROLA LOS BOLICHES U.D. Benalmádena - El Tomillar Campo Municipa",
+      "arbitro": "SIERRA MORENO, JUAN RICARDO C.D. ATLETICO BENAMIEL C.F. \"A\" - 20-12-2026 10:00 FUENGIROLA LOS BOLICHES U.D. Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIERRA MORENO, JUAN RICARDO"
     },
     {
       "local": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "4 - 6 20-12-2026 10:00",
+      "fecha_hora": "- 20-12-2026 10:00",
       "visitante": "FUENGIROLA LOS BOLICHES U.D.",
       "estado": "Programado",
       "campo": "",
