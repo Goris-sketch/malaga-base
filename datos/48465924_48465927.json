@@ -1,6 +1,6 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 3",
-  "ultima_actualizacion": "24/12/2026 00:05",
+  "ultima_actualizacion": "24/12/2026 13:32",
   "partidos": [
     {
       "local": "U.D. SAN PEDRO",
@@ -8,8 +8,8 @@
       "fecha_hora": "19-12-2026 17:00",
       "visitante": "CALA MIJAS C.D.",
       "estado": "Programado",
-      "campo": "C.D. BONELA 7 - 1 19-12-2026 17:00 ATLETICO ESTACION Casarabonela - Viña Arias Campo Municipal (F11-F7) Hierba Artificia",
-      "arbitro": "GUTIERREZ RUIZ, ANTONIO C.D. BONELA 7 - 1 19-12-2026 17:00 ATLETICO ESTACION Casarabonela - Viña Arias Campo Municipal (F11-F7) Hierba Artificial Árbitro: GUTIERREZ RUIZ, ANTONIO"
+      "campo": "C.D. BONELA 4 - 5 19-12-2026 17:00 ATLETICO ESTACION Casarabonela - Viña Arias Campo Municipal (F11-F7) Hierba Artificia",
+      "arbitro": "GUTIERREZ RUIZ, ANTONIO C.D. BONELA 4 - 5 19-12-2026 17:00 ATLETICO ESTACION Casarabonela - Viña Arias Campo Municipal (F11-F7) Hierba Artificial Árbitro: GUTIERREZ RUIZ, ANTONIO"
     },
     {
       "local": "C.D. BONELA",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 17:00",
       "visitante": "ATLETICO ESTACION",
       "estado": "Programado",
-      "campo": "C.D. PIZARRA ATLÉTICO C.F. 5 - 1 19-12-2026 17:00 ALHAURINO C.D. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba ",
-      "arbitro": "CEDAZO ALVAREZ, JESÚS C.D. PIZARRA ATLÉTICO C.F. 5 - 1 19-12-2026 17:00 ALHAURINO C.D. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: CEDAZO ALVAREZ, JESÚS"
+      "campo": "C.D. PIZARRA ATLÉTICO C.F. 3 - 19-12-2026 17:00 ALHAURINO C.D. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Ar",
+      "arbitro": "CEDAZO ALVAREZ, JESÚS C.D. PIZARRA ATLÉTICO C.F. 3 - 19-12-2026 17:00 ALHAURINO C.D. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: CEDAZO ALVAREZ, JESÚS"
     },
     {
       "local": "C.D. PIZARRA ATLÉTICO C.F.",
@@ -26,13 +26,13 @@
       "fecha_hora": "19-12-2026 18:00",
       "visitante": "ALHAURINO C.D.",
       "estado": "Programado",
-      "campo": "C.D YUNQUERA PARAISO PINSAPO 8 - 1 19-12-2026 18:00 C.D. BENAOJAN Yunquera - Los Arbolitos Campo Municipal (F11-F7) Hier",
-      "arbitro": "CARDENAS GONZALEZ, FRANCISCO C.D YUNQUERA PARAISO PINSAPO 8 - 1 19-12-2026 18:00 C.D. BENAOJAN Yunquera - Los Arbolitos Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARDENAS GONZALEZ, FRANCISCO"
+      "campo": "C.D YUNQUERA PARAISO PINSAPO 4 - 2 19-12-2026 18:00 C.D. BENAOJAN Yunquera - Los Arbolitos Campo Municipal (F11-F7) Hier",
+      "arbitro": "CARDENAS GONZALEZ, FRANCISCO C.D YUNQUERA PARAISO PINSAPO 4 - 2 19-12-2026 18:00 C.D. BENAOJAN Yunquera - Los Arbolitos Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARDENAS GONZALEZ, FRANCISCO"
     },
     {
       "local": "C.D YUNQUERA PARAISO PINSAPO",
       "resultado": "VS",
-      "fecha_hora": "8 - 1 19-12-2026 18:00",
+      "fecha_hora": "4 - 2 19-12-2026 18:00",
       "visitante": "C.D. BENAOJAN",
       "estado": "Programado",
       "campo": "",
@@ -44,8 +44,8 @@
       "fecha_hora": "20-12-2026 16:30",
       "visitante": "Descansa",
       "estado": "Programado",
-      "campo": "GUARO ATLETIC ASS. DVA. 5 - 3 20-12-2026 16:30 MONDA C.D. Guaro - El Puerto Campo Municipal (F11-F7) Tierra",
-      "arbitro": "HADDAD BAKALI, ACHRAF GUARO ATLETIC ASS. DVA. 5 - 3 20-12-2026 16:30 MONDA C.D. Guaro - El Puerto Campo Municipal (F11-F7) Tierra Árbitro: HADDAD BAKALI, ACHRAF"
+      "campo": "GUARO ATLETIC ASS. DVA. 4 - 1 20-12-2026 16:30 MONDA C.D. Guaro - El Puerto Campo Municipal (F11-F7) Tierra",
+      "arbitro": "HADDAD BAKALI, ACHRAF GUARO ATLETIC ASS. DVA. 4 - 1 20-12-2026 16:30 MONDA C.D. Guaro - El Puerto Campo Municipal (F11-F7) Tierra Árbitro: HADDAD BAKALI, ACHRAF"
     },
     {
       "local": "GUARO ATLETIC ASS. DVA.",
