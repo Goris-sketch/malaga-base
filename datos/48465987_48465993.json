@@ -1,6 +1,6 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 6",
-  "ultima_actualizacion": "23/12/2026 19:49",
+  "ultima_actualizacion": "23/12/2026 23:59",
   "partidos": [
     {
       "local": "C.D. LA UNIDAD NUEVA MALAGA \"A\"",
@@ -8,8 +8,8 @@
       "fecha_hora": "18-12-2026 18:15",
       "visitante": "ALHAURIN DE LA TORRE C.F. \"B\"",
       "estado": "Programado",
-      "campo": "C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 4 - 18-12-2026 18:15 ROMA LUZ C.F. \"C\" Málaga - El Duende Campo Municipal (F11-F7)",
-      "arbitro": "ROSADO BARBA, PAULA C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 4 - 18-12-2026 18:15 ROMA LUZ C.F. \"C\" Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: ROSADO BARBA, PAULA"
+      "campo": "C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 6 - 5 18-12-2026 18:15 ROMA LUZ C.F. \"C\" Málaga - El Duende Campo Municipal (F11-F",
+      "arbitro": "ROSADO BARBA, PAULA C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 6 - 5 18-12-2026 18:15 ROMA LUZ C.F. \"C\" Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: ROSADO BARBA, PAULA"
     },
     {
       "local": "C.D. U.D. DOS HERMANAS SAN ANDRES \"B\"",
@@ -17,8 +17,8 @@
       "fecha_hora": "19-12-2026 11:15",
       "visitante": "ROMA LUZ C.F. \"C\"",
       "estado": "Programado",
-      "campo": "MALAKA C.F. A.D. \"B\" 0 - 140 19-12-2026 11:15 C.D. CAMPANILLAS \"A\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artif",
-      "arbitro": "SIBARI HAMMAD, TARIK MALAKA C.F. A.D. \"B\" 0 - 140 19-12-2026 11:15 C.D. CAMPANILLAS \"A\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIBARI HAMMAD, TARIK"
+      "campo": "MALAKA C.F. A.D. \"B\" 0 - 19-12-2026 11:15 C.D. CAMPANILLAS \"A\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificia",
+      "arbitro": "SIBARI HAMMAD, TARIK MALAKA C.F. A.D. \"B\" 0 - 19-12-2026 11:15 C.D. CAMPANILLAS \"A\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIBARI HAMMAD, TARIK"
     },
     {
       "local": "MALAKA C.F. A.D. \"B\"",
@@ -26,13 +26,13 @@
       "fecha_hora": "19-12-2026 11:30",
       "visitante": "C.D. CAMPANILLAS \"A\"",
       "estado": "Programado",
-      "campo": "ATLETICO ESTACION \"B\" 3 - 6 19-12-2026 11:30 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal",
-      "arbitro": "AZUAGA FERNANDEZ, CRISTIAN ATLETICO ESTACION \"B\" 3 - 6 19-12-2026 11:30 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AZUAGA FERNANDEZ, CRISTIAN"
+      "campo": "ATLETICO ESTACION \"B\" - 8 19-12-2026 11:30 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal -",
+      "arbitro": "AZUAGA FERNANDEZ, CRISTIAN ATLETICO ESTACION \"B\" - 8 19-12-2026 11:30 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AZUAGA FERNANDEZ, CRISTIAN"
     },
     {
       "local": "ATLETICO ESTACION \"B\"",
       "resultado": "VS",
-      "fecha_hora": "3 - 6 19-12-2026 11:30",
+      "fecha_hora": "- 8 19-12-2026 11:30",
       "visitante": "C.D. PIZARRA ATLÉTICO C.F. \"A\"",
       "estado": "Programado",
       "campo": "",
@@ -44,8 +44,8 @@
       "fecha_hora": "20-12-2026 11:00",
       "visitante": "Descansa",
       "estado": "Programado",
-      "campo": "C.D. ALORA \"A\" 30 - 0 20-12-2026 11:00 C.D. FUTBOL ROMERAL \"C\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hi",
-      "arbitro": "ARRAISS EL MANAOUAR, RAYAN C.D. ALORA \"A\" 30 - 0 20-12-2026 11:00 C.D. FUTBOL ROMERAL \"C\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierba Artificial Árbitro: ARRAISS EL MANAOUAR, RAYAN"
+      "campo": "C.D. ALORA \"A\" - 0 20-12-2026 11:00 C.D. FUTBOL ROMERAL \"C\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierb",
+      "arbitro": "ARRAISS EL MANAOUAR, RAYAN C.D. ALORA \"A\" - 0 20-12-2026 11:00 C.D. FUTBOL ROMERAL \"C\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierba Artificial Árbitro: ARRAISS EL MANAOUAR, RAYAN"
     },
     {
       "local": "C.D. ALORA \"A\"",
@@ -53,8 +53,8 @@
       "fecha_hora": "20-12-2026 12:00",
       "visitante": "C.D. FUTBOL ROMERAL \"C\"",
       "estado": "Programado",
-      "campo": "C.D. CARTAMA \"A\" 011 - 1 20-12-2026 12:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" Málaga - José Villegas Campo Municipal (F11",
-      "arbitro": "RAMIREZ VICARIO, ANGEL C.D. CARTAMA \"A\" 011 - 1 20-12-2026 12:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMIREZ VICARIO, ANGEL"
+      "campo": "C.D. CARTAMA \"A\" 10 - 01 20-12-2026 12:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" Málaga - José Villegas Campo Municipal (F11",
+      "arbitro": "RAMIREZ VICARIO, ANGEL C.D. CARTAMA \"A\" 10 - 01 20-12-2026 12:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMIREZ VICARIO, ANGEL"
     },
     {
       "local": "C.D. CARTAMA \"A\"",
@@ -62,13 +62,13 @@
       "fecha_hora": "23-12-2026 17:00",
       "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\"",
       "estado": "Programado",
-      "campo": "OLIMPICA VICTORIANA C.F. - 12 23-12-2026 17:00 C.D. ALHAURINO \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba Art",
-      "arbitro": "MARTIN BAUTISTA , DARIO OLIMPICA VICTORIANA C.F. - 12 23-12-2026 17:00 C.D. ALHAURINO \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTIN BAUTISTA , DARIO"
+      "campo": "OLIMPICA VICTORIANA C.F. - 23-12-2026 17:00 C.D. ALHAURINO \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba Artifi",
+      "arbitro": "MARTIN BAUTISTA , DARIO OLIMPICA VICTORIANA C.F. - 23-12-2026 17:00 C.D. ALHAURINO \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTIN BAUTISTA , DARIO"
     },
     {
       "local": "OLIMPICA VICTORIANA C.F.",
       "resultado": "VS",
-      "fecha_hora": "- 12 23-12-2026 17:00",
+      "fecha_hora": "- 23-12-2026 17:00",
       "visitante": "C.D. ALHAURINO \"B\"",
       "estado": "Programado",
       "campo": "",
