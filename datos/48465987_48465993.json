@@ -1,75 +1,75 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 6",
-  "ultima_actualizacion": "24/12/2026 13:27",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
     {
-      "local": "C.D. LA UNIDAD NUEVA MALAGA \"A\"",
+      "local": "OLIMPICA VICTORIANA C.F.",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:15",
-      "visitante": "ALHAURIN DE LA TORRE C.F. \"B\"",
+      "fecha_hora": "",
+      "visitante": "ROMA LUZ C.F. \"C\"",
       "estado": "Programado",
-      "campo": "C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 5 - 4 18-12-2026 18:15 ROMA LUZ C.F. \"C\" Málaga - El Duende Campo Municipal (F11-F",
-      "arbitro": "ROSADO BARBA, PAULA C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 5 - 4 18-12-2026 18:15 ROMA LUZ C.F. \"C\" Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: ROSADO BARBA, PAULA"
+      "campo": "C.D. U.D. DOS HERMANAS SAN ANDRES \"B\" 10-01-2027 ATLETICO ESTACION \"B\" Málaga - El Duende Campo Municipal (F11-F7) Hierb",
+      "arbitro": ""
     },
     {
       "local": "C.D. U.D. DOS HERMANAS SAN ANDRES \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:15",
-      "visitante": "ROMA LUZ C.F. \"C\"",
+      "fecha_hora": "",
+      "visitante": "ATLETICO ESTACION \"B\"",
       "estado": "Programado",
-      "campo": "MALAKA C.F. A.D. \"B\" 1 - 014 19-12-2026 11:15 C.D. CAMPANILLAS \"A\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artif",
-      "arbitro": "SIBARI HAMMAD, TARIK MALAKA C.F. A.D. \"B\" 1 - 014 19-12-2026 11:15 C.D. CAMPANILLAS \"A\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIBARI HAMMAD, TARIK"
+      "campo": "C.D. PIZARRA ATLÉTICO C.F. \"A\" 10-01-2027 C.D. ALORA \"A\" Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
-      "local": "MALAKA C.F. A.D. \"B\"",
+      "local": "C.D. PIZARRA ATLÉTICO C.F. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:30",
-      "visitante": "C.D. CAMPANILLAS \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. ALORA \"A\"",
       "estado": "Programado",
-      "campo": "ATLETICO ESTACION \"B\" 2 - 5 19-12-2026 11:30 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal",
-      "arbitro": "AZUAGA FERNANDEZ, CRISTIAN ATLETICO ESTACION \"B\" 2 - 5 19-12-2026 11:30 C.D. PIZARRA ATLÉTICO C.F. \"A\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AZUAGA FERNANDEZ, CRISTIAN"
+      "campo": "C.D. FUTBOL ROMERAL \"C\" 10-01-2027 C.D. CARTAMA \"A\" Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial C.D. ",
+      "arbitro": ""
     },
     {
-      "local": "ATLETICO ESTACION \"B\"",
+      "local": "C.D. FUTBOL ROMERAL \"C\"",
       "resultado": "VS",
-      "fecha_hora": "2 - 5 19-12-2026 11:30",
-      "visitante": "C.D. PIZARRA ATLÉTICO C.F. \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. CARTAMA \"A\"",
+      "estado": "Programado",
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" 10-01-2027 C.D. LA UNIDAD NUEVA MALAGA \"A\" Málaga - Ciudad Jardín J. Torralba Campo M",
+      "arbitro": ""
+    },
+    {
+      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. LA UNIDAD NUEVA MALAGA \"A\"",
+      "estado": "Programado",
+      "campo": "ALHAURIN DE LA TORRE C.F. \"B\" 10-01-2027 C.D. TIRO PICHON \"C\" Alhaurín de la Torre - Carranque Campo Municipal (F7) Hier",
+      "arbitro": ""
+    },
+    {
+      "local": "ALHAURIN DE LA TORRE C.F. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. TIRO PICHON \"C\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "C.D. TIRO PICHON \"C\"",
+      "local": "Descansa",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 11:00",
-      "visitante": "Descansa",
+      "fecha_hora": "",
+      "visitante": "MALAKA C.F. A.D. \"B\"",
       "estado": "Programado",
-      "campo": "C.D. ALORA \"A\" 0 - 0 20-12-2026 11:00 C.D. FUTBOL ROMERAL \"C\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hie",
-      "arbitro": "ARRAISS EL MANAOUAR, RAYAN C.D. ALORA \"A\" 0 - 0 20-12-2026 11:00 C.D. FUTBOL ROMERAL \"C\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierba Artificial Árbitro: ARRAISS EL MANAOUAR, RAYAN"
+      "campo": "C.D. ALHAURINO \"B\" 10-01-2027 C.D. CAMPANILLAS \"A\" Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hier",
+      "arbitro": ""
     },
     {
-      "local": "C.D. ALORA \"A\"",
+      "local": "C.D. ALHAURINO \"B\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:00",
-      "visitante": "C.D. FUTBOL ROMERAL \"C\"",
-      "estado": "Programado",
-      "campo": "C.D. CARTAMA \"A\" - 20-12-2026 12:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" Málaga - José Villegas Campo Municipal (F11-F7) H",
-      "arbitro": "RAMIREZ VICARIO, ANGEL C.D. CARTAMA \"A\" - 20-12-2026 12:00 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\" Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMIREZ VICARIO, ANGEL"
-    },
-    {
-      "local": "C.D. CARTAMA \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "23-12-2026 17:00",
-      "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"B\"",
-      "estado": "Programado",
-      "campo": "OLIMPICA VICTORIANA C.F. 2 - 010 23-12-2026 17:00 C.D. ALHAURINO \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba ",
-      "arbitro": "MARTIN BAUTISTA , DARIO OLIMPICA VICTORIANA C.F. 2 - 010 23-12-2026 17:00 C.D. ALHAURINO \"B\" Málaga - Peñarroya Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTIN BAUTISTA , DARIO"
-    },
-    {
-      "local": "OLIMPICA VICTORIANA C.F.",
-      "resultado": "VS",
-      "fecha_hora": "2 - 010 23-12-2026 17:00",
-      "visitante": "C.D. ALHAURINO \"B\"",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. CAMPANILLAS \"A\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

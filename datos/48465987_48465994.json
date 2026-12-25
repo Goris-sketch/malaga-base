@@ -1,74 +1,74 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 7",
-  "ultima_actualizacion": "24/12/2026 13:27",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
-    {
-      "local": "C.D. CHURRIANA \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "ATLETICO JUVAL \"A\"",
-      "estado": "Programado",
-      "campo": "U.D. LA MOSCA \"A\" 4 - 7 19-12-2026 10:00 C.D. LAURO \"A\" Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "CARRETERO VENTURA , JORGE NICOLÁS U.D. LA MOSCA \"A\" 4 - 7 19-12-2026 10:00 C.D. LAURO \"A\" Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARRETERO VENTURA , JORGE NICOLÁS"
-    },
-    {
-      "local": "U.D. LA MOSCA \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "C.D. LAURO \"A\"",
-      "estado": "Programado",
-      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 8 - 4 19-12-2026 10:00 C.D. ALORA \"B\" Málaga - Ciudad Jardín J. Torralba Campo Munici",
-      "arbitro": "LUQUE PALÁ, JOAN PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 8 - 4 19-12-2026 10:00 C.D. ALORA \"B\" Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: LUQUE PALÁ, JOAN"
-    },
-    {
-      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:00",
-      "visitante": "C.D. ALORA \"B\"",
-      "estado": "Programado",
-      "campo": "C.D. FUTBOL ROMERAL \"A\" 2 - 1 19-12-2026 11:00 ALHAURIN DE LA TORRE C.F. \"C\" Málaga - El Romeral Campo Municipal (F11-F7",
-      "arbitro": "RUIZ ARMIJO, HÉCTOR C.D. FUTBOL ROMERAL \"A\" 2 - 1 19-12-2026 11:00 ALHAURIN DE LA TORRE C.F. \"C\" Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ ARMIJO, HÉCTOR"
-    },
-    {
-      "local": "C.D. FUTBOL ROMERAL \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:35",
-      "visitante": "ALHAURIN DE LA TORRE C.F. \"C\"",
-      "estado": "Programado",
-      "campo": "ATLETICO ESTACION \"A\" 7 - 3 19-12-2026 11:35 C.D. EL PALO FÚTBOL CLUB \"A\" Cártama - Antonio Jesús Mayo Campo Municipal -",
-      "arbitro": "URBANO OREJÓN, SERGIO ATLETICO ESTACION \"A\" 7 - 3 19-12-2026 11:35 C.D. EL PALO FÚTBOL CLUB \"A\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: URBANO OREJÓN, SERGIO"
-    },
-    {
-      "local": "ATLETICO ESTACION \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "7 - 3 19-12-2026 11:35",
-      "visitante": "C.D. EL PALO FÚTBOL CLUB \"A\"",
-      "estado": "Programado",
-      "campo": "",
-      "arbitro": ""
-    },
     {
       "local": "C.D. ATHLETIC DE COIN \"A\"",
       "resultado": "VS",
-      "fecha_hora": "22-12-2026 17:45",
-      "visitante": "Descansa",
+      "fecha_hora": "",
+      "visitante": "U.D. LA MOSCA \"A\"",
       "estado": "Programado",
-      "campo": "C.D. ALHAURINO \"A\" 9 - 0 22-12-2026 17:45 C.D. CAMPANILLAS \"B\" Alhaurín El Grande - Miguel Fijones Campo Municipal anexo",
-      "arbitro": "CALIN LISNIUC, CLAUDIU FLORIN C.D. ALHAURINO \"A\" 9 - 0 22-12-2026 17:45 C.D. CAMPANILLAS \"B\" Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba Artificial Árbitro: CALIN LISNIUC, CLAUDIU FLORIN"
+      "campo": "C.D. LAURO \"A\" 10-01-2027 ATLETICO ESTACION \"A\" Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
-      "local": "C.D. ALHAURINO \"A\"",
+      "local": "C.D. LAURO \"A\"",
       "resultado": "VS",
-      "fecha_hora": "29-12-2026 18:45",
-      "visitante": "C.D. CAMPANILLAS \"B\"",
+      "fecha_hora": "",
+      "visitante": "ATLETICO ESTACION \"A\"",
       "estado": "Programado",
-      "campo": "C.D. RONDA \"C\" 29-12-2026 18:45 PUERTO DE LA TORRE LOS MORALES \"A\" Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificia",
+      "campo": "C.D. EL PALO FÚTBOL CLUB \"A\" 10-01-2027 C.D. ALHAURINO \"A\" Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artifi",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. EL PALO FÚTBOL CLUB \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. ALHAURINO \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. CAMPANILLAS \"B\" 10-01-2027 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" Málaga - José Villegas Campo Municipal (F11-F7) Hierb",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. CAMPANILLAS \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ALORA \"B\" 10-01-2027 C.D. CHURRIANA \"A\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierba Artificial C.",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALORA \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. CHURRIANA \"A\"",
+      "estado": "Programado",
+      "campo": "ATLETICO JUVAL \"A\" 10-01-2027 C.D. FUTBOL ROMERAL \"A\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": ""
+    },
+    {
+      "local": "ATLETICO JUVAL \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. FUTBOL ROMERAL \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. RONDA \"C\" 10-01-2027 ALHAURIN DE LA TORRE C.F. \"C\" Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial C.D. ROND",
       "arbitro": ""
     },
     {
       "local": "C.D. RONDA \"C\"",
       "resultado": "VS",
-      "fecha_hora": "29-12-2026 18:45",
+      "fecha_hora": "10-01-2027",
+      "visitante": "ALHAURIN DE LA TORRE C.F. \"C\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "PUERTO DE LA TORRE LOS MORALES \"A\"",
       "estado": "Programado",
       "campo": "",

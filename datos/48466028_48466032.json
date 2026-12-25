@@ -1,66 +1,66 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 4",
-  "ultima_actualizacion": "24/12/2026 13:48",
+  "ultima_actualizacion": "25/12/2026 00:19",
   "partidos": [
-    {
-      "local": "C.D. CARLINDA",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "C.D. CHURRIANA",
-      "estado": "Programado",
-      "campo": "ALHAURIN DE LA TORRE C.F. \"B\" 01 - 19-12-2026 10:00 C.D. TIRO PICHON \"A\" Alhaurín de la Torre - Carranque Campo Municipa",
-      "arbitro": "SANTILLANA LOPEZ, CARLOS ALHAURIN DE LA TORRE C.F. \"B\" 01 - 19-12-2026 10:00 C.D. TIRO PICHON \"A\" Alhaurín de la Torre - Carranque Campo Municipal (F7) Hierba Artificial Árbitro: SANTILLANA LOPEZ, CARLOS"
-    },
-    {
-      "local": "ALHAURIN DE LA TORRE C.F. \"B\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:30",
-      "visitante": "C.D. TIRO PICHON \"A\"",
-      "estado": "Programado",
-      "campo": "MALAKA C.F. A.D. \"A\" - 19-12-2026 11:30 C.D. 26 DE FEBRERO \"B\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificia",
-      "arbitro": "POLO BÁGUENA, MIGUEL MALAKA C.F. A.D. \"A\" - 19-12-2026 11:30 C.D. 26 DE FEBRERO \"B\" Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial Árbitro: POLO BÁGUENA, MIGUEL"
-    },
-    {
-      "local": "MALAKA C.F. A.D. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:30",
-      "visitante": "C.D. 26 DE FEBRERO \"B\"",
-      "estado": "Programado",
-      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 4 - 19-12-2026 11:30 C.D. ALORA Málaga - Ciudad Jardín J. Torralba Campo Municipal (F",
-      "arbitro": "SANCHEZ AYALA, JAVIER PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" 4 - 19-12-2026 11:30 C.D. ALORA Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7) Hierba Artificial Árbitro: SANCHEZ AYALA, JAVIER"
-    },
-    {
-      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "4 - 19-12-2026 11:30",
-      "visitante": "C.D. ALORA",
-      "estado": "Programado",
-      "campo": "",
-      "arbitro": ""
-    },
     {
       "local": "JUVAL ATLETICO \"B\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:00",
-      "visitante": "U.D. LA MOSCA",
-      "estado": "Programado",
-      "campo": "C.D. ALBION FC ELITE AC 5 - 6 20-12-2026 10:00 C.D. PIZARRA ATLÉTICO C.F. MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba ",
-      "arbitro": "REYES LASTRA, CARLOS C.D. ALBION FC ELITE AC 5 - 6 20-12-2026 10:00 C.D. PIZARRA ATLÉTICO C.F. MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
-    },
-    {
-      "local": "C.D. ALBION FC ELITE AC",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 11:15",
-      "visitante": "C.D. PIZARRA ATLÉTICO C.F.",
-      "estado": "Programado",
-      "campo": "PUERTO DE LA TORRE LOS MORALES \"A\" 4 - 0 20-12-2026 11:15 U.D. MORTADELO \"B\" Málaga - Ángel Martos Luque Campo Municipal",
-      "arbitro": "CORREDERA MARTÍN , DARÍO PUERTO DE LA TORRE LOS MORALES \"A\" 4 - 0 20-12-2026 11:15 U.D. MORTADELO \"B\" Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: CORREDERA MARTÍN , DARÍO"
-    },
-    {
-      "local": "PUERTO DE LA TORRE LOS MORALES \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "4 - 0 20-12-2026 11:15",
+      "fecha_hora": "",
       "visitante": "U.D. MORTADELO \"B\"",
+      "estado": "Programado",
+      "campo": "C.D. 26 DE FEBRERO \"B\" 10-01-2027 PUERTO DE LA TORRE LOS MORALES \"A\" Málaga - La Virreina Campo Municipal (F11-F7) Hierb",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. 26 DE FEBRERO \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "PUERTO DE LA TORRE LOS MORALES \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ALORA 10-01-2027 MALAKA C.F. A.D. \"A\" Álora - Ntra Sra de la Flores Campo Municipal (F11-F7) Hierba Artificial C.D.",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ALORA",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "MALAKA C.F. A.D. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. CHURRIANA 10-01-2027 PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\" Málaga - Alfredo Viñolo Campo Municipal - Churriana (F11,F7",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. CHURRIANA",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. TIRO PICHON \"A\" 10-01-2027 C.D. CARLINDA Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial C.D. TIRO ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. TIRO PICHON \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. CARLINDA",
+      "estado": "Programado",
+      "campo": "C.D. PIZARRA ATLÉTICO C.F. 10-01-2027 ALHAURIN DE LA TORRE C.F. \"B\" Pizarra - La Fuensanta Campo Municipal (F11-F7) Hier",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. PIZARRA ATLÉTICO C.F.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "ALHAURIN DE LA TORRE C.F. \"B\"",
+      "estado": "Programado",
+      "campo": "U.D. LA MOSCA 10-01-2027 C.D. ALBION FC ELITE AC Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial U.D. LA MO",
+      "arbitro": ""
+    },
+    {
+      "local": "U.D. LA MOSCA",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. ALBION FC ELITE AC",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

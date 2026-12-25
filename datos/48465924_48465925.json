@@ -1,57 +1,57 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "24/12/2026 13:32",
+  "ultima_actualizacion": "25/12/2026 00:03",
   "partidos": [
-    {
-      "local": "COMPETA CF",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 16:30",
-      "visitante": "C.D. CRUZ HUMILLADERO F.S.",
-      "estado": "Programado",
-      "campo": "C.D. CIUDAD DE MÁLAGA 2026 3 - 4 19-12-2026 16:30 BENAMOCARRA U.D. Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba ",
-      "arbitro": "RODRIGUEZ ORTIZ, JOSE MIGUEL C.D. CIUDAD DE MÁLAGA 2026 3 - 4 19-12-2026 16:30 BENAMOCARRA U.D. Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ ORTIZ, JOSE MIGUEL"
-    },
     {
       "local": "C.D. CIUDAD DE MÁLAGA 2026",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 18:00",
-      "visitante": "BENAMOCARRA U.D.",
+      "fecha_hora": "",
+      "visitante": "C.D. E.F. JOSE SANTACRUZ",
       "estado": "Programado",
-      "campo": "C.D. E.F. JOSE SANTACRUZ 2 - 1 19-12-2026 18:00 CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO Vélez Málaga - Fernando Hierr",
-      "arbitro": "HASERFATY DE BUYSER, ELIAS C.D. E.F. JOSE SANTACRUZ 2 - 1 19-12-2026 18:00 CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: HASERFATY DE BUYSER, ELIAS"
+      "campo": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO 10-01-2027 BEZMILIANA C.ATL Málaga - Peñarroya Campo Municipal (F11-F7) Hierb",
+      "arbitro": ""
     },
     {
-      "local": "C.D. E.F. JOSE SANTACRUZ",
+      "local": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 20:00",
-      "visitante": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO",
+      "fecha_hora": "",
+      "visitante": "BEZMILIANA C.ATL",
       "estado": "Programado",
-      "campo": "BEZMILIANA C.ATL 14 - 19-12-2026 20:00 LA CALA C.D. Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba ",
-      "arbitro": "BENITEZ MORALES, DAVID BEZMILIANA C.ATL 14 - 19-12-2026 20:00 LA CALA C.D. Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: BENITEZ MORALES, DAVID"
+      "campo": "LA CALA C.D. 10-01-2027 RECREATIVO ALMACHAR Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
-      "local": "BEZMILIANA C.ATL",
+      "local": "LA CALA C.D.",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 20:00",
-      "visitante": "LA CALA C.D.",
+      "fecha_hora": "",
+      "visitante": "RECREATIVO ALMACHAR",
       "estado": "Programado",
-      "campo": "CLUB DEPORTIVO TORROX 2 - 6 19-12-2026 20:00 C.D. MÁLAGA JUNIORS F.C. Torrox - San Roque Campo Municipal (F11-F7) Hierba",
-      "arbitro": "PALMA NAVARRO, MARIA DEL CARMEN CLUB DEPORTIVO TORROX 2 - 6 19-12-2026 20:00 C.D. MÁLAGA JUNIORS F.C. Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALMA NAVARRO, MARIA DEL CARMEN"
+      "campo": "SAN ESTANISLAO C.D. 10-01-2027 COMPETA CF Málaga - San Estanislao Colegio (F11-F7) Hierba Artificial SAN ESTANISLAO C.D.",
+      "arbitro": ""
     },
     {
-      "local": "CLUB DEPORTIVO TORROX",
+      "local": "SAN ESTANISLAO C.D.",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 17:00",
+      "fecha_hora": "",
+      "visitante": "COMPETA CF",
+      "estado": "Programado",
+      "campo": "C.D. CRUZ HUMILLADERO F.S. 10-01-2027 CLUB DEPORTIVO TORROX Málaga - Los Prados Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. CRUZ HUMILLADERO F.S.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "CLUB DEPORTIVO TORROX",
+      "estado": "Programado",
+      "campo": "BENAMOCARRA U.D. 10-01-2027 C.D. MÁLAGA JUNIORS F.C. Benamocarra - Adolfo Alba Ruíz Campo Municipal (F11, F7) Hierba Art",
+      "arbitro": ""
+    },
+    {
+      "local": "BENAMOCARRA U.D.",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
       "visitante": "C.D. MÁLAGA JUNIORS F.C.",
-      "estado": "Programado",
-      "campo": "RECREATIVO ALMACHAR 0 - 20-12-2026 17:00 SAN ESTANISLAO C.D. Salvador Fernández Marín - Campo Municipal (F11-F7) Hierba ",
-      "arbitro": "FERNANDEZ LARA, ALEJANDRO RECREATIVO ALMACHAR 0 - 20-12-2026 17:00 SAN ESTANISLAO C.D. Salvador Fernández Marín - Campo Municipal (F11-F7) Hierba Artificial Árbitro: FERNANDEZ LARA, ALEJANDRO"
-    },
-    {
-      "local": "RECREATIVO ALMACHAR",
-      "resultado": "VS",
-      "fecha_hora": "0 - 20-12-2026 17:00",
-      "visitante": "SAN ESTANISLAO C.D.",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

@@ -1,57 +1,57 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 6",
-  "ultima_actualizacion": "24/12/2026 13:48",
+  "ultima_actualizacion": "25/12/2026 00:19",
   "partidos": [
     {
-      "local": "C.D. JUVENTUD DE TORREMOLINOS CF \"B\"",
+      "local": "UNION MANILVA C.F. C.D. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "C.D. ESTEPONA FUTBOL BASE \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
       "estado": "Programado",
-      "campo": "U.D. SAN PEDRO 8 - 0 19-12-2026 10:00 C.D. FÚTBOL CLUB MARBELLI Marbella - San Pedro Estadio Municipal (F11) Hierba Arti",
-      "arbitro": "MARQUEZ POSTIGO, FERNANDO ALONSO U.D. SAN PEDRO 8 - 0 19-12-2026 10:00 C.D. FÚTBOL CLUB MARBELLI Marbella - San Pedro Estadio Municipal (F11) Hierba Artificial Árbitro: MARQUEZ POSTIGO, FERNANDO ALONSO"
+      "campo": "FUENGIROLA LOS BOLICHES U.D. 10-01-2027 C.D. CALA MIJAS \"A\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": ""
     },
     {
-      "local": "U.D. SAN PEDRO",
+      "local": "FUENGIROLA LOS BOLICHES U.D.",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:30",
-      "visitante": "C.D. FÚTBOL CLUB MARBELLI",
+      "fecha_hora": "",
+      "visitante": "C.D. CALA MIJAS \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CALA MIJAS \"A\" 0 - 5 19-12-2026 10:30 CANDOR C.F. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierb",
-      "arbitro": "MUÑOZ RODRÍGUEZ, MANUEL MATÍAS C.D. CALA MIJAS \"A\" 0 - 5 19-12-2026 10:30 CANDOR C.F. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: MUÑOZ RODRÍGUEZ, MANUEL MATÍAS"
+      "campo": "CANDOR C.F. 10-01-2027 C.D. JUVENTUD DE TORREMOLINOS CF \"B\" Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Cando",
+      "arbitro": ""
     },
     {
-      "local": "C.D. CALA MIJAS \"A\"",
+      "local": "CANDOR C.F.",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 14:00",
-      "visitante": "CANDOR C.F.",
+      "fecha_hora": "",
+      "visitante": "C.D. JUVENTUD DE TORREMOLINOS CF \"B\"",
       "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" 1 - 0 19-12-2026 14:00 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ci",
-      "arbitro": "MANCILLA GONZALEZ, FRANCISCO DAVID CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" 1 - 0 19-12-2026 14:00 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: MANCILLA GONZALEZ, FRANCISCO DAVID"
+      "campo": "C.D. ESTEPONA FUTBOL BASE \"A\" 10-01-2027 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\" Estepona - Francisco Muñoz Pérez Estad",
+      "arbitro": ""
     },
     {
-      "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\"",
+      "local": "C.D. ESTEPONA FUTBOL BASE \"A\"",
       "resultado": "VS",
-      "fecha_hora": "1 - 0 19-12-2026 14:00",
-      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO",
+      "fecha_hora": "",
+      "visitante": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ATLÉTICO DE MARBELLA PARAISO 10-01-2027 U.D. SAN PEDRO Marbella - Arroyo I Polideportivo Municipal (F11-F7) Hierba ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "U.D. SAN PEDRO",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "Descansa",
+      "local": "C.D. FÚTBOL CLUB MARBELLI",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:00",
-      "visitante": "UNION MANILVA C.F. C.D. \"A\"",
-      "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. \"A\" 0 - 30 20-12-2026 10:00 FUENGIROLA LOS BOLICHES U.D. Benalmádena - El Tomillar Campo Mun",
-      "arbitro": "SIERRA MORENO, JUAN RICARDO C.D. ATLETICO BENAMIEL C.F. \"A\" 0 - 30 20-12-2026 10:00 FUENGIROLA LOS BOLICHES U.D. Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: SIERRA MORENO, JUAN RICARDO"
-    },
-    {
-      "local": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "0 - 30 20-12-2026 10:00",
-      "visitante": "FUENGIROLA LOS BOLICHES U.D.",
+      "fecha_hora": "",
+      "visitante": "Descansa",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

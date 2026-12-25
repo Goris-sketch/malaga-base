@@ -1,57 +1,57 @@
 {
   "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "24/12/2026 13:48",
+  "ultima_actualizacion": "25/12/2026 00:19",
   "partidos": [
     {
-      "local": "C.D. RINCON",
+      "local": "U.D. BENAMOCARRA",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 17:00",
-      "visitante": "EF DE VELEZ FRANCISCO CASTEJON \"A\"",
+      "fecha_hora": "",
+      "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
       "estado": "Programado",
-      "campo": "U.D. ALGARROBO 35 - 5 18-12-2026 17:00 C.D. E.F. JOSE SANTACRUZ Algarrobo - Algarrobo Campo Municipal (F11-F7) Hierba Ar",
-      "arbitro": "LOPEZ GUIJARRO, MARTIN U.D. ALGARROBO 35 - 5 18-12-2026 17:00 C.D. E.F. JOSE SANTACRUZ Algarrobo - Algarrobo Campo Municipal (F11-F7) Hierba Artificial Árbitro: LOPEZ GUIJARRO, MARTIN"
+      "campo": "LA CALA C.D. 10-01-2027 C.D. RINCON Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial LA CA",
+      "arbitro": ""
     },
     {
-      "local": "U.D. ALGARROBO",
+      "local": "LA CALA C.D.",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 17:30",
-      "visitante": "C.D. E.F. JOSE SANTACRUZ",
+      "fecha_hora": "",
+      "visitante": "C.D. RINCON",
       "estado": "Programado",
-      "campo": "C.D. TORREMOYA \"A\" 0 - 2 18-12-2026 17:30 C.D. TIRO PICHON \"B\" Vélez Málaga - Benajarafe Campo Municipal (F11,F7) Hierba",
-      "arbitro": "VIANA PEREZ, LUIS MIGUEL C.D. TORREMOYA \"A\" 0 - 2 18-12-2026 17:30 C.D. TIRO PICHON \"B\" Vélez Málaga - Benajarafe Campo Municipal (F11,F7) Hierba Artificial Árbitro: VIANA PEREZ, LUIS MIGUEL"
+      "campo": "EF DE VELEZ FRANCISCO CASTEJON \"A\" 10-01-2027 C.D. TORREMOYA \"A\" Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) ",
+      "arbitro": ""
     },
     {
-      "local": "C.D. TORREMOYA \"A\"",
+      "local": "EF DE VELEZ FRANCISCO CASTEJON \"A\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:00",
-      "visitante": "C.D. TIRO PICHON \"B\"",
+      "fecha_hora": "",
+      "visitante": "C.D. TORREMOYA \"A\"",
       "estado": "Programado",
-      "campo": "FUTBOL BASE TORREÑO C.D. A.D. 4 - 2 18-12-2026 18:00 C.D. FUTBOL ROMERAL Vélez Málaga - Juan Manuel Azuaga Campo Municip",
-      "arbitro": "FERNANDEZ RODRIGUEZ, SAUL FUTBOL BASE TORREÑO C.D. A.D. 4 - 2 18-12-2026 18:00 C.D. FUTBOL ROMERAL Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: FERNANDEZ RODRIGUEZ, SAUL"
+      "campo": "C.D. TIRO PICHON \"B\" 10-01-2027 FUTBOL BASE TORREÑO C.D. A.D. Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artif",
+      "arbitro": ""
     },
     {
-      "local": "FUTBOL BASE TORREÑO C.D. A.D.",
+      "local": "C.D. TIRO PICHON \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 15:15",
-      "visitante": "C.D. FUTBOL ROMERAL",
+      "fecha_hora": "",
+      "visitante": "FUTBOL BASE TORREÑO C.D. A.D.",
       "estado": "Programado",
-      "campo": "U.D. LA MOSCA \"B\" 013 - 2 19-12-2026 15:15 U.D. BENAMOCARRA Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "RODRIGUEZ PASTOR, PABLO FELIPE U.D. LA MOSCA \"B\" 013 - 2 19-12-2026 15:15 U.D. BENAMOCARRA Málaga - La Mosca Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ PASTOR, PABLO FELIPE"
+      "campo": "C.D. FUTBOL ROMERAL 10-01-2027 U.D. ALGARROBO Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial C.D. FUTBOL",
+      "arbitro": ""
     },
     {
-      "local": "U.D. LA MOSCA \"B\"",
+      "local": "C.D. FUTBOL ROMERAL",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:00",
-      "visitante": "U.D. BENAMOCARRA",
+      "fecha_hora": "",
+      "visitante": "U.D. ALGARROBO",
       "estado": "Programado",
-      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF 6 - 5 19-12-2026 17:00 LA CALA C.D. MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial",
-      "arbitro": "DUARTE LOPEZ, PABLO SECCIÓN DEPORTIVA FUNDACIÓN MCF 6 - 5 19-12-2026 17:00 LA CALA C.D. MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial Árbitro: DUARTE LOPEZ, PABLO"
+      "campo": "C.D. E.F. JOSE SANTACRUZ 10-01-2027 U.D. LA MOSCA \"B\" Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Art",
+      "arbitro": ""
     },
     {
-      "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF",
+      "local": "C.D. E.F. JOSE SANTACRUZ",
       "resultado": "VS",
-      "fecha_hora": "6 - 5 19-12-2026 17:00",
-      "visitante": "LA CALA C.D.",
+      "fecha_hora": "10-01-2027",
+      "visitante": "U.D. LA MOSCA \"B\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

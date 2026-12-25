@@ -1,75 +1,75 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 10",
-  "ultima_actualizacion": "24/12/2026 13:26",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
-    {
-      "local": "C.D. ESTEPONA FÚTBOL SENIOR",
-      "resultado": "VS",
-      "fecha_hora": "18-12-2026 17:30",
-      "visitante": "C.D. ESTEPONA FUTBOL BASE \"C\"",
-      "estado": "Programado",
-      "campo": "UNION DEPORTIVA ESTEPONENSE \"A\" 5 - 18-12-2026 17:30 NUEVA ANDALUCIA C.E.S. \"A\" Estepona - San Fernando Campo Municipal ",
-      "arbitro": "HLAL, AKRAM UNION DEPORTIVA ESTEPONENSE \"A\" 5 - 18-12-2026 17:30 NUEVA ANDALUCIA C.E.S. \"A\" Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artificial Árbitro: HLAL, AKRAM"
-    },
-    {
-      "local": "UNION DEPORTIVA ESTEPONENSE \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 18:00",
-      "visitante": "NUEVA ANDALUCIA C.E.S. \"A\"",
-      "estado": "Programado",
-      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 6 - 4 19-12-2026 18:00 C.D.F. ESTEPONENSE \"B\" Benalmádena Pueblo Ramón Ri",
-      "arbitro": "RUIZ TIRADO, FRANCISCO JAVIER C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 6 - 4 19-12-2026 18:00 C.D.F. ESTEPONENSE \"B\" Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ TIRADO, FRANCISCO JAVIER"
-    },
-    {
-      "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 18:30",
-      "visitante": "C.D.F. ESTEPONENSE \"B\"",
-      "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\" 1 - 9 19-12-2026 18:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"C\" Mijas - Las Laguna",
-      "arbitro": "GONZALEZ GRISALEÑA, IRENE CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\" 1 - 9 19-12-2026 18:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"C\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: GONZALEZ GRISALEÑA, IRENE"
-    },
-    {
-      "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\"",
-      "resultado": "VS",
-      "fecha_hora": "1 - 9 19-12-2026 18:30",
-      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO \"C\"",
-      "estado": "Programado",
-      "campo": "",
-      "arbitro": ""
-    },
-    {
-      "local": "C.D. VAZQUEZ CULTURAL",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "Descansa",
-      "estado": "Programado",
-      "campo": "",
-      "arbitro": ""
-    },
-    {
-      "local": "PEÑA COMPADRES \"C\"",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:00",
-      "visitante": "U.D. SAN PEDRO \"A\"",
-      "estado": "Programado",
-      "campo": "U.D. FUENGIROLA LOS BOLICHES \"B\" 3 - 3 20-12-2026 10:00 C.D. ATLETICO BENAMIEL C.F. \"A\" Fuengirola - Suel Campo Municipa",
-      "arbitro": "CORZO GUERRERO, JUAN U.D. FUENGIROLA LOS BOLICHES \"B\" 3 - 3 20-12-2026 10:00 C.D. ATLETICO BENAMIEL C.F. \"A\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba Artificial Árbitro: CORZO GUERRERO, JUAN"
-    },
     {
       "local": "U.D. FUENGIROLA LOS BOLICHES \"B\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:00",
-      "visitante": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
+      "fecha_hora": "",
+      "visitante": "UNION DEPORTIVA ESTEPONENSE \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CALA MIJAS \"A\" - 5 20-12-2026 10:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" Mijas - Francisco Santana Paquirri Campo",
-      "arbitro": "ELHEMYANI GHANNAY, SAAD C.D. CALA MIJAS \"A\" - 5 20-12-2026 10:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial Árbitro: ELHEMYANI GHANNAY, SAAD"
+      "campo": "NUEVA ANDALUCIA C.E.S. \"A\" 10-01-2027 C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" Marbella - San Pedro Estadio Munici",
+      "arbitro": ""
     },
     {
-      "local": "C.D. CALA MIJAS \"A\"",
+      "local": "NUEVA ANDALUCIA C.E.S. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "- 5 20-12-2026 10:00",
-      "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\"",
+      "fecha_hora": "",
+      "visitante": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
+      "estado": "Programado",
+      "campo": "C.D.F. ESTEPONENSE \"B\" 10-01-2027 C.D. CALA MIJAS \"A\" Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artificial",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D.F. ESTEPONENSE \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. CALA MIJAS \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\" 10-01-2027 C.D. ESTEPONA FÚTBOL SENIOR Torremolinos - Ciudad de Torremolinos Comp",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. ESTEPONA FÚTBOL SENIOR",
+      "estado": "Programado",
+      "campo": "C.D. ESTEPONA FUTBOL BASE \"C\" 10-01-2027 C.D. VAZQUEZ CULTURAL Estepona - Francisco Muñoz Pérez Estadio Municipal (F11,F",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ESTEPONA FUTBOL BASE \"C\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. VAZQUEZ CULTURAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"C\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO \"C\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "PEÑA COMPADRES \"C\"",
+      "estado": "Programado",
+      "campo": "C.D. ATLETICO BENAMIEL C.F. \"A\" 10-01-2027 U.D. SAN PEDRO \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ATLETICO BENAMIEL C.F. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "U.D. SAN PEDRO \"A\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

@@ -1,75 +1,75 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 2",
-  "ultima_actualizacion": "24/12/2026 13:26",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
     {
-      "local": "MOLLINA C.D.",
+      "local": "MORTADELO U.D. \"C\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:30",
-      "visitante": "PORTADA ALTA ATCO. \"B\"",
+      "fecha_hora": "",
+      "visitante": "U.D. HUMILLADERO",
       "estado": "Programado",
-      "campo": "U.D. HUMILLADERO 5 - 18-12-2026 18:30 CAMPILLOS C.D. Humilladero - Campo Municipal (F11,F7) Hierba Artificial",
-      "arbitro": "FAEZ SANTOVENIA, DENIS DANIEL U.D. HUMILLADERO 5 - 18-12-2026 18:30 CAMPILLOS C.D. Humilladero - Campo Municipal (F11,F7) Hierba Artificial Árbitro: FAEZ SANTOVENIA, DENIS DANIEL"
+      "campo": "CAMPILLOS C.D. 10-01-2027 ATLETICO SAN JULIAN \"B\" Campillos - Andrés Padilla - Estadio Municipal (F11,F7) Hierba Artific",
+      "arbitro": ""
     },
     {
-      "local": "U.D. HUMILLADERO",
+      "local": "CAMPILLOS C.D.",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:45",
-      "visitante": "CAMPILLOS C.D.",
+      "fecha_hora": "",
+      "visitante": "ATLETICO SAN JULIAN \"B\"",
       "estado": "Programado",
-      "campo": "C.D. CORTIJILLO BAZAN \"A\" 2 - 3 18-12-2026 18:45 C.D. SAN MARCOS Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hier",
-      "arbitro": "BOUDALFA, FERAS C.D. CORTIJILLO BAZAN \"A\" 2 - 3 18-12-2026 18:45 C.D. SAN MARCOS Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: BOUDALFA, FERAS"
+      "campo": "C.D. TIRO PICHON \"B\" 10-01-2027 C.D. CORTIJILLO BAZAN \"A\" Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificia",
+      "arbitro": ""
     },
     {
-      "local": "C.D. CORTIJILLO BAZAN \"A\"",
+      "local": "C.D. TIRO PICHON \"B\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:45",
-      "visitante": "C.D. SAN MARCOS",
+      "fecha_hora": "",
+      "visitante": "C.D. CORTIJILLO BAZAN \"A\"",
       "estado": "Programado",
-      "campo": "C.D. RONDA \"B\" 5 - 3 18-12-2026 18:45 C.D. FUTBOL ROMERAL \"D\" Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial",
-      "arbitro": "PIMENTEL AVILES, JOSE MARIA C.D. RONDA \"B\" 5 - 3 18-12-2026 18:45 C.D. FUTBOL ROMERAL \"D\" Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial Árbitro: PIMENTEL AVILES, JOSE MARIA"
+      "campo": "C.D. RONDA \"B\" 10-01-2027 C.D. SAN MARCOS Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial C.D. RONDA \"B\" 10-01-20",
+      "arbitro": ""
     },
     {
       "local": "C.D. RONDA \"B\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 20:00",
-      "visitante": "C.D. FUTBOL ROMERAL \"D\"",
+      "fecha_hora": "",
+      "visitante": "C.D. SAN MARCOS",
       "estado": "Programado",
-      "campo": "ATLETICO SAN JULIAN \"B\" - 7 18-12-2026 20:00 C.D. TIRO PICHON \"B\" Málaga - San Julián Campo Municipal (F11-F7) Hierba Ar",
-      "arbitro": "LACHICA PEREZ, SAMUEL ATLETICO SAN JULIAN \"B\" - 7 18-12-2026 20:00 C.D. TIRO PICHON \"B\" Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: LACHICA PEREZ, SAMUEL"
+      "campo": "C.D. FUTBOL ROMERAL \"D\" 10-01-2027 C.D. SIERRA DE YEGUAS Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial ",
+      "arbitro": ""
     },
     {
-      "local": "ATLETICO SAN JULIAN \"B\"",
+      "local": "C.D. FUTBOL ROMERAL \"D\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "C.D. TIRO PICHON \"B\"",
-      "estado": "Programado",
-      "campo": "MORTADELO U.D. \"C\" 3 - 19-12-2026 10:00 U.D. SANTA ROSALIA MAQUEDA \"A\" Málaga - Guillermo Rodríguez Barciela Campo Munic",
-      "arbitro": "CARMONA FUENTES, JUAN PABLO MORTADELO U.D. \"C\" 3 - 19-12-2026 10:00 U.D. SANTA ROSALIA MAQUEDA \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARMONA FUENTES, JUAN PABLO"
-    },
-    {
-      "local": "MORTADELO U.D. \"C\"",
-      "resultado": "VS",
-      "fecha_hora": "3 - 19-12-2026 10:00",
-      "visitante": "U.D. SANTA ROSALIA MAQUEDA \"A\"",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. SIERRA DE YEGUAS",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "C.D. SIERRA DE YEGUAS",
+      "local": "C.D. 26 DE FEBRERO \"A\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:30",
-      "visitante": "C.D. 26 DE FEBRERO \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. TRABUCO",
       "estado": "Programado",
-      "campo": "C.D. TRABUCO - 2 20-12-2026 12:30 ANTEQUERA C.F. S.A.D. \"B\" Villanueva del Trabuco - El Saladillo Campo Municipal (F11-F",
-      "arbitro": "NAVARRO REINA, ANDREA C.D. TRABUCO - 2 20-12-2026 12:30 ANTEQUERA C.F. S.A.D. \"B\" Villanueva del Trabuco - El Saladillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: NAVARRO REINA, ANDREA"
+      "campo": "ANTEQUERA C.F. S.A.D. \"B\" 10-01-2027 MOLLINA C.D. Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Artifi",
+      "arbitro": ""
     },
     {
-      "local": "C.D. TRABUCO",
+      "local": "ANTEQUERA C.F. S.A.D. \"B\"",
       "resultado": "VS",
-      "fecha_hora": "- 2 20-12-2026 12:30",
-      "visitante": "ANTEQUERA C.F. S.A.D. \"B\"",
+      "fecha_hora": "",
+      "visitante": "MOLLINA C.D.",
+      "estado": "Programado",
+      "campo": "U.D. SANTA ROSALIA MAQUEDA \"A\" 10-01-2027 PORTADA ALTA ATCO. \"B\" Málaga - Santa Rosalía Maqueda Campo Municipal (F7) Hie",
+      "arbitro": ""
+    },
+    {
+      "local": "U.D. SANTA ROSALIA MAQUEDA \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "PORTADA ALTA ATCO. \"B\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

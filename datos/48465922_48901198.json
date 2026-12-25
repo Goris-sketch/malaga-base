@@ -1,75 +1,84 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "24/12/2026 13:32",
+  "ultima_actualizacion": "25/12/2026 00:03",
   "partidos": [
-    {
-      "local": "C.D. FOOTFAY UNITED",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:30",
-      "visitante": "C.D. CHURRIANA",
-      "estado": "Programado",
-      "campo": "C. D. UNIÓN DEPORTIVA ROSARIO 1 - 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo M",
-      "arbitro": "CUENCA GARCIA, ADOLFO C. D. UNIÓN DEPORTIVA ROSARIO 1 - 19-12-2026 17:30 C.D. VELEZ C.F. 1922 Villanueva del Rosario - Las Clavellinas Campo Municipal (F11,F7) Hierba Artificial Árbitro: CUENCA GARCIA, ADOLFO"
-    },
-    {
-      "local": "C. D. UNIÓN DEPORTIVA ROSARIO",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 18:00",
-      "visitante": "C.D. VELEZ C.F. 1922",
-      "estado": "Programado",
-      "campo": "RIOGORDO CF 3 - 3 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra",
-      "arbitro": "VIANA PEREZ, LUIS MIGUEL RIOGORDO CF 3 - 3 19-12-2026 18:00 U.D. ALGARROBO Riogordo - Campo Municipal (F11-F7) Tierra Árbitro: VIANA PEREZ, LUIS MIGUEL"
-    },
-    {
-      "local": "RIOGORDO CF",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 18:00",
-      "visitante": "U.D. ALGARROBO",
-      "estado": "Programado",
-      "campo": "C.D. TORROX 1 - 5 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "AZUAGA GARCIA, ADRIAN C.D. TORROX 1 - 5 19-12-2026 18:00 A.D. ALMAYATE Torrox - San Roque Campo Municipal (F11-F7) Hierba Artificial Árbitro: AZUAGA GARCIA, ADRIAN"
-    },
-    {
-      "local": "C.D. TORROX",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 17:00",
-      "visitante": "A.D. ALMAYATE",
-      "estado": "Programado",
-      "campo": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 3 - 1 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) H",
-      "arbitro": "GARCIA USECHE, JAMES WYATT ORTEGA MALAGA FUTBOL CLUB DEPORTIVO 3 - 1 20-12-2026 17:00 TOTALAN ATLETICO Málaga - Carlinda Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA USECHE, JAMES WYATT"
-    },
     {
       "local": "ORTEGA MALAGA FUTBOL CLUB DEPORTIVO",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 18:05",
-      "visitante": "TOTALAN ATLETICO",
+      "fecha_hora": "",
+      "visitante": "U.D. ALGARROBO",
       "estado": "Programado",
-      "campo": "C.D. CASABERMEJA 0 - 00 20-12-2026 18:05 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artific",
-      "arbitro": "TORO MUÑOZ, IVAN C.D. CASABERMEJA 0 - 00 20-12-2026 18:05 C.D. NERJA Casabermeja - Martín Vadillo Campo Municipal (F11-F7) Hierba Artificial Árbitro: TORO MUÑOZ, IVAN"
+      "campo": "ATLETICO JUVAL 10-01-2027 RIOGORDO CF Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial ATLETICO JUVAL ",
+      "arbitro": ""
     },
     {
-      "local": "C.D. CASABERMEJA",
+      "local": "ATLETICO JUVAL",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 18:15",
-      "visitante": "C.D. NERJA",
+      "fecha_hora": "",
+      "visitante": "RIOGORDO CF",
       "estado": "Programado",
-      "campo": "ARCHIDONA ATCO. - 71 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artific",
-      "arbitro": "RODRÍGUEZ MARTÍNEZ , MARÍA LAURA ARCHIDONA ATCO. - 71 20-12-2026 18:15 GUADALMAR C.D. \"A\" Archidona - La Pajarita Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRÍGUEZ MARTÍNEZ , MARÍA LAURA"
+      "campo": "A.D. ALMAYATE 10-01-2027 EF DE VELEZ FRANCISCO CASTEJON Vélez Málaga - La Ermita Campo Municipal (F11,F7) Hierba Artific",
+      "arbitro": ""
     },
     {
-      "local": "ARCHIDONA ATCO.",
+      "local": "A.D. ALMAYATE",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 19:30",
-      "visitante": "GUADALMAR C.D. \"A\"",
+      "fecha_hora": "",
+      "visitante": "EF DE VELEZ FRANCISCO CASTEJON",
       "estado": "Programado",
-      "campo": "EF DE VELEZ FRANCISCO CASTEJON 3 - 0 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-",
-      "arbitro": "ROMAN NAVAS, ADRIAN EF DE VELEZ FRANCISCO CASTEJON 3 - 0 20-12-2026 19:30 ATLETICO JUVAL Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial Árbitro: ROMAN NAVAS, ADRIAN"
+      "campo": "C.D. CHURRIANA 10-01-2027 C.D. TORROX Málaga - Alfredo Viñolo Campo Municipal - Churriana (F11,F7) Hierba Artificial C.D",
+      "arbitro": ""
     },
     {
-      "local": "EF DE VELEZ FRANCISCO CASTEJON",
+      "local": "C.D. CHURRIANA",
       "resultado": "VS",
-      "fecha_hora": "3 - 0 20-12-2026 19:30",
-      "visitante": "ATLETICO JUVAL",
+      "fecha_hora": "",
+      "visitante": "C.D. TORROX",
+      "estado": "Programado",
+      "campo": "C.D. NERJA 10-01-2027 C.D. FOOTFAY UNITED Nerja - Pepe Luís Bobadilla Campo Municipal - (F11-F7) Hierba Artificial C.D. ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. NERJA",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. FOOTFAY UNITED",
+      "estado": "Programado",
+      "campo": "C.D. VELEZ C.F. 1922 10-01-2027 C.D. CASABERMEJA Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificia",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. VELEZ C.F. 1922",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. CASABERMEJA",
+      "estado": "Programado",
+      "campo": "GUADALMAR C.D. \"A\" 10-01-2027 C. D. UNIÓN DEPORTIVA ROSARIO Málaga - Guadalmar Campo Municipal (F11-F7) Hierba Artificia",
+      "arbitro": ""
+    },
+    {
+      "local": "GUADALMAR C.D. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C. D. UNIÓN DEPORTIVA ROSARIO",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "TOTALAN ATLETICO 10-01-2027 ARCHIDONA ATCO. Totalán - Las Mimosas Campo Municipal (F11) Tierra",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "10-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "TOTALAN ATLETICO",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "ARCHIDONA ATCO.",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

@@ -1,75 +1,75 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 1",
-  "ultima_actualizacion": "24/12/2026 13:26",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
     {
-      "local": "C.D. TORREMOYA \"A\"",
+      "local": "BEZMILIANA C.ATL \"A\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 19:00",
-      "visitante": "A.D. ALMAYATE",
+      "fecha_hora": "",
+      "visitante": "C.D. TORREMOYA \"A\"",
       "estado": "Programado",
-      "campo": "LA CALA C.D. \"A\" 6 - 1 18-12-2026 19:00 CF JUVENTUD VELEÑO LA CANTERA \"A\" Rincón de la Victoria - José Ruíz Estadio Muni",
-      "arbitro": "MATEOS BRIALES, GUILLERMO LA CALA C.D. \"A\" 6 - 1 18-12-2026 19:00 CF JUVENTUD VELEÑO LA CANTERA \"A\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: MATEOS BRIALES, GUILLERMO"
-    },
-    {
-      "local": "LA CALA C.D. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "18-12-2026 19:30",
-      "visitante": "CF JUVENTUD VELEÑO LA CANTERA \"A\"",
-      "estado": "Programado",
-      "campo": "EL MORCHE RVO. \"A\" 2 - 7 18-12-2026 19:30 U.D. ALGARROBO \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa ",
-      "arbitro": "PELAEZ SANCHEZ, FRANCISCO JAVIER EL MORCHE RVO. \"A\" 2 - 7 18-12-2026 19:30 U.D. ALGARROBO \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa Hierba Artificial Árbitro: PELAEZ SANCHEZ, FRANCISCO JAVIER"
+      "campo": "EL MORCHE RVO. \"A\" 10-01-2027 LA CALA C.D. \"A\" Torrox Costa - Antonio González - Complejo Deportivo Santa Rosa Hierba Ar",
+      "arbitro": ""
     },
     {
       "local": "EL MORCHE RVO. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "U.D. ALGARROBO \"A\"",
+      "fecha_hora": "",
+      "visitante": "LA CALA C.D. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. E.F. JOSE SANTACRUZ \"A\" 2 - 8 19-12-2026 10:00 C.D. COSTA RINCÓN Vélez Málaga - Fernando Hierro Campo Municipal (F1",
-      "arbitro": "FERRER LUQUE, ALVARO C.D. E.F. JOSE SANTACRUZ \"A\" 2 - 8 19-12-2026 10:00 C.D. COSTA RINCÓN Vélez Málaga - Fernando Hierro Campo Municipal (F11,F7) Hierba Artificial Árbitro: FERRER LUQUE, ALVARO"
+      "campo": "CF JUVENTUD VELEÑO LA CANTERA \"A\" 10-01-2027 BENAMOCARRA U.D. Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hie",
+      "arbitro": ""
     },
     {
-      "local": "C.D. E.F. JOSE SANTACRUZ \"A\"",
+      "local": "CF JUVENTUD VELEÑO LA CANTERA \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "C.D. COSTA RINCÓN",
+      "fecha_hora": "",
+      "visitante": "BENAMOCARRA U.D.",
       "estado": "Programado",
-      "campo": "C.D. NERJA \"A\" 51 - 6 19-12-2026 10:00 BEZMILIANA C.ATL \"A\" Nerja - Pepe Luís Bobadilla Campo Municipal - (F11-F7) Hierb",
-      "arbitro": "RUIZ ZAMORA, ÁFRICA CONCEPCIÓN C.D. NERJA \"A\" 51 - 6 19-12-2026 10:00 BEZMILIANA C.ATL \"A\" Nerja - Pepe Luís Bobadilla Campo Municipal - (F11-F7) Hierba Artificial Árbitro: RUIZ ZAMORA, ÁFRICA CONCEPCIÓN"
+      "campo": "C.D. RINCON \"A\" 10-01-2027 C.D. BENAGALBON \"A\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierb",
+      "arbitro": ""
     },
     {
-      "local": "C.D. NERJA \"A\"",
+      "local": "C.D. RINCON \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 15:00",
-      "visitante": "BEZMILIANA C.ATL \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. BENAGALBON \"A\"",
       "estado": "Programado",
-      "campo": "EF DE VELEZ FRANCISCO CASTEJON \"A\" - 3 19-12-2026 15:00 FUTBOL BASE TORREÑO C.D. A.D. \"A\" Vélez Málaga - Vivar Téllez Es",
-      "arbitro": "PARADAS MAZUELA, GUILLERMO EF DE VELEZ FRANCISCO CASTEJON \"A\" - 3 19-12-2026 15:00 FUTBOL BASE TORREÑO C.D. A.D. \"A\" Vélez Málaga - Vivar Téllez Estadio Municipal (F11-F7) Hierba Artificial Árbitro: PARADAS MAZUELA, GUILLERMO"
+      "campo": "C.D. FARO DE TORROX 1994 \"A\" 10-01-2027 C.D. E.F. JOSE SANTACRUZ \"A\" Torrox - San Roque Campo Municipal (F11-F7) Hierba ",
+      "arbitro": ""
     },
     {
-      "local": "EF DE VELEZ FRANCISCO CASTEJON \"A\"",
+      "local": "C.D. FARO DE TORROX 1994 \"A\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:30",
+      "fecha_hora": "",
+      "visitante": "C.D. E.F. JOSE SANTACRUZ \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. COSTA RINCÓN 10-01-2027 C.D. NERJA \"A\" Rincón de la Victoria - Manuel Becerra Complejo Deportivo (F7) Hierba Artifi",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. COSTA RINCÓN",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. NERJA \"A\"",
+      "estado": "Programado",
+      "campo": "A.D. ALMAYATE 10-01-2027 EF DE VELEZ FRANCISCO CASTEJON \"A\" Vélez Málaga - La Ermita Campo Municipal (F11,F7) Hierba Art",
+      "arbitro": ""
+    },
+    {
+      "local": "A.D. ALMAYATE",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "EF DE VELEZ FRANCISCO CASTEJON \"A\"",
+      "estado": "Programado",
+      "campo": "U.D. ALGARROBO \"A\" 10-01-2027 FUTBOL BASE TORREÑO C.D. A.D. \"A\" Algarrobo - Algarrobo Campo Municipal (F11-F7) Hierba Ar",
+      "arbitro": ""
+    },
+    {
+      "local": "U.D. ALGARROBO \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
       "visitante": "FUTBOL BASE TORREÑO C.D. A.D. \"A\"",
-      "estado": "Programado",
-      "campo": "C.D. BENAGALBON \"A\" 18 - 2 20-12-2026 10:30 C.D. FARO DE TORROX 1994 \"A\" Rincón de la Victoria - Benagalbón Campo Munici",
-      "arbitro": "HERRERA JIMÉNEZ , RAÚL C.D. BENAGALBON \"A\" 18 - 2 20-12-2026 10:30 C.D. FARO DE TORROX 1994 \"A\" Rincón de la Victoria - Benagalbón Campo Municipal (F11, F7) Hierba Artificial Árbitro: HERRERA JIMÉNEZ , RAÚL"
-    },
-    {
-      "local": "C.D. BENAGALBON \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:00",
-      "visitante": "C.D. FARO DE TORROX 1994 \"A\"",
-      "estado": "Programado",
-      "campo": "BENAMOCARRA U.D. - 4 20-12-2026 12:00 C.D. RINCON \"A\" Benamocarra - Adolfo Alba Ruíz Campo Municipal (F11, F7) Hierba Ar",
-      "arbitro": "JIMENEZ GARCIA, BASILIO BENAMOCARRA U.D. - 4 20-12-2026 12:00 C.D. RINCON \"A\" Benamocarra - Adolfo Alba Ruíz Campo Municipal (F11, F7) Hierba Artificial Árbitro: JIMENEZ GARCIA, BASILIO"
-    },
-    {
-      "local": "BENAMOCARRA U.D.",
-      "resultado": "VS",
-      "fecha_hora": "- 4 20-12-2026 12:00",
-      "visitante": "C.D. RINCON \"A\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

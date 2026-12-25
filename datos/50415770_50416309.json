@@ -1,65 +1,65 @@
 {
   "nombre": "5ª Andaluza Prebenjamín (Málaga) - Grupo único",
-  "ultima_actualizacion": "24/12/2026 13:48",
+  "ultima_actualizacion": "25/12/2026 00:19",
   "partidos": [
     {
-      "local": "C.D. CORTIJILLO BAZAN",
+      "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 19:15",
-      "visitante": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F.",
+      "fecha_hora": "",
+      "visitante": "C.D. ALHAURINO",
       "estado": "Programado",
-      "campo": "C.D. PIZARRA ATLÉTICO C.F. - 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba ",
-      "arbitro": "PALOMO JIMENEZ, JUAN DAVID C.D. PIZARRA ATLÉTICO C.F. - 18-12-2026 19:15 PORTADA ALTA ATCO. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: PALOMO JIMENEZ, JUAN DAVID"
-    },
-    {
-      "local": "C.D. PIZARRA ATLÉTICO C.F.",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "PORTADA ALTA ATCO.",
-      "estado": "Programado",
-      "campo": "C.D. ATLÉTICO ALHAURÍN 3 - 10 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F1",
-      "arbitro": "GARCIA VARA, CRISTINA C.D. ATLÉTICO ALHAURÍN 3 - 10 19-12-2026 10:00 C.D. ATHLETIC DE COIN Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artificial Árbitro: GARCIA VARA, CRISTINA"
-    },
-    {
-      "local": "C.D. ATLÉTICO ALHAURÍN",
-      "resultado": "VS",
-      "fecha_hora": "3 - 10 19-12-2026 10:00",
-      "visitante": "C.D. ATHLETIC DE COIN",
-      "estado": "Programado",
-      "campo": "",
+      "campo": "C.D. RONDA 10-01-2027 C.D. ALBION FC ELITE AC Ronda - Ronda Ciudad Deportiva (F11) Hierba Artificial C.D. RONDA 10-01-20",
       "arbitro": ""
     },
     {
       "local": "C.D. RONDA",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 11:30",
-      "visitante": "Descansa",
+      "fecha_hora": "",
+      "visitante": "C.D. ALBION FC ELITE AC",
       "estado": "Programado",
-      "campo": "C.D. ALBION FC ELITE AC - 20-12-2026 11:30 C.D. FUTBOL ROMERAL MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial",
-      "arbitro": "ECH-CHAREF , MAHMOUD C.D. ALBION FC ELITE AC - 20-12-2026 11:30 C.D. FUTBOL ROMERAL MÁLAGA RFAF, CIUDAD DEPORTIVA (F7) Hierba Artificial Árbitro: ECH-CHAREF , MAHMOUD"
+      "campo": "C.D. FUTBOL ROMERAL 10-01-2027 C.D. ATLÉTICO ALHAURÍN Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial C.D",
+      "arbitro": ""
     },
     {
-      "local": "C.D. ALBION FC ELITE AC",
+      "local": "C.D. FUTBOL ROMERAL",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:30",
-      "visitante": "C.D. FUTBOL ROMERAL",
+      "fecha_hora": "",
+      "visitante": "C.D. ATLÉTICO ALHAURÍN",
       "estado": "Programado",
-      "campo": "PUERTO DE LA TORRE LOS MORALES 1 - 35 20-12-2026 12:30 ARRIATE C.D. A.D. Málaga - Ángel Martos Luque Campo Municipal (F1",
-      "arbitro": "ROMERA MARTINEZ, JUAN BORJA PUERTO DE LA TORRE LOS MORALES 1 - 35 20-12-2026 12:30 ARRIATE C.D. A.D. Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: ROMERA MARTINEZ, JUAN BORJA"
+      "campo": "C.D. ATHLETIC DE COIN 10-01-2027 PUERTO DE LA TORRE LOS MORALES Coín - Ntra Sra de la Fuensanta Campo Municipal (F11,F7)",
+      "arbitro": ""
     },
     {
-      "local": "PUERTO DE LA TORRE LOS MORALES",
+      "local": "C.D. ATHLETIC DE COIN",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 13:00",
-      "visitante": "ARRIATE C.D. A.D.",
+      "fecha_hora": "",
+      "visitante": "PUERTO DE LA TORRE LOS MORALES",
       "estado": "Programado",
-      "campo": "C.D. ALHAURINO 7 - 6 20-12-2026 13:00 LAURO C.D. Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba",
-      "arbitro": "ROSALES CORTES, CRISTIAN JESUS C.D. ALHAURINO 7 - 6 20-12-2026 13:00 LAURO C.D. Alhaurín El Grande - Miguel Fijones Campo Municipal anexo - (F7) Hierba Artificial Árbitro: ROSALES CORTES, CRISTIAN JESUS"
+      "campo": "ARRIATE C.D. A.D. 10-01-2027 C.D. PIZARRA ATLÉTICO C.F. Setenil de las Bodegas - Campo Municipal (F11-F7) Hierba Artific",
+      "arbitro": ""
     },
     {
-      "local": "C.D. ALHAURINO",
+      "local": "ARRIATE C.D. A.D.",
       "resultado": "VS",
-      "fecha_hora": "7 - 6 20-12-2026 13:00",
+      "fecha_hora": "",
+      "visitante": "C.D. PIZARRA ATLÉTICO C.F.",
+      "estado": "Programado",
+      "campo": "PORTADA ALTA ATCO. 10-01-2027 C.D. CORTIJILLO BAZAN Málaga - José Gallardo Campo Municipal (F7) Hierba Artificial PORTAD",
+      "arbitro": ""
+    },
+    {
+      "local": "PORTADA ALTA ATCO.",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. CORTIJILLO BAZAN",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "Descansa",
+      "resultado": "VS",
+      "fecha_hora": "",
       "visitante": "LAURO C.D.",
       "estado": "Programado",
       "campo": "",

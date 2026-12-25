@@ -1,56 +1,56 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 2",
-  "ultima_actualizacion": "24/12/2026 13:32",
+  "ultima_actualizacion": "25/12/2026 00:03",
   "partidos": [
-    {
-      "local": "UNIÓN DEPORTIVA FUENTE DE PIEDRA C.F.",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 19:15",
-      "visitante": "CD VILLANUEVA DE LA CONCEPCION",
-      "estado": "Programado",
-      "campo": "CD RACING MALAGUEÑO 9 - 4 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hi",
-      "arbitro": "PINILLA MOLINA, FERNANDO LUIS CD RACING MALAGUEÑO 9 - 4 19-12-2026 19:15 ALMARGEN UNION DVA C.D. Málaga - Cortijillo Bazán Campo Municipal (F11-F7) Hierba Artificial Árbitro: PINILLA MOLINA, FERNANDO LUIS"
-    },
-    {
-      "local": "CD RACING MALAGUEÑO",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:00",
-      "visitante": "ALMARGEN UNION DVA C.D.",
-      "estado": "Programado",
-      "campo": "SAN JULIAN ATLÉTICO 3 - 2 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "RODRIGUEZ GUERRERO, SANTIAGO SAN JULIAN ATLÉTICO 3 - 2 20-12-2026 12:00 C.D. MOLLINA Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO"
-    },
     {
       "local": "SAN JULIAN ATLÉTICO",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 17:30",
-      "visitante": "C.D. MOLLINA",
+      "fecha_hora": "",
+      "visitante": "UNIÓN DEPORTIVA FUENTE DE PIEDRA C.F.",
       "estado": "Programado",
-      "campo": "C.F. UNION DEPORTIVA ALAMEDA 4 - 5 20-12-2026 17:30 UNIÓN DEPORTIVA TAPIA Alameda - Antonio Soriano Melero Campo Municip",
-      "arbitro": "MORALES MUÑOZ , ADRIAN C.F. UNION DEPORTIVA ALAMEDA 4 - 5 20-12-2026 17:30 UNIÓN DEPORTIVA TAPIA Alameda - Antonio Soriano Melero Campo Municipal (F11,F7) Hierba Artificial Árbitro: MORALES MUÑOZ , ADRIAN"
+      "campo": "CD VILLANUEVA DE LA CONCEPCION 10-01-2027 CLUB DEPORTIVO MALAGA ATHLETIC 2026 Villanueva de la Concepción - José Manuel ",
+      "arbitro": ""
     },
     {
-      "local": "C.F. UNION DEPORTIVA ALAMEDA",
+      "local": "CD VILLANUEVA DE LA CONCEPCION",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 18:30",
-      "visitante": "UNIÓN DEPORTIVA TAPIA",
+      "fecha_hora": "",
+      "visitante": "CLUB DEPORTIVO MALAGA ATHLETIC 2026",
       "estado": "Programado",
-      "campo": "CLUB DEPORTIVO MALAGA ATHLETIC 2026 3 - 1 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municip",
-      "arbitro": "RAMOS RUIZ, MIGUEL ANGEL CLUB DEPORTIVO MALAGA ATHLETIC 2026 3 - 1 20-12-2026 18:30 CD CUEVAS BAJAS ATLÉTICO Málaga - José Gallardo Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMOS RUIZ, MIGUEL ANGEL"
+      "campo": "CD CUEVAS BAJAS ATLÉTICO 10-01-2027 C.F. UNION DEPORTIVA ALAMEDA Cuevas Bajas - Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
-      "local": "CLUB DEPORTIVO MALAGA ATHLETIC 2026",
+      "local": "CD CUEVAS BAJAS ATLÉTICO",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 19:30",
-      "visitante": "CD CUEVAS BAJAS ATLÉTICO",
+      "fecha_hora": "",
+      "visitante": "C.F. UNION DEPORTIVA ALAMEDA",
       "estado": "Programado",
-      "campo": "MARBELLA BALOMPIE ATCO DE C.D. \"B\" 24 - 5 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Poli",
-      "arbitro": "SANTAMARIA MONTALBAN, CHRISTIAN MARBELLA BALOMPIE ATCO DE C.D. \"B\" 24 - 5 20-12-2026 19:30 U.D. SANTA ROSALIA MAQUEDA Marbella - Santa María Chapas Polideportivo (F11-F7) Hierba Artificial Árbitro: SANTAMARIA MONTALBAN, CHRISTIAN"
+      "campo": "UNIÓN DEPORTIVA TAPIA 10-01-2027 CD RACING MALAGUEÑO Vva Tapia - Campo Municipal Alvaro Moreno Hierba Artificial UNIÓN D",
+      "arbitro": ""
     },
     {
-      "local": "MARBELLA BALOMPIE ATCO DE C.D. \"B\"",
+      "local": "UNIÓN DEPORTIVA TAPIA",
       "resultado": "VS",
-      "fecha_hora": "24 - 5 20-12-2026 19:30",
+      "fecha_hora": "",
+      "visitante": "CD RACING MALAGUEÑO",
+      "estado": "Programado",
+      "campo": "ALMARGEN UNION DVA C.D. 10-01-2027 MARBELLA BALOMPIE ATCO DE C.D. \"B\" Almargen - Almargen Campo Municipal (F11,F7) Hierb",
+      "arbitro": ""
+    },
+    {
+      "local": "ALMARGEN UNION DVA C.D.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "MARBELLA BALOMPIE ATCO DE C.D. \"B\"",
+      "estado": "Programado",
+      "campo": "C.D. MOLLINA 10-01-2027 U.D. SANTA ROSALIA MAQUEDA Mollina - Las Acacias Campo Municipal (F11-F7) Hierba Artificial C.D.",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. MOLLINA",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
       "visitante": "U.D. SANTA ROSALIA MAQUEDA",
       "estado": "Programado",
       "campo": "",

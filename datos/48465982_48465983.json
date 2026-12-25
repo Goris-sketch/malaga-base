@@ -1,75 +1,75 @@
 {
   "nombre": "2ª Andaluza Alevín (Málaga) - Grupo Único",
-  "ultima_actualizacion": "24/12/2026 13:26",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
-    {
-      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO",
-      "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:15",
-      "visitante": "C.D. TIRO PICHON",
-      "estado": "Programado",
-      "campo": "C.D. RINCON 5 - 2 18-12-2026 18:15 C.D. E.F. JOSE SANTACRUZ Rincón de la Victoria - Francisco Romero Estadio Municipal (",
-      "arbitro": "RODRIGUEZ GUERRERO, SANTIAGO C.D. RINCON 5 - 2 18-12-2026 18:15 C.D. E.F. JOSE SANTACRUZ Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: RODRIGUEZ GUERRERO, SANTIAGO"
-    },
-    {
-      "local": "C.D. RINCON",
-      "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:30",
-      "visitante": "C.D. E.F. JOSE SANTACRUZ",
-      "estado": "Programado",
-      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 3 - 5 18-12-2026 18:30 MALAKA C.F. A.D. Benalmádena Pueblo Ramón Rico - C",
-      "arbitro": "GONZALEZ ROMERO, ALVARO C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 3 - 5 18-12-2026 18:30 MALAKA C.F. A.D. Benalmádena Pueblo Ramón Rico - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ ROMERO, ALVARO"
-    },
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:45",
-      "visitante": "MALAKA C.F. A.D.",
-      "estado": "Programado",
-      "campo": "C.D. FUTBOL ROMERAL 3 - 18-12-2026 18:45 C.D. ESTEPONA FUTBOL BASE Málaga - El Romeral Campo Municipal (F11-F7) Hierba A",
-      "arbitro": "GONZALEZ FERNANDEZ, ESTHER C.D. FUTBOL ROMERAL 3 - 18-12-2026 18:45 C.D. ESTEPONA FUTBOL BASE Málaga - El Romeral Campo Municipal (F11-F7) Hierba Artificial Árbitro: GONZALEZ FERNANDEZ, ESTHER"
-    },
-    {
-      "local": "C.D. FUTBOL ROMERAL",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:30",
-      "visitante": "C.D. ESTEPONA FUTBOL BASE",
-      "estado": "Programado",
-      "campo": "ANTEQUERA C.F. S.A.D. 3 - 8 19-12-2026 10:30 CP MIJAS LAS LAGUNAS \"A\" Antequera - Ciudad de Antequera Campo Municipal (F",
-      "arbitro": "PEREZ GONZALEZ, DANIEL ANTEQUERA C.F. S.A.D. 3 - 8 19-12-2026 10:30 CP MIJAS LAS LAGUNAS \"A\" Antequera - Ciudad de Antequera Campo Municipal (F11-F7) Hierba Artificial Árbitro: PEREZ GONZALEZ, DANIEL"
-    },
-    {
-      "local": "ANTEQUERA C.F. S.A.D.",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 11:00",
-      "visitante": "CP MIJAS LAS LAGUNAS \"A\"",
-      "estado": "Programado",
-      "campo": "MALAGA C.F. S.A.D. 0 - 1 19-12-2026 11:00 MARBELLA F.C. Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artificial",
-      "arbitro": "PINILLA MOLINA, VALENTIN MALAGA C.F. S.A.D. 0 - 1 19-12-2026 11:00 MARBELLA F.C. Málaga - Ciudad Deportiva Málaga CF - Campo 5 Hierba Artificial Árbitro: PINILLA MOLINA, VALENTIN"
-    },
-    {
-      "local": "MALAGA C.F. S.A.D.",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 12:10",
+      "fecha_hora": "",
       "visitante": "MARBELLA F.C.",
       "estado": "Programado",
-      "campo": "CD UD DOS HERMANAS SAN ANDRES \"A\" 3 - 0 19-12-2026 12:10 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - El Duende Campo Municip",
-      "arbitro": "SANCHEZ ALCANTARA, PEDRO TOMAS CD UD DOS HERMANAS SAN ANDRES \"A\" 3 - 0 19-12-2026 12:10 PTO.MALAGUEÑO CDAD.JARDIN G.I. Málaga - El Duende Campo Municipal (F11-F7) Hierba Artificial Árbitro: SANCHEZ ALCANTARA, PEDRO TOMAS"
+      "campo": "PTO.MALAGUEÑO CDAD.JARDIN G.I. 10-01-2027 MALAGA C.F. S.A.D. Málaga - Ciudad Jardín J. Torralba Campo Municipal (F11-F7)",
+      "arbitro": ""
     },
     {
-      "local": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
+      "local": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 13:00",
-      "visitante": "PTO.MALAGUEÑO CDAD.JARDIN G.I.",
+      "fecha_hora": "",
+      "visitante": "MALAGA C.F. S.A.D.",
       "estado": "Programado",
-      "campo": "C.D. EL PALO FÚTBOL CLUB 2 - 1 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. Málaga - Nuevo San Ignacio Campo Muni",
-      "arbitro": "LOPEZ GALLARDO, ANGEL C.D. EL PALO FÚTBOL CLUB 2 - 1 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. Málaga - Nuevo San Ignacio Campo Municipal (F7) Hierba Artificial Árbitro: LOPEZ GALLARDO, ANGEL"
+      "campo": "C.D. E.F. JOSE SANTACRUZ 10-01-2027 CD UD DOS HERMANAS SAN ANDRES \"A\" Vélez Málaga - Fernando Hierro Campo Municipal (F1",
+      "arbitro": ""
     },
     {
-      "local": "C.D. EL PALO FÚTBOL CLUB",
+      "local": "C.D. E.F. JOSE SANTACRUZ",
       "resultado": "VS",
-      "fecha_hora": "2 - 1 19-12-2026 13:00",
-      "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F.",
+      "fecha_hora": "",
+      "visitante": "CD UD DOS HERMANAS SAN ANDRES \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ESTEPONA FUTBOL BASE 10-01-2027 C.D. RINCON Estepona - Francisco Muñoz Pérez Estadio Municipal (F11,F7) Hierba Arti",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ESTEPONA FUTBOL BASE",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. RINCON",
+      "estado": "Programado",
+      "campo": "C.D. JUVENTUD DE TORREMOLINOS C.F. 10-01-2027 C.D. FUTBOL ROMERAL Torremolinos - Ciudad de Torremolinos Complejo Deporti",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. JUVENTUD DE TORREMOLINOS C.F.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. FUTBOL ROMERAL",
+      "estado": "Programado",
+      "campo": "C.D. TIRO PICHON 10-01-2027 C.D. EL PALO FÚTBOL CLUB Málaga - Tiro Pichón Campo Municipal (F11-F7) Hierba Artificial C.D",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. TIRO PICHON",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. EL PALO FÚTBOL CLUB",
+      "estado": "Programado",
+      "campo": "CP MIJAS LAS LAGUNAS \"A\" 10-01-2027 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hier",
+      "arbitro": ""
+    },
+    {
+      "local": "CP MIJAS LAS LAGUNAS \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO",
+      "estado": "Programado",
+      "campo": "MALAKA C.F. A.D. 10-01-2027 ANTEQUERA C.F. S.A.D. Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial MALAKA C.F.",
+      "arbitro": ""
+    },
+    {
+      "local": "MALAKA C.F. A.D.",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "ANTEQUERA C.F. S.A.D.",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

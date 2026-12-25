@@ -1,75 +1,75 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 8",
-  "ultima_actualizacion": "24/12/2026 13:27",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
     {
-      "local": "U.D. SANTA ROSALIA MAQUEDA \"B\"",
+      "local": "PUERTO DE LA TORRE LOS MORALES \"C\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 17:30",
-      "visitante": "LAURO C.D. \"B\"",
+      "fecha_hora": "",
+      "visitante": "U.D. SANTA ROSALIA MAQUEDA \"B\"",
       "estado": "Programado",
-      "campo": "ATLETICO ESTACION \"C\" 1 - 3 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal",
-      "arbitro": "AGUILAR PEREZ, SERGIO ATLETICO ESTACION \"C\" 1 - 3 18-12-2026 17:30 C.D. PIZARRA ATLÉTICO C.F. \"B\" Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba Artificial Árbitro: AGUILAR PEREZ, SERGIO"
+      "campo": "LAURO C.D. \"B\" 10-01-2027 ATLETICO ESTACION \"C\" Alhaurín de la Torre - El Pinar Campo Municipal (F11-F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
-      "local": "ATLETICO ESTACION \"C\"",
+      "local": "LAURO C.D. \"B\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 18:00",
-      "visitante": "C.D. PIZARRA ATLÉTICO C.F. \"B\"",
+      "fecha_hora": "",
+      "visitante": "ATLETICO ESTACION \"C\"",
       "estado": "Programado",
-      "campo": "MORTADELO U.D. \"B\" 6 - 1 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F",
-      "arbitro": "REYES LASTRA, CARLOS MORTADELO U.D. \"B\" 6 - 1 18-12-2026 18:00 ROMA LUZ C.F. \"A\" Málaga - Guillermo Rodríguez Barciela Campo Municipal (F11-F7) Hierba Artificial Árbitro: REYES LASTRA, CARLOS"
+      "campo": "C.D. PIZARRA ATLÉTICO C.F. \"B\" 10-01-2027 C.D. ALBION FC ELITE AC \"A\" Pizarra - La Fuensanta Campo Municipal (F11-F7) Hi",
+      "arbitro": ""
     },
     {
-      "local": "MORTADELO U.D. \"B\"",
+      "local": "C.D. PIZARRA ATLÉTICO C.F. \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "ROMA LUZ C.F. \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. ALBION FC ELITE AC \"A\"",
       "estado": "Programado",
-      "campo": "C.D. CONEJITO DE MALAGA \"B\" 0 - 1 19-12-2026 10:00 ATLETICO SAN JULIAN \"C\" Málaga - Guadaljaire Campo Municipal (F7) Hie",
-      "arbitro": "GONZALEZ CABRERA, IGNACIO C.D. CONEJITO DE MALAGA \"B\" 0 - 1 19-12-2026 10:00 ATLETICO SAN JULIAN \"C\" Málaga - Guadaljaire Campo Municipal (F7) Hierba Artificial Árbitro: GONZALEZ CABRERA, IGNACIO"
+      "campo": "C.D. ATLÉTICO ALHAURÍN 10-01-2027 C.D. ATHLETIC PUERTA BLANCA \"A\" Alhaurín de la Torre - El Pinar Campo Municipal (F11-F",
+      "arbitro": ""
     },
     {
-      "local": "C.D. CONEJITO DE MALAGA \"B\"",
+      "local": "C.D. ATLÉTICO ALHAURÍN",
       "resultado": "VS",
-      "fecha_hora": "0 - 1 19-12-2026 10:00",
-      "visitante": "ATLETICO SAN JULIAN \"C\"",
+      "fecha_hora": "",
+      "visitante": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. ATHLETIC DE COIN \"B\" 10-01-2027 C.D. CONEJITO DE MALAGA \"B\" Coín - Ntra Sra de la Fuensanta Campo Municipal (F11,F7",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. ATHLETIC DE COIN \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. CONEJITO DE MALAGA \"B\"",
+      "estado": "Programado",
+      "campo": "ATLETICO SAN JULIAN \"C\" 10-01-2027 CARTAMA C.D. \"B\" Málaga - San Julián Campo Municipal (F11-F7) Hierba Artificial ATLET",
+      "arbitro": ""
+    },
+    {
+      "local": "ATLETICO SAN JULIAN \"C\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "CARTAMA C.D. \"B\"",
+      "estado": "Programado",
+      "campo": "ALHAURIN DE LA TORRE C.F. \"D\" 10-01-2027 MORTADELO U.D. \"B\" Alhaurín de la Torre - Carranque Campo Municipal (F7) Hierba",
+      "arbitro": ""
+    },
+    {
+      "local": "ALHAURIN DE LA TORRE C.F. \"D\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "MORTADELO U.D. \"B\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "PUERTO DE LA TORRE LOS MORALES \"C\"",
+      "local": "Descansa",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:30",
-      "visitante": "Descansa",
-      "estado": "Programado",
-      "campo": "CARTAMA C.D. \"B\" - 0 20-12-2026 10:30 ALHAURIN DE LA TORRE C.F. \"D\" Málaga - José Villegas Campo Municipal (F11-F7) Hier",
-      "arbitro": "RAMIREZ VICARIO, ANGEL CARTAMA C.D. \"B\" - 0 20-12-2026 10:30 ALHAURIN DE LA TORRE C.F. \"D\" Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RAMIREZ VICARIO, ANGEL"
-    },
-    {
-      "local": "CARTAMA C.D. \"B\"",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 11:15",
-      "visitante": "ALHAURIN DE LA TORRE C.F. \"D\"",
-      "estado": "Programado",
-      "campo": "C.D. ALBION FC ELITE AC \"A\" 11 - 2 20-12-2026 11:15 C.D. ATLÉTICO ALHAURÍN MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba",
-      "arbitro": "SANTILLANA LOPEZ, CARLOS C.D. ALBION FC ELITE AC \"A\" 11 - 2 20-12-2026 11:15 C.D. ATLÉTICO ALHAURÍN MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: SANTILLANA LOPEZ, CARLOS"
-    },
-    {
-      "local": "C.D. ALBION FC ELITE AC \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 13:00",
-      "visitante": "C.D. ATLÉTICO ALHAURÍN",
-      "estado": "Programado",
-      "campo": "C.D. ATHLETIC PUERTA BLANCA \"A\" - 6 20-12-2026 13:00 C.D. ATHLETIC DE COIN \"B\" Málaga - José Gámez Villalba Campo Munici",
-      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. ATHLETIC PUERTA BLANCA \"A\" - 6 20-12-2026 13:00 C.D. ATHLETIC DE COIN \"B\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
-    },
-    {
-      "local": "C.D. ATHLETIC PUERTA BLANCA \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "- 6 20-12-2026 13:00",
-      "visitante": "C.D. ATHLETIC DE COIN \"B\"",
+      "fecha_hora": "",
+      "visitante": "ROMA LUZ C.F. \"A\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

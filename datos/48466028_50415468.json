@@ -1,57 +1,57 @@
 {
   "nombre": "4ª Andaluza Prebenjamín (Málaga) - Grupo 5",
-  "ultima_actualizacion": "24/12/2026 13:48",
+  "ultima_actualizacion": "25/12/2026 00:19",
   "partidos": [
     {
-      "local": "PEÑA COMPADRES",
+      "local": "UNION DEPORTIVA ESTEPONENSE \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "C.D. ATHLETIC CLUB FUENGIROLA",
+      "fecha_hora": "",
+      "visitante": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
       "estado": "Programado",
-      "campo": "C.D. ATLETICO BENAMIEL C.F. \"B\" 0 - 19-12-2026 10:00 NUEVA ANDALUCIA C.E.S. \"A\" Benalmádena - El Tomillar Campo Municipa",
-      "arbitro": "PRIETO ADAMUZ , AITOR C.D. ATLETICO BENAMIEL C.F. \"B\" 0 - 19-12-2026 10:00 NUEVA ANDALUCIA C.E.S. \"A\" Benalmádena - El Tomillar Campo Municipal (F11-F7) Hierba Artificial Árbitro: PRIETO ADAMUZ , AITOR"
+      "campo": "NUEVA ANDALUCIA C.E.S. \"A\" 10-01-2027 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Marbella - San Pedro Estadio Municipal (F11",
+      "arbitro": ""
     },
     {
-      "local": "C.D. ATLETICO BENAMIEL C.F. \"B\"",
+      "local": "NUEVA ANDALUCIA C.E.S. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "NUEVA ANDALUCIA C.E.S. \"A\"",
+      "fecha_hora": "",
+      "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\"",
       "estado": "Programado",
-      "campo": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" - 19-12-2026 10:00 C.D. VAZQUEZ CULTURAL Torremolinos - Ciudad de Torremolinos Co",
-      "arbitro": "MARTINEZ ZARVANSKI, VÍCTOR C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" - 19-12-2026 10:00 C.D. VAZQUEZ CULTURAL Torremolinos - Ciudad de Torremolinos Complejo Deportivo Municipal (F7) Hierba Artificial Árbitro: MARTINEZ ZARVANSKI, VÍCTOR"
+      "campo": "C.D. VAZQUEZ CULTURAL 10-01-2027 C.D. MIJAS \"A\" Marbella - Carlos Sánchez Navarro Campo Municipal (F11-F7) Hierba Artifi",
+      "arbitro": ""
     },
     {
-      "local": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\"",
+      "local": "C.D. VAZQUEZ CULTURAL",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:15",
-      "visitante": "C.D. VAZQUEZ CULTURAL",
+      "fecha_hora": "",
+      "visitante": "C.D. MIJAS \"A\"",
       "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" 25 - 1 19-12-2026 17:15 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Las Lagunas Ciuda",
-      "arbitro": "CRUZ ESPINOSA, GUILLERMO CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" 25 - 1 19-12-2026 17:15 C.D. ESTEPONA FUTBOL BASE \"B\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba Artificial Árbitro: CRUZ ESPINOSA, GUILLERMO"
+      "campo": "C.D. LAS CHAPAS FUTBOL 10-01-2027 CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\" Marbella - Santa María de Las Chapas Polidepo",
+      "arbitro": ""
     },
     {
-      "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",
+      "local": "C.D. LAS CHAPAS FUTBOL",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 10:00",
-      "visitante": "C.D. ESTEPONA FUTBOL BASE \"B\"",
+      "fecha_hora": "",
+      "visitante": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS \"B\"",
       "estado": "Programado",
-      "campo": "C.D. MIJAS \"A\" - 20-12-2026 10:00 C.D. LAS CHAPAS FUTBOL Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artific",
-      "arbitro": "RUEDA VARGAS, JUAN MARCOS C.D. MIJAS \"A\" - 20-12-2026 10:00 C.D. LAS CHAPAS FUTBOL Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial Árbitro: RUEDA VARGAS, JUAN MARCOS"
+      "campo": "C.D. ESTEPONA FUTBOL BASE \"B\" 10-01-2027 PEÑA COMPADRES Estepona - San Fernando Campo Municipal (F11,F7) Hierba Artifici",
+      "arbitro": ""
     },
     {
-      "local": "C.D. MIJAS \"A\"",
+      "local": "C.D. ESTEPONA FUTBOL BASE \"B\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 11:30",
-      "visitante": "C.D. LAS CHAPAS FUTBOL",
+      "fecha_hora": "",
+      "visitante": "PEÑA COMPADRES",
       "estado": "Programado",
-      "campo": "UNION MANILVA C.F. C.D. \"B\" - 20-12-2026 11:30 UNION DEPORTIVA ESTEPONENSE \"A\" Manilva - Las Viñas Campo Municipal (F11-",
-      "arbitro": "PIMENTEL AVILES, JOSE MARIA UNION MANILVA C.F. C.D. \"B\" - 20-12-2026 11:30 UNION DEPORTIVA ESTEPONENSE \"A\" Manilva - Las Viñas Campo Municipal (F11-F7) Hierba Artificial Árbitro: PIMENTEL AVILES, JOSE MARIA"
+      "campo": "C.D. ATHLETIC CLUB FUENGIROLA 10-01-2027 UNION MANILVA C.F. C.D. \"B\" Fuengirola - Suel Campo Municipal (F11-F7) Hierba A",
+      "arbitro": ""
     },
     {
-      "local": "UNION MANILVA C.F. C.D. \"B\"",
+      "local": "C.D. ATHLETIC CLUB FUENGIROLA",
       "resultado": "VS",
-      "fecha_hora": "- 20-12-2026 11:30",
-      "visitante": "UNION DEPORTIVA ESTEPONENSE \"A\"",
+      "fecha_hora": "10-01-2027",
+      "visitante": "UNION MANILVA C.F. C.D. \"B\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

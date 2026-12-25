@@ -1,75 +1,75 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 4",
-  "ultima_actualizacion": "24/12/2026 13:27",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
     {
-      "local": "C.D. U.D. DOS HERMANAS SAN ANDRES \"A\"",
+      "local": "BEZMILIANA C.ATL \"B\"",
       "resultado": "VS",
-      "fecha_hora": "18-12-2026 17:30",
-      "visitante": "C.D. CARLINDA \"B\"",
+      "fecha_hora": "",
+      "visitante": "LA CALA C.D. \"B\"",
       "estado": "Programado",
-      "campo": "LA CALA C.D. \"B\" 4 - 1 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) H",
-      "arbitro": "GARCIA GIL, PABLO BRUNO LA CALA C.D. \"B\" 4 - 1 18-12-2026 17:30 ROMA LUZ C.F. \"D\" Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
+      "campo": "PUERTO DE LA TORRE LOS MORALES \"B\" 10-01-2027 SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" Málaga - Ángel Martos Luque Campo Muni",
+      "arbitro": ""
     },
     {
-      "local": "LA CALA C.D. \"B\"",
+      "local": "PUERTO DE LA TORRE LOS MORALES \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:00",
-      "visitante": "ROMA LUZ C.F. \"D\"",
+      "fecha_hora": "",
+      "visitante": "SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\"",
       "estado": "Programado",
-      "campo": "C.D. RINCON \"B\" 10 - 2 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municip",
-      "arbitro": "GARCIA GIL, PABLO BRUNO C.D. RINCON \"B\" 10 - 2 19-12-2026 10:00 C.D. FUTBOL ROMERAL \"E\" Rincón de la Victoria - Francisco Romero Estadio Municipal (F11,F7) Hierba Artificial Árbitro: GARCIA GIL, PABLO BRUNO"
+      "campo": "JUVAL ATLETICO \"B\" 10-01-2027 C.D. ATHLETIC PUERTA BLANCA \"B\" Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Ar",
+      "arbitro": ""
     },
     {
-      "local": "C.D. RINCON \"B\"",
+      "local": "JUVAL ATLETICO \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 16:00",
-      "visitante": "C.D. FUTBOL ROMERAL \"E\"",
-      "estado": "Programado",
-      "campo": "SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" 5 - 7 19-12-2026 16:00 JUVAL ATLETICO \"B\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hie",
-      "arbitro": "PARDO COTO, DANIEL SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\" 5 - 7 19-12-2026 16:00 JUVAL ATLETICO \"B\" MÁLAGA RFAF, CIUDAD DEPORTIVA (F11,F7) Hierba Artificial Árbitro: PARDO COTO, DANIEL"
-    },
-    {
-      "local": "SECCIÓN DEPORTIVA FUNDACIÓN MCF \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 16:20",
-      "visitante": "JUVAL ATLETICO \"B\"",
-      "estado": "Programado",
-      "campo": "FUTBOL BASE TORREÑO C.D. A.D. \"B\" - 5 19-12-2026 16:20 BEZMILIANA C.ATL \"B\" Vélez Málaga - Juan Manuel Azuaga Campo Muni",
-      "arbitro": "AYOUCHI ROBIO, MOHAMED FUTBOL BASE TORREÑO C.D. A.D. \"B\" - 5 19-12-2026 16:20 BEZMILIANA C.ATL \"B\" Vélez Málaga - Juan Manuel Azuaga Campo Municipal (F11,F7) Hierba Artificial Árbitro: AYOUCHI ROBIO, MOHAMED"
-    },
-    {
-      "local": "FUTBOL BASE TORREÑO C.D. A.D. \"B\"",
-      "resultado": "VS",
-      "fecha_hora": "- 5 19-12-2026 16:20",
-      "visitante": "BEZMILIANA C.ATL \"B\"",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. ATHLETIC PUERTA BLANCA \"B\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "C.D. CONEJITO DE MALAGA \"C\"",
+      "local": "EF DE VELEZ FRANCISCO CASTEJON \"B\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 12:30",
-      "visitante": "C.D. TORREMOYA \"B\"",
+      "fecha_hora": "",
+      "visitante": "C.D. CONEJITO DE MALAGA \"C\"",
       "estado": "Programado",
-      "campo": "PUERTO DE LA TORRE LOS MORALES \"B\" 05 - 2 20-12-2026 12:30 U.D.ALGARROBO \"B\" Málaga - Ángel Martos Luque Campo Municipal",
-      "arbitro": "CORREDERA MARTÍN , DARÍO PUERTO DE LA TORRE LOS MORALES \"B\" 05 - 2 20-12-2026 12:30 U.D.ALGARROBO \"B\" Málaga - Ángel Martos Luque Campo Municipal (F11,F7) Hierba Artificial Árbitro: CORREDERA MARTÍN , DARÍO"
+      "campo": "C.D. TORREMOYA \"B\" 10-01-2027 C.D. RINCON \"B\" Vélez Málaga - Benajarafe Campo Municipal (F11,F7) Hierba Artificial C.D. ",
+      "arbitro": ""
     },
     {
-      "local": "PUERTO DE LA TORRE LOS MORALES \"B\"",
+      "local": "C.D. TORREMOYA \"B\"",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 13:00",
-      "visitante": "U.D.ALGARROBO \"B\"",
+      "fecha_hora": "",
+      "visitante": "C.D. RINCON \"B\"",
       "estado": "Programado",
-      "campo": "C.D. ATHLETIC PUERTA BLANCA \"B\" 0 - 2 20-12-2026 13:00 EF DE VELEZ FRANCISCO CASTEJON \"B\" Málaga - José Gámez Villalba C",
-      "arbitro": "RUBIO RIVERA, FRANCISCO JAVIER C.D. ATHLETIC PUERTA BLANCA \"B\" 0 - 2 20-12-2026 13:00 EF DE VELEZ FRANCISCO CASTEJON \"B\" Málaga - José Gámez Villalba Campo Municipal (F11-F7) Hierba Artificial Árbitro: RUBIO RIVERA, FRANCISCO JAVIER"
+      "campo": "C.D. FUTBOL ROMERAL \"E\" 10-01-2027 C.D. U.D. DOS HERMANAS SAN ANDRES \"A\" Málaga - El Romeral Campo Municipal (F11-F7) Hi",
+      "arbitro": ""
     },
     {
-      "local": "C.D. ATHLETIC PUERTA BLANCA \"B\"",
+      "local": "C.D. FUTBOL ROMERAL \"E\"",
       "resultado": "VS",
-      "fecha_hora": "0 - 2 20-12-2026 13:00",
-      "visitante": "EF DE VELEZ FRANCISCO CASTEJON \"B\"",
+      "fecha_hora": "",
+      "visitante": "C.D. U.D. DOS HERMANAS SAN ANDRES \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. CARLINDA \"B\" 10-01-2027 FUTBOL BASE TORREÑO C.D. A.D. \"B\" Málaga - Carlinda Campo Municipal (F11-F7) Hierba Artific",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. CARLINDA \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "FUTBOL BASE TORREÑO C.D. A.D. \"B\"",
+      "estado": "Programado",
+      "campo": "U.D.ALGARROBO \"B\" 10-01-2027 ROMA LUZ C.F. \"D\" Algarrobo - Algarrobo Campo Municipal (F11-F7) Hierba Artificial U.D.ALGA",
+      "arbitro": ""
+    },
+    {
+      "local": "U.D.ALGARROBO \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "ROMA LUZ C.F. \"D\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

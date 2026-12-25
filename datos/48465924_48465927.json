@@ -1,66 +1,66 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 3",
-  "ultima_actualizacion": "24/12/2026 13:32",
+  "ultima_actualizacion": "25/12/2026 00:03",
   "partidos": [
     {
-      "local": "U.D. SAN PEDRO",
+      "local": "MARBELLA BALOMPIE ATCO DE C.D. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:00",
-      "visitante": "CALA MIJAS C.D.",
+      "fecha_hora": "",
+      "visitante": "U.D. SAN PEDRO",
       "estado": "Programado",
-      "campo": "C.D. BONELA 4 - 5 19-12-2026 17:00 ATLETICO ESTACION Casarabonela - Viña Arias Campo Municipal (F11-F7) Hierba Artificia",
-      "arbitro": "GUTIERREZ RUIZ, ANTONIO C.D. BONELA 4 - 5 19-12-2026 17:00 ATLETICO ESTACION Casarabonela - Viña Arias Campo Municipal (F11-F7) Hierba Artificial Árbitro: GUTIERREZ RUIZ, ANTONIO"
+      "campo": "CALA MIJAS C.D. 10-01-2027 ALOZAINA C.D. Mijas - Francisco Santana Paquirri Campo Municipal (F11,F7) Hierba Artificial C",
+      "arbitro": ""
     },
     {
-      "local": "C.D. BONELA",
+      "local": "CALA MIJAS C.D.",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:00",
-      "visitante": "ATLETICO ESTACION",
+      "fecha_hora": "",
+      "visitante": "ALOZAINA C.D.",
       "estado": "Programado",
-      "campo": "C.D. PIZARRA ATLÉTICO C.F. 3 - 19-12-2026 17:00 ALHAURINO C.D. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Ar",
-      "arbitro": "CEDAZO ALVAREZ, JESÚS C.D. PIZARRA ATLÉTICO C.F. 3 - 19-12-2026 17:00 ALHAURINO C.D. Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial Árbitro: CEDAZO ALVAREZ, JESÚS"
+      "campo": "C.D. MIJAS 10-01-2027 C.D YUNQUERA PARAISO PINSAPO Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artificial C.",
+      "arbitro": ""
     },
     {
-      "local": "C.D. PIZARRA ATLÉTICO C.F.",
+      "local": "C.D. MIJAS",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 18:00",
-      "visitante": "ALHAURINO C.D.",
+      "fecha_hora": "",
+      "visitante": "C.D YUNQUERA PARAISO PINSAPO",
       "estado": "Programado",
-      "campo": "C.D YUNQUERA PARAISO PINSAPO 4 - 2 19-12-2026 18:00 C.D. BENAOJAN Yunquera - Los Arbolitos Campo Municipal (F11-F7) Hier",
-      "arbitro": "CARDENAS GONZALEZ, FRANCISCO C.D YUNQUERA PARAISO PINSAPO 4 - 2 19-12-2026 18:00 C.D. BENAOJAN Yunquera - Los Arbolitos Campo Municipal (F11-F7) Hierba Artificial Árbitro: CARDENAS GONZALEZ, FRANCISCO"
+      "campo": "C.D. BENAOJAN 10-01-2027 C.D. BONELA BENAOJAN - Complejo deportivo Benaoján (F 11) Hierba Artificial C.D. BENAOJAN 10-01",
+      "arbitro": ""
     },
     {
-      "local": "C.D YUNQUERA PARAISO PINSAPO",
+      "local": "C.D. BENAOJAN",
       "resultado": "VS",
-      "fecha_hora": "4 - 2 19-12-2026 18:00",
-      "visitante": "C.D. BENAOJAN",
+      "fecha_hora": "",
+      "visitante": "C.D. BONELA",
+      "estado": "Programado",
+      "campo": "ATLETICO ESTACION 10-01-2027 C.D. PIZARRA ATLÉTICO C.F. Cártama - Antonio Jesús Mayo Campo Municipal - (F11,F7) Hierba A",
+      "arbitro": ""
+    },
+    {
+      "local": "ATLETICO ESTACION",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. PIZARRA ATLÉTICO C.F.",
+      "estado": "Programado",
+      "campo": "ALHAURINO C.D. 10-01-2027 GUARO ATLETIC ASS. DVA. Alhaurín El Grande - Miguel Fijones Campo Municipal (F11-F7) Hierba Ar",
+      "arbitro": ""
+    },
+    {
+      "local": "ALHAURINO C.D.",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "GUARO ATLETIC ASS. DVA.",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
     },
     {
-      "local": "MARBELLA BALOMPIE ATCO DE C.D. \"A\"",
+      "local": "Descansa",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 16:30",
-      "visitante": "Descansa",
-      "estado": "Programado",
-      "campo": "GUARO ATLETIC ASS. DVA. 4 - 1 20-12-2026 16:30 MONDA C.D. Guaro - El Puerto Campo Municipal (F11-F7) Tierra",
-      "arbitro": "HADDAD BAKALI, ACHRAF GUARO ATLETIC ASS. DVA. 4 - 1 20-12-2026 16:30 MONDA C.D. Guaro - El Puerto Campo Municipal (F11-F7) Tierra Árbitro: HADDAD BAKALI, ACHRAF"
-    },
-    {
-      "local": "GUARO ATLETIC ASS. DVA.",
-      "resultado": "VS",
-      "fecha_hora": "27-12-2026 20:15",
+      "fecha_hora": "",
       "visitante": "MONDA C.D.",
-      "estado": "Programado",
-      "campo": "ALOZAINA C.D. Suspendido 27-12-2026 20:15 C.D. MIJAS Estadio Municipal Javier Rueda-Alozaina - Alozaina Campo Municipal ",
-      "arbitro": ""
-    },
-    {
-      "local": "ALOZAINA C.D.",
-      "resultado": "VS",
-      "fecha_hora": "Suspendido 27-12-2026 20:15",
-      "visitante": "C.D. MIJAS",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

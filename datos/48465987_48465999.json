@@ -1,66 +1,66 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 12",
-  "ultima_actualizacion": "24/12/2026 13:26",
+  "ultima_actualizacion": "24/12/2026 23:57",
   "partidos": [
     {
-      "local": "C.D. ATLETICO BENAMIEL C.F. \"C\"",
+      "local": "CP MIJAS LAS LAGUNAS \"A\"",
       "resultado": "VS",
-      "fecha_hora": "17-12-2026 18:00",
-      "visitante": "C.D. MIJAS \"B\"",
+      "fecha_hora": "",
+      "visitante": "C.D. ATLETICO BENAMIEL C.F. \"C\"",
       "estado": "Programado",
-      "campo": "UNION MANILVA C.F. C.D. \"B\" 0 - 17-12-2026 18:00 NUEVA ANDALUCIA C.E.S. \"B\" Manilva - Las Viñas Campo Municipal (F11-F7)",
-      "arbitro": "LOPEZ GONZALEZ , MANUEL UNION MANILVA C.F. C.D. \"B\" 0 - 17-12-2026 18:00 NUEVA ANDALUCIA C.E.S. \"B\" Manilva - Las Viñas Campo Municipal (F11-F7) Hierba Artificial Árbitro: LOPEZ GONZALEZ , MANUEL"
+      "campo": "UNION MANILVA C.F. C.D. \"B\" 10-01-2027 PEÑA COMPADRES \"B\" Manilva - Las Viñas Campo Municipal (F11-F7) Hierba Artificial",
+      "arbitro": ""
     },
     {
       "local": "UNION MANILVA C.F. C.D. \"B\"",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 10:30",
-      "visitante": "NUEVA ANDALUCIA C.E.S. \"B\"",
-      "estado": "Programado",
-      "campo": "C.D. LAS CHAPAS FUTBOL \"A\" 8 - 5 19-12-2026 10:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" Marbella - Santa María de Las Ch",
-      "arbitro": "RUEDA MALDONADO, ALEJANDRO C.D. LAS CHAPAS FUTBOL \"A\" 8 - 5 19-12-2026 10:30 C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: RUEDA MALDONADO, ALEJANDRO"
-    },
-    {
-      "local": "C.D. LAS CHAPAS FUTBOL \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 12:15",
-      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO \"B\"",
-      "estado": "Programado",
-      "campo": "U.D. OJÉN 2 - 5 19-12-2026 12:15 CP MIJAS LAS LAGUNAS \"A\" Ojén - El Arenal Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "FIGUEROA CALVO, ÁLVARO U.D. OJÉN 2 - 5 19-12-2026 12:15 CP MIJAS LAS LAGUNAS \"A\" Ojén - El Arenal Campo Municipal (F11-F7) Hierba Artificial Árbitro: FIGUEROA CALVO, ÁLVARO"
-    },
-    {
-      "local": "U.D. OJÉN",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 12:45",
-      "visitante": "CP MIJAS LAS LAGUNAS \"A\"",
-      "estado": "Programado",
-      "campo": "MARBELLA F.C. \"A\" - 1 19-12-2026 12:45 PEÑA COMPADRES \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artific",
-      "arbitro": "CASTILLO CORTES, JAVIER MARBELLA F.C. \"A\" - 1 19-12-2026 12:45 PEÑA COMPADRES \"B\" Marbella - Luís Teruel Campo Municipal (F11,F7) Hierba Artificial Árbitro: CASTILLO CORTES, JAVIER"
-    },
-    {
-      "local": "MARBELLA F.C. \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 13:00",
+      "fecha_hora": "",
       "visitante": "PEÑA COMPADRES \"B\"",
       "estado": "Programado",
-      "campo": "C.D. BENALMADENA ATLETICO \"A\" 11 - 36 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Benalmádena - Arroyo Miel ",
-      "arbitro": "RUIZ CAMINO, ELADIO C.D. BENALMADENA ATLETICO \"A\" 11 - 36 19-12-2026 13:00 C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" Benalmádena - Arroyo Miel Polideportivo Municipal (F11-F7) Hierba Artificial Árbitro: RUIZ CAMINO, ELADIO"
+      "campo": "C.D. AS.DVA. PABLO PICASO C.F. 10-01-2027 MARBELLA F.C. \"A\" Marbella - Arroyo I Polideportivo Municipal (F11-F7) Hierba ",
+      "arbitro": ""
     },
     {
-      "local": "C.D. BENALMADENA ATLETICO \"A\"",
+      "local": "C.D. AS.DVA. PABLO PICASO C.F.",
       "resultado": "VS",
-      "fecha_hora": "23-12-2026 19:10",
-      "visitante": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\"",
+      "fecha_hora": "",
+      "visitante": "MARBELLA F.C. \"A\"",
       "estado": "Programado",
-      "campo": "CANDOR C.F. \"B\" 0 - 4 23-12-2026 19:10 C.D. AS.DVA. PABLO PICASO C.F. Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11,",
-      "arbitro": "GARCIA GUILLEN, DIEGO ALBERTO CANDOR C.F. \"B\" 0 - 4 23-12-2026 19:10 C.D. AS.DVA. PABLO PICASO C.F. Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Candor Hierba Artificial Árbitro: GARCIA GUILLEN, DIEGO ALBERTO"
+      "campo": "C.D. ATLÉTICO DE MARBELLA PARAISO \"B\" 10-01-2027 CANDOR C.F. \"B\" Marbella - Arroyo I Polideportivo Municipal (F11-F7) Hi",
+      "arbitro": ""
     },
     {
-      "local": "CANDOR C.F. \"B\"",
+      "local": "C.D. ATLÉTICO DE MARBELLA PARAISO \"B\"",
       "resultado": "VS",
-      "fecha_hora": "0 - 4 23-12-2026 19:10",
-      "visitante": "C.D. AS.DVA. PABLO PICASO C.F.",
+      "fecha_hora": "",
+      "visitante": "CANDOR C.F. \"B\"",
+      "estado": "Programado",
+      "campo": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\" 10-01-2027 C.D. LAS CHAPAS FUTBOL \"A\" Torremolinos - Ciudad de Torremolinos Compl",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. JUVENTUD DE TORREMOLINOS C.F. \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. LAS CHAPAS FUTBOL \"A\"",
+      "estado": "Programado",
+      "campo": "C.D. MIJAS \"B\" 10-01-2027 C.D. BENALMADENA ATLETICO \"A\" Mijas - Antonio Márquez Campo Municipal (F11,F7) Hierba Artifici",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. MIJAS \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. BENALMADENA ATLETICO \"A\"",
+      "estado": "Programado",
+      "campo": "NUEVA ANDALUCIA C.E.S. \"B\" 10-01-2027 U.D. OJÉN Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Artificial NUEVA ",
+      "arbitro": ""
+    },
+    {
+      "local": "NUEVA ANDALUCIA C.E.S. \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "U.D. OJÉN",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

@@ -1,75 +1,75 @@
 {
   "nombre": "2ª Andaluza Sénior (Málaga) - Grupo 2",
-  "ultima_actualizacion": "24/12/2026 13:32",
+  "ultima_actualizacion": "25/12/2026 00:03",
   "partidos": [
     {
-      "local": "C.D. ALORA \"A\"",
+      "local": "ALHAURIN DE LA TORRE C.F.",
       "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:30",
-      "visitante": "C.D. SIERRA DE YEGUAS",
+      "fecha_hora": "",
+      "visitante": "CD INCONDICIONALES",
       "estado": "Programado",
-      "campo": "C.F. EL BURGO - 1 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial",
-      "arbitro": "GALVAN MACIAS, CHRISTIAN C.F. EL BURGO - 1 19-12-2026 17:30 ALHAURIN DE LA TORRE C.F. El Burgo - Campo Municipal (F11-F7) Hierba Artificial Árbitro: GALVAN MACIAS, CHRISTIAN"
-    },
-    {
-      "local": "C.F. EL BURGO",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 17:45",
-      "visitante": "ALHAURIN DE LA TORRE C.F.",
-      "estado": "Programado",
-      "campo": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES - 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútb",
-      "arbitro": "GARCIA LOPEZ, JOSE LUIS C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES - 19-12-2026 17:45 C.D. CAMPILLOS Tolox - José Mesa Campo Fútbol (F11) Hierba Artificial Árbitro: GARCIA LOPEZ, JOSE LUIS"
-    },
-    {
-      "local": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES",
-      "resultado": "VS",
-      "fecha_hora": "19-12-2026 19:00",
-      "visitante": "C.D. CAMPILLOS",
-      "estado": "Programado",
-      "campo": "C.D. FÚTBOL CLUB MARBELLI 1 - 4 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hie",
-      "arbitro": "LEIVA ANGELES, LUIS MIGUEL C.D. FÚTBOL CLUB MARBELLI 1 - 4 19-12-2026 19:00 CANDOR C.F. Marbella - Santa María de Las Chapas Polideportivo (F7) Hierba Artificial Árbitro: LEIVA ANGELES, LUIS MIGUEL"
-    },
-    {
-      "local": "C.D. FÚTBOL CLUB MARBELLI",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 16:30",
-      "visitante": "CANDOR C.F.",
-      "estado": "Programado",
-      "campo": "ALMOGIA ATLETIC 2 - 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F7)",
-      "arbitro": "HERRERA MERCHAN, CRISTOBAL ALMOGIA ATLETIC 2 - 20-12-2026 16:30 C.D. VALLE DE ABDALAJIS U.D. Almogía - Manuel Sánchez Ruíz Campo Municipal (F11,F7) Hierba Artificial Árbitro: HERRERA MERCHAN, CRISTOBAL"
-    },
-    {
-      "local": "ALMOGIA ATLETIC",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 18:00",
-      "visitante": "C.D. VALLE DE ABDALAJIS U.D.",
-      "estado": "Programado",
-      "campo": "C.D. CARTAMA 6 - 5 20-12-2026 18:00 ARDALES ATLETICO C.D. Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artific",
-      "arbitro": "RIVAS DOMINGUEZ, JOSE FRANCISCO C.D. CARTAMA 6 - 5 20-12-2026 18:00 ARDALES ATLETICO C.D. Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artificial Árbitro: RIVAS DOMINGUEZ, JOSE FRANCISCO"
-    },
-    {
-      "local": "C.D. CARTAMA",
-      "resultado": "VS",
-      "fecha_hora": "20-12-2026 18:00",
-      "visitante": "ARDALES ATLETICO C.D.",
-      "estado": "Programado",
-      "campo": "PEÑA COMPADRES 2 - 3 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11",
-      "arbitro": "DRAIF MAZGALDI, MOHAMED PEÑA COMPADRES 2 - 3 20-12-2026 18:00 COSTA UNIDA C.F. Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba Artificial Árbitro: DRAIF MAZGALDI, MOHAMED"
+      "campo": "PEÑA COMPADRES 10-01-2027 U.D. HUMILLADERO Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba ",
+      "arbitro": ""
     },
     {
       "local": "PEÑA COMPADRES",
       "resultado": "VS",
-      "fecha_hora": "20-12-2026 20:00",
-      "visitante": "COSTA UNIDA C.F.",
+      "fecha_hora": "",
+      "visitante": "U.D. HUMILLADERO",
       "estado": "Programado",
-      "campo": "CD INCONDICIONALES 3 - 0 20-12-2026 20:00 U.D. HUMILLADERO Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artif",
-      "arbitro": "BOUMOHCINE FAHSI MESBAH, HOUSSAIN CD INCONDICIONALES 3 - 0 20-12-2026 20:00 U.D. HUMILLADERO Málaga - Pedro Berruezo Campo Municipal (F11-F7) Hierba Artificial Árbitro: BOUMOHCINE FAHSI MESBAH, HOUSSAIN"
+      "campo": "ARDALES ATLETICO C.D. 10-01-2027 C.F. EL BURGO Ardales - Campo Municipal (F11-F7) Hierba Artificial ARDALES ATLETICO C.D",
+      "arbitro": ""
     },
     {
-      "local": "CD INCONDICIONALES",
+      "local": "ARDALES ATLETICO C.D.",
       "resultado": "VS",
-      "fecha_hora": "3 - 0 20-12-2026 20:00",
-      "visitante": "U.D. HUMILLADERO",
+      "fecha_hora": "",
+      "visitante": "C.F. EL BURGO",
+      "estado": "Programado",
+      "campo": "C.D. CAMPILLOS 10-01-2027 C.D. CARTAMA Campillos - Andrés Padilla - Estadio Municipal (F11,F7) Hierba Artificial C.D. CA",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. CAMPILLOS",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. CARTAMA",
+      "estado": "Programado",
+      "campo": "C.D. SIERRA DE YEGUAS 10-01-2027 C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES Sierra de Yeguas - Francisco ",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. SIERRA DE YEGUAS",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. JUVENTUD DE TOLOX CORAZÓN DE LA SIERRA DE LAS NIEVES",
+      "estado": "Programado",
+      "campo": "C.D. VALLE DE ABDALAJIS U.D. 10-01-2027 C.D. ALORA \"A\" Valle de Abdalagís - Jonathan Ruíz Campo Municipal (F11,F7) Hierb",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. VALLE DE ABDALAJIS U.D.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. ALORA \"A\"",
+      "estado": "Programado",
+      "campo": "CANDOR C.F. 10-01-2027 ALMOGIA ATLETIC Mijas - Las Lagunas Ciudad Deportiva Campo 2 (F11, F7) Candor Hierba Artificial C",
+      "arbitro": ""
+    },
+    {
+      "local": "CANDOR C.F.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "ALMOGIA ATLETIC",
+      "estado": "Programado",
+      "campo": "COSTA UNIDA C.F. 10-01-2027 C.D. FÚTBOL CLUB MARBELLI Marbella - San Pedro Estadio Municipal (F11,F7) Hierba Artificial ",
+      "arbitro": ""
+    },
+    {
+      "local": "COSTA UNIDA C.F.",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. FÚTBOL CLUB MARBELLI",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
