@@ -1,7 +1,80 @@
 {
   "nombre": "Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga) - Grupo 1",
-  "ultima_actualizacion": "27/12/2026 05:07",
-  "partidos": [],
+  "ultima_actualizacion": "27/12/2026 23:54",
+  "partidos": [
+    {
+      "local": "C.D. PLAYAS RINCÓN DE LA VICTORIA 730 F.S. 15-01-2027 EL DIVINO PASTOR Rincón de la Victoria - Rubén Ruzafa Pabellón Municipal (Pabellón) Pabellón - Parquet",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "C.D. PLAYAS RINCÓN DE LA VICTORIA 730 F.S.",
+      "resultado": "VS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "EL DIVINO PASTOR",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "BERNARDO CABELLO F.S. 15-01-2027 LICEO FRANCES INTERNACIONAL DE MALAGA \"A\" Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "BERNARDO CABELLO F.S.",
+      "resultado": "VS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "LICEO FRANCES INTERNACIONAL DE MALAGA \"A\"",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "LA ROCA 15-01-2027 C.D. AV EL TORCAL Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "LA ROCA",
+      "resultado": "VS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "C.D. AV EL TORCAL",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PEDRINHO FUTBOL SALA 15-01-2027 C.D. TORRES DE LA SAGRADA FAMILIA Málaga - Ciudad Jardín (Pista Exterior) Pista Exterior - Cemento",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "15-01-2027",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    },
+    {
+      "local": "PEDRINHO FUTBOL SALA",
+      "resultado": "VS",
+      "fecha_hora": "15-01-2027",
+      "visitante": "C.D. TORRES DE LA SAGRADA FAMILIA",
+      "estado": "Programado",
+      "campo": "",
+      "arbitro": ""
+    }
+  ],
   "partidos_anterior": [],
   "clasificacion": []
 }

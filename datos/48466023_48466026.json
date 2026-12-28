@@ -1,16 +1,7 @@
 {
   "nombre": "3ª Andaluza Prebenjamín (Málaga) - Grupo 3",
-  "ultima_actualizacion": "27/12/2026 05:07",
+  "ultima_actualizacion": "27/12/2026 23:54",
   "partidos": [
-    {
-      "local": "CP MIJAS LAS LAGUNAS \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "C.D. BENALMADENA ATLETICO \"A\"",
-      "estado": "Programado",
-      "campo": "MARBELLA F.C. 10-01-2027 C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" Marbella - Luís Teruel Campo Municipal (F11,F7) ",
-      "arbitro": ""
-    },
     {
       "local": "MARBELLA F.C.",
       "resultado": "VS",
@@ -52,6 +43,15 @@
       "resultado": "VS",
       "fecha_hora": "",
       "visitante": "Descansa",
+      "estado": "Programado",
+      "campo": "CP MIJAS LAS LAGUNAS \"A\" 10-01-2027 C.D. BENALMADENA ATLETICO \"A\" Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hierba A",
+      "arbitro": ""
+    },
+    {
+      "local": "CP MIJAS LAS LAGUNAS \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "C.D. BENALMADENA ATLETICO \"A\"",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""

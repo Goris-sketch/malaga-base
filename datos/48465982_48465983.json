@@ -1,7 +1,16 @@
 {
   "nombre": "2ª Andaluza Alevín (Málaga) - Grupo Único",
-  "ultima_actualizacion": "27/12/2026 04:45",
+  "ultima_actualizacion": "27/12/2026 23:32",
   "partidos": [
+    {
+      "local": "CP MIJAS LAS LAGUNAS \"A\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO",
+      "estado": "Programado",
+      "campo": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\" 10-01-2027 MARBELLA F.C. Benalmádena Pueblo Ramón Rico - Campo Municipal ",
+      "arbitro": ""
+    },
     {
       "local": "C.D. ASOCIACIÓN DEPORTIVA BENALMADENA E.F. \"A\"",
       "resultado": "VS",
@@ -52,15 +61,6 @@
       "resultado": "VS",
       "fecha_hora": "",
       "visitante": "C.D. EL PALO FÚTBOL CLUB",
-      "estado": "Programado",
-      "campo": "CP MIJAS LAS LAGUNAS \"A\" 10-01-2027 C.D. ATLÉTICO DE MARBELLA PARAISO Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hier",
-      "arbitro": ""
-    },
-    {
-      "local": "CP MIJAS LAS LAGUNAS \"A\"",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "C.D. ATLÉTICO DE MARBELLA PARAISO",
       "estado": "Programado",
       "campo": "MALAKA C.F. A.D. 10-01-2027 ANTEQUERA C.F. S.A.D. Málaga - Malaka Campo Municipal (F11-F7) Hierba Artificial MALAKA C.F.",
       "arbitro": ""
