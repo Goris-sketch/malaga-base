@@ -1,7 +1,16 @@
 {
   "nombre": "4ª Andaluza Alevín (Málaga) - Grupo 4",
-  "ultima_actualizacion": "28/12/2026 05:12",
+  "ultima_actualizacion": "28/12/2026 15:48",
   "partidos": [
+    {
+      "local": "C.D. TORREMOYA \"B\"",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. RINCON \"B\"",
+      "estado": "Programado",
+      "campo": "BEZMILIANA C.ATL \"B\" 10-01-2027 LA CALA C.D. \"B\" Rincón de la Victoria - Manuel Becerra Complejo Deportivo (F7) Hierba A",
+      "arbitro": ""
+    },
     {
       "local": "BEZMILIANA C.ATL \"B\"",
       "resultado": "VS",
@@ -34,15 +43,6 @@
       "resultado": "VS",
       "fecha_hora": "",
       "visitante": "C.D. CONEJITO DE MALAGA \"C\"",
-      "estado": "Programado",
-      "campo": "C.D. TORREMOYA \"B\" 10-01-2027 C.D. RINCON \"B\" Vélez Málaga - Benajarafe Campo Municipal (F11,F7) Hierba Artificial C.D. ",
-      "arbitro": ""
-    },
-    {
-      "local": "C.D. TORREMOYA \"B\"",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "C.D. RINCON \"B\"",
       "estado": "Programado",
       "campo": "C.D. FUTBOL ROMERAL \"E\" 10-01-2027 C.D. U.D. DOS HERMANAS SAN ANDRES \"A\" Málaga - El Romeral Campo Municipal (F11-F7) Hi",
       "arbitro": ""
