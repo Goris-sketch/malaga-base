@@ -43,7 +43,6 @@ Competiciones encontradas (Málaga/2026-2027): 67
   [48466023] 3ª Andaluza Prebenjamín (Málaga): 3 grupos
   [48466028] 4ª Andaluza Prebenjamín (Málaga): 6 grupos
   [50415770] 5ª Andaluza Prebenjamín (Málaga): 1 grupos
-  ERROR [50415770] 5ª Andaluza Prebenjamín (Málaga): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
   [51300754] Juegos Deportivos Municipales Ayuntamiento Málaga - Fomento Prebenjamín Basico (1 jornada) (Málaga): 2 grupos
   [50416422] 2ª Andaluza Bebe (Málaga): 0 grupos
   [48466033] 2ª Andaluza Femenina Sénior (Málaga): 0 grupos
@@ -69,5 +68,5 @@ Competiciones encontradas (Málaga/2026-2027): 67
   [50867588] Liga Local Marbella - FEMENINO INFANTIL / CADETE - Fomento Femenino Completo (1 temporada) (Málaga): 0 grupos
   [48325565] Copa Infantil Fútbol Playa (Málaga): 0 grupos
   [48331972] Copa Infantil Femenina Fútbol Playa (Málaga): 0 grupos
-Grupos actualizados en esta pasada: 41
+Grupos actualizados en esta pasada: 42
 Total acumulado en ligas.json: 90
