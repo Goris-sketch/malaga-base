@@ -1,6 +1,6 @@
 {
   "nombre": "1ª Andaluza Sénior (Málaga) - GRUPO UNICO",
-  "ultima_actualizacion": "28/12/2026 15:54",
+  "ultima_actualizacion": "29/12/2026 00:36",
   "partidos": [
     {
       "local": "C.D. ATHLETIC DE COIN",
@@ -17,6 +17,15 @@
       "fecha_hora": "",
       "visitante": "C.D. ATLETICO BENAMIEL C.F.",
       "estado": "Programado",
+      "campo": "CARTAMA C.D. 03-01-2027 C.D. MIJAS Cártama - Joaquín Martín Díaz Campo Municipal (F11,F7) Hierba Artificial CARTAMA C.D.",
+      "arbitro": ""
+    },
+    {
+      "local": "CARTAMA C.D.",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "C.D. MIJAS",
+      "estado": "Programado",
       "campo": "C.D. PIZARRA ATLÉTICO C.F. 03-01-2027 C.D. RONDA Pizarra - La Fuensanta Campo Municipal (F11-F7) Hierba Artificial C.D. ",
       "arbitro": ""
     },
@@ -26,32 +35,14 @@
       "fecha_hora": "",
       "visitante": "C.D. RONDA",
       "estado": "Programado",
-      "campo": "PEÑA COMPADRES 03-01-2027 ATLETICO ESTACION Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba",
+      "campo": "ANTEQUERA C.F. S.A.D. 03-01-2027 U.D. FUENGIROLA LOS BOLICHES Antequera - Ciudad de Antequera Campo Municipal (F11-F7) H",
       "arbitro": ""
     },
     {
-      "local": "PEÑA COMPADRES",
+      "local": "ANTEQUERA C.F. S.A.D.",
       "resultado": "VS",
       "fecha_hora": "",
-      "visitante": "ATLETICO ESTACION",
-      "estado": "Programado",
-      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS 03-01-2027 C.D. UNION MANILVA C.F. Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hi",
-      "arbitro": ""
-    },
-    {
-      "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "C.D. UNION MANILVA C.F.",
-      "estado": "Programado",
-      "campo": "CARTAMA C.D. 03-01-2027 C.D. MIJAS Cártama - Joaquín Martín Díaz Campo Municipal (F11,F7) Hierba Artificial CARTAMA C.D.",
-      "arbitro": ""
-    },
-    {
-      "local": "CARTAMA C.D.",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "C.D. MIJAS",
+      "visitante": "U.D. FUENGIROLA LOS BOLICHES",
       "estado": "Programado",
       "campo": "C.D. CAMPANILLAS 03-01-2027 JUVENTUD DE TORREMOLINOS CF CD Málaga - José Villegas Campo Municipal (F11-F7) Hierba Artifi",
       "arbitro": ""
@@ -62,14 +53,23 @@
       "fecha_hora": "",
       "visitante": "JUVENTUD DE TORREMOLINOS CF CD",
       "estado": "Programado",
-      "campo": "ANTEQUERA C.F. S.A.D. 03-01-2027 U.D. FUENGIROLA LOS BOLICHES Antequera - Ciudad de Antequera Campo Municipal (F11-F7) H",
+      "campo": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS 03-01-2027 C.D. UNION MANILVA C.F. Mijas - Las Lagunas Ciudad Deportiva (F11,F7) Hi",
       "arbitro": ""
     },
     {
-      "local": "ANTEQUERA C.F. S.A.D.",
+      "local": "CLUB POLIDEPORTIVO MIJAS LAS LAGUNAS",
       "resultado": "VS",
       "fecha_hora": "",
-      "visitante": "U.D. FUENGIROLA LOS BOLICHES",
+      "visitante": "C.D. UNION MANILVA C.F.",
+      "estado": "Programado",
+      "campo": "PEÑA COMPADRES 03-01-2027 ATLETICO ESTACION Marbella - Antonio Serrano Lima Complejo Deportivo Municipal (F11,F7) Hierba",
+      "arbitro": ""
+    },
+    {
+      "local": "PEÑA COMPADRES",
+      "resultado": "VS",
+      "fecha_hora": "",
+      "visitante": "ATLETICO ESTACION",
       "estado": "Programado",
       "campo": "C.D. ESTEPONA FÚTBOL SENIOR 03-01-2027 C.D. TRABUCO Estepona - El Cipres Hierba Artificial C.D. ESTEPONA FÚTBOL SENIOR 0",
       "arbitro": ""
