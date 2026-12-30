@@ -1,6 +1,6 @@
 {
   "nombre": "FUTBOL ANDANDO - Grupo único",
-  "ultima_actualizacion": "29/12/2026 23:19",
+  "ultima_actualizacion": "30/12/2026 20:42",
   "partidos": [
     {
       "local": "WALKING FOOTBALL VELEZ C.F. \"B\"",
@@ -8,7 +8,7 @@
       "fecha_hora": "30-12-2026 00:00",
       "visitante": "C.D. RECREATIVO VETERANOS RINCON DE LA AXARQUIA",
       "estado": "Programado",
-      "campo": "CD AMIGOS DEL CHURRIANA 21 30-12-2026 00:00 MARBELLA FÚTBOL ANDANDO Málaga - Alfredo Viñolo Campo Municipal - Churriana ",
+      "campo": "CD AMIGOS DEL CHURRIANA 21 Suspendido 30-12-2026 00:00 MARBELLA FÚTBOL ANDANDO Málaga - Alfredo Viñolo Campo Municipal -",
       "arbitro": ""
     },
     {
@@ -17,13 +17,13 @@
       "fecha_hora": "30-12-2026 00:00",
       "visitante": "MARBELLA FÚTBOL ANDANDO",
       "estado": "Programado",
-      "campo": "WALKING FOOTBALL VELEZ C.F. \"A\" 30-12-2026 00:00 CD AD MARBESULA-MARBELLA Vélez Málaga - Vivar Téllez Estadio Municipal ",
+      "campo": "WALKING FOOTBALL VELEZ C.F. \"A\" Suspendido 30-12-2026 00:00 CD AD MARBESULA-MARBELLA Vélez Málaga - Vivar Téllez Estadio",
       "arbitro": ""
     },
     {
       "local": "WALKING FOOTBALL VELEZ C.F. \"A\"",
       "resultado": "VS",
-      "fecha_hora": "30-12-2026 00:00",
+      "fecha_hora": "Suspendido 30-12-2026 00:00",
       "visitante": "CD AD MARBESULA-MARBELLA",
       "estado": "Programado",
       "campo": "",
