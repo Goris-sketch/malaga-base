@@ -1,5 +1,5 @@
 Status HTTP inicial: 200
-Longitud HTML inicial: 49762
+Longitud HTML inicial: 50001
 Competiciones encontradas (Málaga/2026-2027): 67
   [48465982] 2ª Andaluza Alevín (Málaga): 1 grupos
   [48465984] 3ª Andaluza Alevín (Málaga): 2 grupos
