@@ -1,21 +1,12 @@
 {
   "nombre": "3ª Andaluza Sénior (Málaga) - Grupo 1",
-  "ultima_actualizacion": "31/12/2026 02:21",
+  "ultima_actualizacion": "31/12/2026 12:04",
   "partidos": [
     {
       "local": "C.D. CIUDAD DE MÁLAGA 2026",
       "resultado": "VS",
       "fecha_hora": "",
       "visitante": "C.D. E.F. JOSE SANTACRUZ",
-      "estado": "Programado",
-      "campo": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO 10-01-2027 BEZMILIANA C.ATL Málaga - Peñarroya Campo Municipal (F11-F7) Hierb",
-      "arbitro": ""
-    },
-    {
-      "local": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO",
-      "resultado": "VS",
-      "fecha_hora": "",
-      "visitante": "BEZMILIANA C.ATL",
       "estado": "Programado",
       "campo": "LA CALA C.D. 10-01-2027 RECREATIVO ALMACHAR Rincón de la Victoria - José Ruíz Estadio Municipal (F11,F7) Hierba Artifici",
       "arbitro": ""
@@ -50,8 +41,17 @@
     {
       "local": "BENAMOCARRA U.D.",
       "resultado": "VS",
-      "fecha_hora": "10-01-2027",
+      "fecha_hora": "",
       "visitante": "C.D. MÁLAGA JUNIORS F.C.",
+      "estado": "Programado",
+      "campo": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO 10-01-2027 BEZMILIANA C.ATL Málaga - Peñarroya Campo Municipal (F11-F7) Hierb",
+      "arbitro": ""
+    },
+    {
+      "local": "CLUB SOCIAL Y CULTURAL DEPORTIVO ARGENTINO",
+      "resultado": "VS",
+      "fecha_hora": "10-01-2027",
+      "visitante": "BEZMILIANA C.ATL",
       "estado": "Programado",
       "campo": "",
       "arbitro": ""
